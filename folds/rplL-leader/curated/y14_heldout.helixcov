@@ -1,0 +1,13 @@
+# RMs = 3 L = 109
+
+# RM 29-32 38-41, nbp = 4 nbp_cov = 3
+# pvals: 0.00365678,1.33512e-06,0.000880503,9.48843e-12
+# aggregated LANCASTER        E-value: 4.11972e-19 P-value: 1.37324e-19 *
+
+# RM 48-52 59-63, nbp = 5 nbp_cov = 3
+# pvals: 3.60443e-06,0.00446541,0.019389,1.41942e-05,0.000169886
+# aggregated LANCASTER        E-value: 1.48001e-13 P-value: 4.93335e-14 *
+
+# RM 23-28 65-70, nbp = 6 nbp_cov = 5
+# pvals: 0.000467481,1.08237e-08,2.64373e-11,0.00306379,0.000772686,0.450234
+# aggregated LANCASTER        E-value: 7.86335e-22 P-value: 2.62112e-22 *

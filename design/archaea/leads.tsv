@@ -1,0 +1,2 @@
+lead	query_row	strand	sequences	genomes	bp	sig_bp	expected	sig_pairs
+y24_q00303_623013_623118_f	GCF_003201765.2|NZ_CP029288.2|623010-623209/4-115	+	32	32	17	3	2.6	69-107,70-106,84-92

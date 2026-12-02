@@ -1,0 +1,25 @@
+y07_q01011_2192104_2192236_f	rpsF_chloro	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+y01_q01321_2623386_2623550	dense_terriglobia	recorded=supported	frozen=supported	significant=5	distinct_columns=10	dropped=none	posthoc=supported
+y07_q01011_2192104_2192236_f	rpsF_caldilineales_dense	recorded=supported	frozen=supported	significant=5	distinct_columns=10	dropped=none	posthoc=supported
+y14_q01540_3273249_3273356	rplL_opitutales_dense	recorded=supported	frozen=supported	significant=10	distinct_columns=20	dropped=none	posthoc=supported
+y01_c00061	dense	recorded=untested	frozen=untested	significant=2	distinct_columns=4	dropped=none	posthoc=untested
+y01_c00177	dense	recorded=untested	frozen=untested	significant=4	distinct_columns=4	dropped=116-128,116-127,52-116,52-128	posthoc=not supported
+y01_c00155	dense	recorded=untested	frozen=untested	significant=3	distinct_columns=5	dropped=111-158,111-159	posthoc=not supported
+y01_c00066	dense	recorded=not supported	frozen=not supported	significant=1	distinct_columns=2	dropped=none	posthoc=not supported
+y01_c00037	dense	recorded=untested	frozen=untested	significant=5	distinct_columns=4	dropped=35-158,35-157,158-170,157-170,35-170	posthoc=not supported
+y01_c00031	dense	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+y01_c00030	dense	recorded=not supported	frozen=not supported	significant=1	distinct_columns=2	dropped=none	posthoc=not supported
+y01_c00195	dense	recorded=untested	frozen=untested	significant=5	distinct_columns=4	dropped=99-174,138-174,99-175,138-175,99-138	posthoc=not supported
+y01_c00068	dense	recorded=supported	frozen=supported	significant=4	distinct_columns=4	dropped=67-96,66-96,66-97,67-97	posthoc=not supported
+y07_c00106	dense	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+y07_c00199	dense	recorded=not supported	frozen=not supported	significant=0	distinct_columns=0	dropped=none	posthoc=not supported
+y07_c00103	dense	recorded=not supported	frozen=not supported	significant=1	distinct_columns=2	dropped=none	posthoc=not supported
+y07_c00079	dense	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+y07_c00127	dense	recorded=not supported	frozen=not supported	significant=0	distinct_columns=0	dropped=none	posthoc=not supported
+y07_c00017	dense	recorded=not supported	frozen=not supported	significant=1	distinct_columns=2	dropped=none	posthoc=not supported
+y07_c00166	dense	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+y07_c00125	dense	recorded=not supported	frozen=not supported	significant=0	distinct_columns=0	dropped=none	posthoc=not supported
+RLC-53-1	rpmI_akk	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+RLC-53-1_caco	rpmI_akk	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+SRC-36-2	pntA_strepto	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+SRC-36-2_caco	pntA_strepto	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested

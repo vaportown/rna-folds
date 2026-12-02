@@ -1,0 +1,2 @@
+y07_q01011_2192104_2192236_f	rpsF_chloro	recorded=untested	frozen=untested	significant=0	distinct_columns=0	dropped=none	posthoc=untested
+y07_q01011_2192104_2192236_f	rpsF_caldilineales_dense	recorded=supported	frozen=supported	significant=5	distinct_columns=10	dropped=none	posthoc=supported

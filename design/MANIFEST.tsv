@@ -1,0 +1,8 @@
+# design: the frozen test designs; private commit 649d5e5
+# left out: prereg/archaea/ncbi_sulfolobaceae_not_in_gtdb_r232.tsv (see LEFT-OUT.tsv)
+path	sha256	source	how	note
+archaea/README.md	57175fe1fad14af0c5f0d5e91fd229b43a08f223a15d25667ce3704d33fa51fc	private:prereg/archaea/README.md	byte-identical	frozen design of the archaeal test
+archaea/added_gtdb.tsv	3d74d14710ce7a36084575e21f90db5c967537728037a73d0d352b90438d5b31	private:prereg/archaea/added_gtdb.tsv	byte-identical	
+archaea/leads.tsv	ce70931c280217f192ce0de4d1d7ce54df2a31da415a036c99fb7b0feb621a0c	private:prereg/archaea/leads.tsv	byte-identical	
+bacteria/README.md	e729c302c1c92f499927b274ff144c63122f51fb9fce5c5bea566053eba5d75b	private:prereg/README.md	byte-identical	frozen design of the bacterial test
+bacteria/leads.tsv	65c7c723bfe92610cdf2993a392bd7edb848be826d1b42f841f6239528ad1133	private:prereg/leads.tsv	byte-identical	

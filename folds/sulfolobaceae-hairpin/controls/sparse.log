@@ -1,0 +1,60 @@
+c00154: ok; r1: 19 seqs, 5 genera, 1 phyla, sig 0; r2: 21 seqs, 5 genera, 1 phyla, sig 0
+c00002: ok; r1: 52 seqs, 28 genera, 1 phyla, sig 0; r2: 53 seqs, 29 genera, 1 phyla, sig 0
+c00100: ok; r1: 41 seqs, 14 genera, 1 phyla, sig 0; r2: 45 seqs, 17 genera, 1 phyla, sig 0
+c00147: ok; r1: 32 seqs, 12 genera, 1 phyla, sig 0; r2: 32 seqs, 12 genera, 1 phyla, sig 0
+c00071: ok; r1: 28 seqs, 10 genera, 1 phyla, sig 0; r2: 29 seqs, 10 genera, 1 phyla, sig 0
+c00079: ok; r1: 20 seqs, 11 genera, 1 phyla, sig 0; r2: 28 seqs, 18 genera, 1 phyla, sig 0
+c00197: ok; r1: 8 seqs, 3 genera, 1 phyla, sig 0; r2: 54 seqs, 16 genera, 1 phyla, sig 0
+c00161: ok; r1: 67 seqs, 11 genera, 1 phyla, sig 0; r2: 82 seqs, 12 genera, 1 phyla, sig 2; fold: sig_bp 2 of 67, expected 36.9
+c00110: ok; r1: 60 seqs, 36 genera, 1 phyla, sig 0; r2: 60 seqs, 36 genera, 1 phyla, sig 0
+c00086: ok; r1: 11 seqs, 2 genera, 1 phyla, sig 0; r2: 19 seqs, 6 genera, 1 phyla, sig 0
+c00022: ok; r1: 33 seqs, 12 genera, 1 phyla, sig 0; r2: 33 seqs, 12 genera, 1 phyla, sig 0
+c00034: ok; r1: 37 seqs, 15 genera, 1 phyla, sig 0; r2: 40 seqs, 16 genera, 1 phyla, sig 0
+c00099: ok; r1: 65 seqs, 37 genera, 1 phyla, sig 2; r2: 66 seqs, 38 genera, 1 phyla, sig 2; fold: sig_bp 2 of 56, expected 30.5
+c00118: ok; r1: 49 seqs, 29 genera, 1 phyla, sig 0; r2: 63 seqs, 36 genera, 1 phyla, sig 0
+c00010: ok; r1: 186 seqs, 38 genera, 1 phyla, sig 1; r2: 198 seqs, 39 genera, 1 phyla, sig 0
+c00133: ok; r1: 46 seqs, 14 genera, 1 phyla, sig 0; r2: 47 seqs, 15 genera, 1 phyla, sig 0
+c00200: ok; r1: 30 seqs, 10 genera, 1 phyla, sig 0; r2: 31 seqs, 11 genera, 1 phyla, sig 0
+c00001: ok; r1: 26 seqs, 9 genera, 1 phyla, sig 0; r2: 31 seqs, 11 genera, 1 phyla, sig 0
+c00060: ok; r1: 46 seqs, 23 genera, 1 phyla, sig 0; r2: 46 seqs, 23 genera, 1 phyla, sig 0
+c00111: ok; r1: 34 seqs, 13 genera, 1 phyla, sig 0; r2: 42 seqs, 20 genera, 1 phyla, sig 0
+c00120: ok; r1: 93 seqs, 22 genera, 1 phyla, sig 3; r2: 103 seqs, 23 genera, 1 phyla, sig 3; fold: sig_bp 3 of 60, expected 37.5
+c00105: ok; r1: 25 seqs, 8 genera, 1 phyla, sig 0; r2: 33 seqs, 12 genera, 1 phyla, sig 0
+c00091: ok; r1: 28 seqs, 9 genera, 1 phyla, sig 0; r2: 30 seqs, 10 genera, 1 phyla, sig 0
+c00087: ok; r1: 51 seqs, 21 genera, 1 phyla, sig 0; r2: 87 seqs, 34 genera, 1 phyla, sig 1; fold: sig_bp 1 of 24, expected 15.1
+c00078: ok; r1: 113 seqs, 37 genera, 1 phyla, sig 0; r2: 123 seqs, 38 genera, 1 phyla, sig 0
+c00168: ok; r1: 37 seqs, 10 genera, 1 phyla, sig 0; r2: 40 seqs, 12 genera, 1 phyla, sig 0
+c00167: ok; r1: 48 seqs, 24 genera, 1 phyla, sig 1; r2: 60 seqs, 29 genera, 1 phyla, sig 1; fold: sig_bp 1 of 54, expected 32.5
+c00185: ok; r1: 43 seqs, 21 genera, 1 phyla, sig 0; r2: 56 seqs, 30 genera, 1 phyla, sig 0
+c00141: ok; r1: 25 seqs, 9 genera, 1 phyla, sig 0; r2: 29 seqs, 9 genera, 1 phyla, sig 0
+c00178: ok; r1: 77 seqs, 24 genera, 1 phyla, sig 0; r2: 160 seqs, 35 genera, 1 phyla, sig 1; fold: sig_bp 1 of 13, expected 10.9
+c00166: ok; r1: 52 seqs, 28 genera, 1 phyla, sig 0; r2: 52 seqs, 28 genera, 1 phyla, sig 0
+c00075: ok; r1: 49 seqs, 28 genera, 1 phyla, sig 0; r2: 57 seqs, 32 genera, 1 phyla, sig 0
+c00131: ok; r1: 50 seqs, 27 genera, 1 phyla, sig 0; r2: 64 seqs, 37 genera, 1 phyla, sig 0
+c00119: ok; r1: 32 seqs, 12 genera, 1 phyla, sig 0; r2: 32 seqs, 12 genera, 1 phyla, sig 0
+c00043: ok; r1: 69 seqs, 24 genera, 1 phyla, sig 0; r2: 75 seqs, 24 genera, 1 phyla, sig 0
+c00070: ok; r1: 30 seqs, 9 genera, 1 phyla, sig 0; r2: 30 seqs, 9 genera, 1 phyla, sig 0
+c00036: ok; r1: 154 seqs, 39 genera, 1 phyla, sig 0; r2: 155 seqs, 39 genera, 1 phyla, sig 0
+c00175: ok; r1: 34 seqs, 13 genera, 1 phyla, sig 0; r2: 111 seqs, 28 genera, 1 phyla, sig 0
+c00196: ok; r1: 20 seqs, 6 genera, 1 phyla, sig 0; r2: 20 seqs, 6 genera, 1 phyla, sig 0
+c00008: ok; r1: 81 seqs, 33 genera, 1 phyla, sig 2; r2: 120 seqs, 39 genera, 1 phyla, sig 0
+c00081: ok; r1: 44 seqs, 21 genera, 1 phyla, sig 0; r2: 45 seqs, 22 genera, 1 phyla, sig 0
+c00190: ok; r1: 71 seqs, 30 genera, 1 phyla, sig 0; r2: 129 seqs, 37 genera, 1 phyla, sig 0
+c00003: ok; r1: 30 seqs, 10 genera, 1 phyla, sig 0; r2: 30 seqs, 10 genera, 1 phyla, sig 0
+c00130: ok; r1: 33 seqs, 13 genera, 1 phyla, sig 0; r2: 61 seqs, 30 genera, 1 phyla, sig 1; fold: sig_bp 1 of 57, expected 35.9
+c00189: ok; r1: 71 seqs, 35 genera, 1 phyla, sig 0; r2: 108 seqs, 37 genera, 1 phyla, sig 0
+c00182: ok; r1: 35 seqs, 14 genera, 1 phyla, sig 0; r2: 36 seqs, 15 genera, 1 phyla, sig 0
+c00033: ok; r1: 13 seqs, 7 genera, 1 phyla, sig 1; r2: 30 seqs, 10 genera, 1 phyla, sig 0
+c00150: ok; r1: 46 seqs, 10 genera, 1 phyla, sig 0; r2: 46 seqs, 10 genera, 1 phyla, sig 0
+c00132: ok; r1: 19 seqs, 8 genera, 1 phyla, sig 0; r2: 28 seqs, 13 genera, 1 phyla, sig 0
+c00073: ok; r1: 36 seqs, 15 genera, 1 phyla, sig 0; r2: 37 seqs, 16 genera, 1 phyla, sig 0
+c00024: ok; r1: 45 seqs, 18 genera, 1 phyla, sig 0; r2: 78 seqs, 18 genera, 1 phyla, sig 20; fold: sig_bp 20 of 90, expected 39.6
+c00180: ok; r1: 60 seqs, 35 genera, 1 phyla, sig 0; r2: 65 seqs, 38 genera, 1 phyla, sig 0
+c00195: ok; r1: 53 seqs, 30 genera, 1 phyla, sig 0; r2: 53 seqs, 30 genera, 1 phyla, sig 0
+c00137: ok; r1: 14 seqs, 6 genera, 1 phyla, sig 0; r2: 16 seqs, 6 genera, 1 phyla, sig 0
+c00188: ok; r1: 16 seqs, 8 genera, 1 phyla, sig 0; r2: 21 seqs, 13 genera, 1 phyla, sig 0
+c00193: ok; r1: 25 seqs, 7 genera, 1 phyla, sig 0; r2: 26 seqs, 7 genera, 1 phyla, sig 0
+c00151: ok; r1: 48 seqs, 11 genera, 1 phyla, sig 0; r2: 48 seqs, 11 genera, 1 phyla, sig 0
+c00080: ok; r1: 64 seqs, 37 genera, 1 phyla, sig 1; r2: 64 seqs, 37 genera, 1 phyla, sig 1; fold: sig_bp 1 of 4, expected 1.4
+c00048: ok; r1: 70 seqs, 19 genera, 1 phyla, sig 1; r2: 91 seqs, 30 genera, 1 phyla, sig 1; fold: sig_bp 1 of 44, expected 25.9
+c00163: ok; r1: 69 seqs, 12 genera, 1 phyla, sig 0; r2: 80 seqs, 12 genera, 1 phyla, sig 0

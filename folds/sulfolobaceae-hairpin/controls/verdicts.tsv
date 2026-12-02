@@ -1,0 +1,11 @@
+lead	label	hits	expected	sig_frozen	frozen_rule	kept	consistency_rule	supported_by_both
+y24_c00161	dense	47	2.5		untested		untested	no
+y24_c00099	dense	265	1.2	24-135:0.039(h3),27-135:0.046(h5)	untested		untested	no
+y24_c00120	dense	186	0.0	33-44:0.017(h13),44-61:0.036(h17)	untested		untested	no
+y24_c00087	dense	224	2.6		untested		untested	no
+y24_c00178	dense	563	1.9	65-133:4.1e-05(h4)	untested	65-133(h4)	untested	no
+y24_c00167	dense	197	47.7	10-16:0.00063(h1)	not supported	10-16(h1)	not supported	no
+y24_c00130	dense	305	16.1		not supported		not supported	no
+y24_c00024	dense	179	0.0	115-148:0.00011(h28),142-148:0.00011(h32),115-142:0.00011(h27),5-17:0.00012(h3),8-17:0.00012(h9),5-148:0.00013(h7),8-148:0.00013(h13),17-148:0.00013(h18),5-142:0.00013(h6),8-142:0.00013(h12),17-142:0.00013(h17),5-115:0.00013(h4),8-115:0.00013(h10),17-115:0.00013(h15),137-148:0.0014(h31),137-142:0.0014(h30),115-137:0.0014(h26),5-137:0.0017(h5),8-137:0.0017(h11),17-137:0.0017(h16)	untested		untested	no
+y24_c00080	dense	249	2.2	119-167:2.2e-08(h2)	untested	119-167(h2)	untested	no
+y24_c00048	dense	275	34.3	21-70:5.7e-05(h1)	not supported	21-70(h1)	not supported	no

@@ -1,0 +1,14 @@
+GAC copies (blastn-short of the E. coli 1051-1108 probe): 2 hits, 1 distinct
+  NC_014008.1:1559646-1559703- (89.362% id, E 9.06e-09); NC_014008.1:2184760-2184817- (89.362% id, E 9.06e-09)
+  AUAGGGAUGUUGGCUUAGAGGCAGCCACCAUUUAAACAGUGCGUAAUAGCUGACCUAU
+  (((((((((.(((((.......))))).))))....((((........)))).))))) (-14.00)
+
+y14, NC_014008.1:3273267-3273322, curated pairs
+  AAUACUGCUAGGAGGACGAUCCUCUUAAAUUUCCCCAACGGGAUGCUAGCUAAUUG
+  .....((((((((((.....))))......(((((....))))).)))))).....
+  RNAfold alone:
+  ......((((((((((...))))).......((((....))))..)))))...... (-15.00)
+
+Rfam RF00557 (L10_leader) consensus and SS_cons
+  AUUAAUUAAAAAAAUUUACCGAAGACAGCAGGGGCCUAAAAGGCUUAAUUAUCCUGCCGAGGUAUAAAAUUAAAUUAAAGUUAUUAUUUAUUUUUAAACCCCUUCUUCUUUUUGAAGAAGGGGUUUUUUUUUUUAUAA
+  :::::::::::::::::::::::::::<<<<<<<<<_____>>>------->>>>>>-----------------------------------------<<<<<<<<<<_____>>>>>>>>>>:::::::::::::::

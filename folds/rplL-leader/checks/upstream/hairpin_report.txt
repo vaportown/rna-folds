@@ -1,0 +1,8 @@
+anchor: alignment column 18, the first paired one; residues before it per hit, median 17.0
+830 hits with at least 25 nt of leader before them (up to 70 used); length median 68.0
+hits: 830 sequences; nearest hairpin has >= 6 bp in 653 (79%); of those ending 10-30 nt before the hit: 565 (68% of all)
+   gap to the hit, median 15, quartiles 13-20; pairs median 12; G-C pairs median 7; energy median -15.3
+   gaps in 5-nt bins: 0-4:24  5-9:30  10-14:224  15-19:199  20-24:89  25-29:47  30-34:25  35-39:9  40-44:5  45-49:1
+shuffles: 2490 sequences; nearest hairpin has >= 6 bp in 1584 (64%); of those ending 10-30 nt before the hit: 496 (20% of all)
+   gap to the hit, median 6.0, quartiles 2-13; pairs median 10.0; G-C pairs median 6.0; energy median -7.5
+   gaps in 5-nt bins: 0-4:648  5-9:385  10-14:230  15-19:140  20-24:78  25-29:41  30-34:42  35-39:13  40-44:5  45-49:2

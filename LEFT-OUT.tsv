@@ -1,0 +1,15 @@
+# Files of the private working repository (commit 649d5e5) that this release leaves out, and why.
+# Paths are as they were in the private repository. Scrubbed copies (included with changes) are listed in each folder's MANIFEST.tsv instead.
+private_path	reason	where the result is given instead
+results/y01/exclusions/trna/RF00005.nohmm.tbl, RF00023.nohmm.tbl, RF01852.nohmm.tbl	Infernal table footers hold absolute paths of the machine that ran them	TECHNICAL-SUMMARY.md (atpE leader, Ruled out)
+results/y14/exclusions/trna/RF00005.nohmm.tbl, RF00023.nohmm.tbl, RF01852.nohmm.tbl	same reason	TECHNICAL-SUMMARY.md (rplL leader, Ruled out)
+results/y14/upstream/covary_report.txt	holds absolute paths of the machine that ran it	folds/rplL-leader/checks/upstream/ (the alignment and R-scape output it reports on)
+prereg/archaea/ncbi_sulfolobaceae_not_in_gtdb_r232.tsv	list of NCBI assemblies screened for the hairpin test; one note in it names a bacterial type strain outside this study's environmental scope	folds/sulfolobaceae-hairpin/genomes/add.tsv and skani/ (the 10 assemblies actually added)
+results/archaea_q00303/rfam_relaxed/scan.tbl, queries.fa	the loose Rfam scan's table names families unrelated to this study	article Section 3.3 and TECHNICAL-SUMMARY.md: only unrelated families, closest at E 0.39, outside the hairpin
+results/archaea_q00303/<other machine's folder>/ (run script, log, patches, versions)	name the other machine, its user and its paths	article Section 3.5 (tool versions and the two machines)
+results/archaea_wave1/<other machine's folder>/	same reason	article Section 3.5
+results/archaea_wave1/two_machines.txt	names both machines throughout	article Section 3.5 (near-tied hits, 118.2 against 118.8 bits)
+results/archaea_q00303/dar2016/prefetch_dar2016.sh, logs/run.log, logs/curl.err	hold machine paths and download logs	folds/sulfolobaceae-hairpin/checks/term-seq/run_dar2016.sh (scrubbed) and report.txt
+results/archaea_wave1/candidates_archaea.tsv, novelty_archaea.tsv, crispr_periods.txt; results/archaea_crispr_check.txt	not selected for this first release; not checked line by line for publication	article Section 3.5 and TECHNICAL-SUMMARY.md
+data/	genomes, sequence databases and search outputs, many gigabytes; all inputs are public (NCBI, GTDB r232, Rfam 15.1, ENA/SRA)	genome accession lists in each fold's genomes/
+LOG.md, BRIEF.md, README.md (private)	private working documents that name machines and internal tools	TECHNICAL-SUMMARY.md (scrubbed copy of FINDINGS.md) and docs/index.html

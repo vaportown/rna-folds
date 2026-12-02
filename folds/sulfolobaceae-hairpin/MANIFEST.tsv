@@ -1,0 +1,69 @@
+# folds/sulfolobaceae-hairpin: private id y24 q00303 (y24_q00303_623013_623118_f)
+# private repository commit 649d5e5; frozen files unchanged since commit 02988ed
+# how: byte-identical = copied unchanged; scrubbed = copied with the edits in 'note'; regenerated = written for this release from the named source
+# source: private:<path> = file in the private repository at that commit; private-data:<path> = file in its untracked data directory; rerun/<path> = R-scape run for this release; release:<path> = file made for this release, at that path in this repository
+path	sha256	source	how	note
+checks/term-seq/bins_plus.tsv	6678bcfcf8fe867eff103f2507f4891bdda1b00b6c6014a379b9eba80f2b91ed	private:results/archaea_q00303/dar2016/bins_plus.tsv	byte-identical	
+checks/term-seq/coverage_window.tsv	5d54244b6deec2c8ffdc98fc03c2bbc6ba10b759fbdc74c5b9160503092ea0e5	private:results/archaea_q00303/dar2016/coverage_window.tsv	byte-identical	
+checks/term-seq/ends_window.tsv	b84507baf276c14aae5e46c8968b075fb902f3de393285f6b9fb9930308eb4c5	private:results/archaea_q00303/dar2016/ends_window.tsv	byte-identical	
+checks/term-seq/fragstarts.txt	0b3f1a638850d846a8e3a4f0fb0e0d645088955798ecf084d2e3e26e71613817	private:results/archaea_q00303/dar2016/fragstarts.txt	byte-identical	
+checks/term-seq/gene_end_peaks.tsv	7a5810345fbe9c364353984926fe4c38cb85bc10c584379099199a1de014d592	private:results/archaea_q00303/dar2016/gene_end_peaks.tsv	byte-identical	
+checks/term-seq/logs/map_s_acido_1.out	7e754dca9247b8e8420e988b5554553abb75b259da3bffd5ca8b87bf3ba47bfa	private:results/archaea_q00303/dar2016/logs/map_s_acido_1.out	byte-identical	bowtie2 alignment summary
+checks/term-seq/logs/map_s_acido_2.out	75fd0b367e81daa9fefa35441f5d4bdbb55a1de6089de9a4acde3a2e672b071f	private:results/archaea_q00303/dar2016/logs/map_s_acido_2.out	byte-identical	bowtie2 alignment summary
+checks/term-seq/logs/map_s_acido_3.out	fd109a25b9f9ec16ad4cce993a801f21e49068017d3e255f89119c58539924af	private:results/archaea_q00303/dar2016/logs/map_s_acido_3.out	byte-identical	bowtie2 alignment summary
+checks/term-seq/ncbi_gff_md5checksums.txt	fe59d8fa3d1946abbc0a79091f54935f4e308fc944eefb75f272ac02c5a51784	private:results/archaea_q00303/dar2016/ncbi_gff_md5checksums.txt	byte-identical	
+checks/term-seq/report.txt	877a49aee7408a698a1408d071f8905e947c0cf84e7c21147687c6385652e143	private:results/archaea_q00303/dar2016/report.txt	byte-identical	
+checks/term-seq/run_dar2016.sh	a8fcd6071c0600a254775ef72ebbb7565f30cfeba6f37945f5cfb30ce258edcd	private:results/archaea_q00303/dar2016/run_dar2016.sh	scrubbed	comment naming the machine and session replaced by 'another machine'; fixed root path replaced by RNA_FOLDS_ROOT (default: current directory); package-manager binary path replaced by ${MAMBA:-mamba}; private repository name replaced by 'the project'
+checks/term-seq/runs.tsv	3b6d30174581ca408c478a1f1f14db58951c074d3367015edf1d013a1c0ae215	private:results/archaea_q00303/dar2016/runs.tsv	byte-identical	
+checks/term-seq/windows.txt	8919c504471dd0d062d7b288d7d7d8c760ac3e68160e83a3b744feff81c57b46	private:results/archaea_q00303/dar2016/windows.txt	byte-identical	
+checks/u-run/copies.tsv	3a50708615ef73d6cb64776c987ff7c28efc531311eb29a7887ce11bdc1ae906	private:results/archaea_q00303/tail/copies.tsv	byte-identical	post hoc check, made after seeing the Term-seq data
+checks/u-run/genera.tsv	4719dd36bca5d0f681e21f02ee49c9a3073ac423fc45f1e869abda98ffbcc5eb	private:results/archaea_q00303/tail/genera.tsv	byte-identical	post hoc check, made after seeing the Term-seq data
+checks/u-run/summary.txt	e6d92d2058675dfb549815f33d3cda64b31a74126b500f798ae4b0ee9a087945	private:results/archaea_q00303/tail/summary.txt	byte-identical	post hoc check, made after seeing the Term-seq data
+context/context.m8	d255802f680578795efa1e87956ba527aac346115c2543483e1946ca8c2f3f69	private:results/archaea_q00303/heldout/context.m8	byte-identical	
+context/context.tsv	4e6d66ff0aa716a1bd03fe5bac4ebf7b28da21d2fd927618a46c07fc600f1b42	private:results/archaea_q00303/heldout/context.tsv	byte-identical	
+context/wave1_q00303_context.tsv	3ad8b07da721b5a8046166d0c9bb1ddccce86ce4dde31db2e4cc71b9734a9695	private:results/archaea_wave1/q00303_context.tsv	byte-identical	
+controls/order.txt	c14f5643efa424040624e6975f9ba78bfb6fc581dc26a762751ae7e96480941b	private:results/archaea_q00303/controls/order.txt	byte-identical	registered Sulfolobales coding controls
+controls/results.tsv	536e1465042d0df7149871a1e6318a30933733ad1473a801a2f0db18e07ba2a9	private:results/archaea_q00303/controls/results.tsv	byte-identical	registered Sulfolobales coding controls
+controls/sparse.log	060533204a202b4443e74fe5b99dbae0ca7dfa182ab6d0ff2b200c1822b8e128	private:results/archaea_q00303/controls/sparse.log	byte-identical	registered Sulfolobales coding controls
+controls/verdicts.tsv	6e60f00b5c99a5f90faa6f46d033a3fadcb7e20ab82dcc66d8c11b955b46f4c5	private:results/archaea_q00303/controls/verdicts.tsv	byte-identical	registered Sulfolobales coding controls
+drawings/fig-sulfolobaceae-hairpin-context.svg	18dd223e9a18ac53e6954e196629e51a10deb840a44f278b6369e319b8dc5075	release:docs/assets/figures/fig-sulfolobaceae-hairpin-context.svg	byte-identical	drawn for this release by make_figures.py from the saved alignments
+drawings/fig-sulfolobaceae-hairpin-structure.svg	f4722c6221c2ae34c43e223296ff0024f7000da70a424a3f77161c3c5c72531e	release:docs/assets/figures/fig-sulfolobaceae-hairpin-structure.svg	byte-identical	drawn for this release by make_figures.py from the saved alignments
+frozen/y24_q00303_623013_623118_f.cacofold.sto	2217fdf2f570bdc675f92565ab7fa15234c64493c3990f61ce6954eacbf1ee90	private:prereg/archaea/y24_q00303_623013_623118_f.cacofold.sto	byte-identical	frozen prediction, unchanged since commit 02988ed
+frozen/y24_q00303_623013_623118_f.pairs.tsv	354364ece373cb0189a1cb294c149dae2b813576d8c437b7450760f254b10dfa	private:prereg/archaea/y24_q00303_623013_623118_f.pairs.tsv	byte-identical	frozen prediction, unchanged since commit 02988ed
+frozen/y24_q00303_623013_623118_f.seen.txt	61af9a3d4b0ee1fb115275a1750059ce8b2169f8d72f3f5b2fc0d3660038aa70	private:prereg/archaea/y24_q00303_623013_623118_f.seen.txt	byte-identical	frozen prediction, unchanged since commit 02988ed
+genomes/add.tsv	fdd2face048fc2f97937de62d8ae7fe590cb8fd44447da73d765be1b5c7c03bc	private:results/archaea_q00303/genomes/add.tsv	byte-identical	
+genomes/db.list	aa5ae153fa8dd18bf7fb9b694e470051d0de660dec2ab4dc41c14a3fda082b87	private:results/archaea_q00303/genomes/db.list	byte-identical	
+genomes/genomes_added_fna.sha256	d2e9ee2dd34be016ef270de97e880c5629660530870349e1d186b9302154df6f	private:results/archaea_q00303/genomes/genomes_added_fna.sha256	byte-identical	
+genomes/heldout_hit_genomes.txt	7bb142e8c830a4c8dd3e9539c29aba6fa11ca5ab12d9fcb7de921a3fc2ad1aa9	heldout-test/test.sto	regenerated	assemblies with a held-out hit, from the alignment's row names (25)
+genomes/members.tsv	42bee024625daf62594926ed75f50993c6eafa8746fa9dae39d4d57247fa688a	private:results/archaea_q00303/genomes/members.tsv	byte-identical	
+genomes/skani/added.tsv	ef8c374aa9493a690db0cb4e0b42074de25cb93ea7f66519c91e821a2cbb699c	private:results/archaea_q00303/genomes/skani/added.tsv	byte-identical	
+genomes/skani/assign.tsv	046d3b473cbe518acea231d9beb1e68be25da336c0433d58c1ad0a1a52262b1c	private:results/archaea_q00303/genomes/skani/assign.tsv	byte-identical	
+genomes/skani/skani_reps.tsv	dd4288a7c50bf72bd34857b5a6dceb1cae4aa7e5e1b9896406ac4996da34769a	private:results/archaea_q00303/genomes/skani/skani_reps.tsv	scrubbed	genome file paths shortened to genomes/<accession>.fna.gz; numbers and names unchanged
+genomes/skani/skani_rest.tsv	9333e6c6754199975ef78ceb137d2d3a3be0ff369aaf529fd8c10073a11597e7	private:results/archaea_q00303/genomes/skani/skani_rest.tsv	scrubbed	genome file paths shortened to genomes/<accession>.fna.gz; numbers and names unchanged
+genomes/skani/skani_version.txt	cbf7755ec2b7a023a8fb1e36ff4764a7d6289b8e836b4247dfd00a48fc0fd3e3	private:results/archaea_q00303/genomes/skani/skani_version.txt	scrubbed	absolute paths in the two recorded commands reduced to file names
+heldout-test/hits.fa	5bc2e765356a12488c957565926b1029389387eed1557fd05be7abea7d2cfa4c	private:results/archaea_q00303/heldout/hits.fa	byte-identical	
+heldout-test/hits.tbl	4e588bbff6edcef56fdc09ea1c67e0e0048018a4bb7d7dd59b1d8edfa87f5869	private:results/archaea_q00303/heldout/hits.tbl	scrubbed	footer only: binary path reduced to 'cmsearch'; working directory replaced by '(project data directory)'
+heldout-test/hits_report.tsv	53269e8dcd3f39d6774d9aaefd05651c782f21384257b2c70174a99c2068d905	private:results/archaea_q00303/heldout/hits_report.tsv	byte-identical	
+heldout-test/overlap.tsv	ffc039875e252fbd3996eec6e4dad389796e1fb1b031ce417913b79a09c1b5ab	private:results/archaea_q00303/heldout/overlap.tsv	byte-identical	
+heldout-test/report.txt	3ca4f010713ed838f321cdd610927bff7e585ee4fce8049fb2031e1a30a20aef	private:results/archaea_q00303/heldout/report.txt	byte-identical	
+heldout-test/results.tsv	ab388a54b9e9f5432345042ac1caf0305af352d71697d556fed414f61315de21	private:results/archaea_q00303/heldout/results.tsv	byte-identical	
+heldout-test/subset.tsv	667aa94af78be708dc5149ab11230dd2dc0217e3fdde9fa53e8ee9085bf8099f	private:results/archaea_q00303/heldout/subset.tsv	byte-identical	
+heldout-test/subset_80.rscape.out	02bda1f2bd2bcc0724ce3c74d2c389ed2188e7cb2eeb56443a85aa7763cad00f	private:results/archaea_q00303/heldout/subset_80.rscape.out	byte-identical	
+heldout-test/subset_85.rscape.out	aa66e699da003254d6509a612065470db81bd939782623ed2363ac8a36652da6	private:results/archaea_q00303/heldout/subset_85.rscape.out	byte-identical	
+heldout-test/subset_90.rscape.out	61e6405c444984d186ecbe7a203ade10b33462b0b6a6fec2ac79cf0a499a4eb9	private:results/archaea_q00303/heldout/subset_90.rscape.out	byte-identical	
+heldout-test/test.rscape.out	59f33272427b4c76b7e2758a89938d28bd580f6028577e5d7bfd762937515a26	private:results/archaea_q00303/heldout/test.rscape.out	byte-identical	saved R-scape output of the registered test (a rerun here gave the same bytes)
+heldout-test/test.sto	ac6712e7b6c033449b193ddca1ada76062e2ccc19c67f8a661657700b7e620b4	private:results/archaea_q00303/heldout/test.sto	byte-identical	held-out alignment of the registered test
+heldout-test/verdicts.tsv	fa04225763f53921b4af995d2f1855cd6d046c497c594cabc71fa10a41459277	private:results/archaea_q00303/heldout/verdicts.tsv	byte-identical	
+model/frozen.noss.cm	19216f72efdfd4b741ab5f6bebfb66f3427cf81e0cf0d2ad0c3b9196554ffc42	private-data:data/work/three_alignments_q00303/frozen.noss.cm	scrubbed	structure-blind model rebuilt from the frozen alignment with the registered command; the registered test's own copy was built on another machine and is not included; NOT calibrated (no E-values; use bit scores or --hmmonly); COM lines: absolute paths of the cmbuild/cmcalibrate binaries and inputs replaced by their file names; nothing else changed
+three-alignments/align_effect.txt	f203dffd9231563c5b9e5397d208e360e703be6c710734162e57579d4b3940a3	private:results/archaea_q00303/three_alignments/align_effect.txt	byte-identical	
+three-alignments/mafft.R2R.svg	6ee910b9b0b1115e41cbc4edafbe37fc145461d1a23a8f2d5c3b8cfafa779497	private:results/archaea_q00303/three_alignments/mafft.R2R.svg	byte-identical	
+three-alignments/mafft.power	9cb0c480f69019695b296b4796550a7f87be9e19c58ce1a04383893cd597007e	private:results/archaea_q00303/three_alignments/mafft.power	byte-identical	
+three-alignments/mafft.rscape.out	fe51eb2e5bb5e4db3d941b4892f2147edac994f06023e0f206b95fb39859f0bd	private:results/archaea_q00303/three_alignments/mafft.rscape.out	byte-identical	
+three-alignments/mafft.test.sto	7c6ca0e7f1be635e1e7e07b5cd697b86e4d1c9d41dbcbf010484f327bd717817	private:results/archaea_q00303/three_alignments/mafft.test.sto	byte-identical	
+three-alignments/seqonly.R2R.svg	db23c6c69342fe4303cf693bba1697f1d9aff2c08c9390a2c59369b25255061e	private:results/archaea_q00303/three_alignments/seqonly.R2R.svg	byte-identical	
+three-alignments/seqonly.power	55c529a9d68243bb2c3c699079b49408206f5d1dbe491644ea22f62beee4e1ad	private:results/archaea_q00303/three_alignments/seqonly.power	byte-identical	
+three-alignments/seqonly.rscape.out	9b0ad7e32c92ce590ccbc20c30069a156a109608bff1b4b518c99a14666e697c	private:results/archaea_q00303/three_alignments/seqonly.rscape.out	byte-identical	
+three-alignments/seqonly.test.sto	ac6712e7b6c033449b193ddca1ada76062e2ccc19c67f8a661657700b7e620b4	private:results/archaea_q00303/three_alignments/seqonly.test.sto	byte-identical	
+three-alignments/struct.power	8c191038e78bc9560457086f0338f01b53769c29a32bd3f3e80b640abe0b7fc7	private:results/archaea_q00303/three_alignments/struct.power	byte-identical	
+three-alignments/struct.rscape.out	82429ec43587387dee05ced8a21a9d7415d459b2a3763c8fd16bd0a0e73a419a	private:results/archaea_q00303/three_alignments/struct.rscape.out	byte-identical	
+three-alignments/struct.test.sto	991d37a9f2e8b01b7554292ed159d883475863a20db2d8c8198d495cbf264583	private:results/archaea_q00303/three_alignments/struct.test.sto	byte-identical	

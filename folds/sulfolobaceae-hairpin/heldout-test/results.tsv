@@ -1,0 +1,2 @@
+lead	label	candidates	heldout	hits	genomes	identical	mapped	frozen_pairs	nseq	avgid	sig_frozen	sig_helices	expected	verdict	status
+y24_q00303_623013_623118_f	dense	777337	742049	26	25	0	17	17	26	61.2	62-70:6.6e-07(h2),61-71:7.7e-05(h2),47-85:0.0012(h1),48-84:0.0012(h1),59-73:0.0077(h2),58-74:0.018(h2)	h1:2,h2:4	3.5	supported	ok

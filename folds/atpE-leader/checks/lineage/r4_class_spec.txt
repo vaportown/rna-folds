@@ -1,0 +1,16 @@
+leaders 549, no taxonomy 0, hits 400, hits among leaders 400
+  Terriglobia             400/418  96%
+  Holophagae                0/54   0%
+  Vicinamibacteria          0/29   0%
+  Blastocatellia            0/26   0%
+  Thermoanaerobaculia       0/22   0%
+Terriglobia orders:
+  Terriglobales           179/185 
+  Bryobacterales          126/130 
+  Acidiferrales            43/45  
+  UBA7540                  25/31  
+  Versatilivoradales        7/7   
+  20CM-2-55-15              7/7   
+  2-12-FULL-54-10           6/6   
+  JAIQFV01                  4/4   
+  JAJPHL01                  3/3   

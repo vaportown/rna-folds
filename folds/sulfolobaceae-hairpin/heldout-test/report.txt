@@ -1,0 +1,27 @@
+# analysis/archaea_q00303_heldout.py (post hoc; reported beside the verdict, never instead of it)
+26 held-out hits in 25 genomes
+by source (3): list 1 16, list 2 9, database 1
+by family (2): Sulfolobaceae 25, Acidilobaceae 1
+by genus (14): Sulfurisphaera 4, (none named) 4, Saccharolobus 4, Metallosphaera 3, Aramenus 2, Acidianus 1, JAPNVD01 1, Sulfuracidifex 1, Sulfolobus 1, Sulfodiicoccus 1, JAWARQ01 1, Acd1 1, HS-7 1, Caldisphaera 1
+genera of the 32 seen genomes (11): Acd1, Acidianus, Aramenus, JAPYVG01, Metallosphaera, Saccharolobus, Stygiolobus, Sulfodiicoccus, Sulfolobus, Sulfuracidifex, Sulfurisphaera
+named held-out genera not among them (4): Caldisphaera, HS-7, JAPNVD01, JAWARQ01
+held-out genomes searched: 713 of 745; with a hit: 25
+  Acidilobaceae, database: 2 held-out genomes, 0 with a hit
+  Acidilobaceae, list 1: 65 held-out genomes, 1 with a hit
+  Sulfolobaceae, database: 1 held-out genomes, 1 with a hit
+  Sulfolobaceae, list 1: 15 held-out genomes, 14 with a hit
+  Sulfolobaceae, list 2: 10 held-out genomes, 9 with a hit
+  held-out genomes of other families: 620, none with a hit
+held-out Sulfolobaceae genomes without a hit (size rank among the 25 added ones, median size 1.86 Mb):
+  GCA_038730935.1 (list 2, genus not named): 1.20 Mb in 314 contigs, rank 3
+  GCA_039793765.1 (list 1, genus Acd1): 0.80 Mb in 65 contigs, rank 1
+test.sto: 26 sequences, 26 with 8 nt after the stem (column 89 of 109); 4 or more U in them: 0; commonest: GGGUCCCC 14, GGGUCACC 5, GGGUCCCA 4, GGGUUCUA 1, GGGUCUAC 1
+y24_q00303_623013_623118_f.cacofold.sto: 32 sequences, 32 with 8 nt after the stem (column 111 of 140); 4 or more U in them: 0; commonest: GGGUCCCC 22, GGGUCCCA 6, GGGUCCUA 2, GGGUCACC 2
+
+# analysis/pair_types.py (post hoc): pair types at the frozen pairs, as read and on the other strand
+results/archaea_q00303/heldout/test.sto: 26 sequences, 17 pairs, 440 paired cells without gaps
+  as read (+):          Watson-Crick 330, G-U/U-G 43, mismatch 67 (A-C/C-A 9)
+  reverse complement:   Watson-Crick 330, G-U/U-G 9, mismatch 101 (A-C/C-A 43)
+prereg/archaea/y24_q00303_623013_623118_f.cacofold.sto: 32 sequences, 17 pairs, 540 paired cells without gaps
+  as read (+):          Watson-Crick 414, G-U/U-G 50, mismatch 76 (A-C/C-A 6)
+  reverse complement:   Watson-Crick 414, G-U/U-G 6, mismatch 120 (A-C/C-A 50)

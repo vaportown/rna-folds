@@ -1,0 +1,83 @@
+# R-scape :: RNA Structural Covariation Above Phylogenetic Expectation
+# R-scape 2.0.4.a (Dec 2023)
+# Copyright (C) 2016 Howard Hughes Medical Institute.
+# Freely distributed under the GNU General Public License (GPLv3).
+gnuplot not found. Some plots will not display
+#-------------------------------------------------------------------------------------------------------
+# MSA up nseq 676 (676) alen 72 (282) avgid 40.23 (31.14) nbpairs 0 (0)
+# One-set statistical test (all pairs are tested as equivalent) 
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,126.77]     [1 | 0 0 1 | 0.00 0.00 0.00] 
+#
+#       left_pos       right_pos        score          E-value           pvalue       substitutions      power
+#--------------------------------------------------------------------------------------------------------------
+~	     262	     264	126.76511	0.0141401	5.53212e-06	147		1.00
+
+# The given structure
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::
+#
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+#
+# BPAIRS 0
+# avg substitutions per BP  0.0
+# BPAIRS expected to covary 0.0 +/- 0.0
+# BPAIRS observed to covary 0
+#
+# RMs = 0 L = 266
+# Number of covarying pairs = 1
+
+RBGJ3J4 CYK J3=-106.028053 J4=-112.463905 JJ=-119.960182 MJ=-106.700653 P=-105.117043 M1=-inf R=-99.772339 F5=-inf F0=-inf S=-99.336205 | i=6 j=64 d=59 L=72 | covct 0 0
+RBGJ3J4 CYK J3=-107.545113 J4=-113.980965 JJ=-121.477242 MJ=-108.217712 P=-106.239395 M1=-inf R=-101.289398 F5=-inf F0=-inf S=-100.877953 | i=5 j=64 d=60 L=72 | covct 0 0
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.95,126.77]     [0 | 1 1 1 | 100.00 100.00 100.00] 
+#
+# in_fold in_given   left_pos       right_pos      score           E-value    pvalue       substitutions      power
+#-----------------------------------------------------------------------------------------------------------------------
+*	~	       262	       264	126.76511	0.0141401	5.53212e-06	147		1.00
+
+# The predicted CaCoFold structure
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#
+# SS_cons :::::::::::::::::::::<_>::::::::::::::::::
+#
+
+# Power analysis of CaCoFold structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+     *    262		264		147		1.00
+#
+# BPAIRS 1
+# avg substitutions per BP  147.0
+# BPAIRS expected to covary 1.0 +/- 0.0
+# BPAIRS observed to covary 1
+#
+# RMs = 1 L = 266
+
+# RM 262-264, nbp = 1 nbp_cov = 1
+# aggregated NONE
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<_>::
+        :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::<_>::

@@ -1,0 +1,1 @@
+y14_q01540_3273249_3273356	rplL_opitutales_dense	recorded=supported	frozen=supported	significant=10	distinct_columns=20	dropped=none	posthoc=supported

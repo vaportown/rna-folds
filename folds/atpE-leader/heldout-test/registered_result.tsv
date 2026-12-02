@@ -1,0 +1,2 @@
+lead	label	candidates	heldout	hits	genomes	identical	mapped	frozen_pairs	nseq	avgid	sig_frozen	sig_helices	expected	verdict	status
+y01_q01321_2623386_2623550	dense_terriglobia	1602387	1474627	194	192		39	39	194	63.41	62-80:1.8e-09(h4),61-81:2.4e-09(h4),63-79:6.3e-08(h4),65-77:0.00016(h4),53-92:0.0016(h2)	h2:1,h4:4	13.3	supported	ok

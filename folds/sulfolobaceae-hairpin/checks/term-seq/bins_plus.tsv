@@ -1,0 +1,8 @@
+bin	start	end	s_acido_1	s_acido_1_clip1to3	s_acido_2	s_acido_2_clip1to3	s_acido_3	s_acido_3_clip1to3
+inside Saci_0943	755140	755454	3594	423	1197	176	2228	214
+after its stop, before the hairpin	755455	755463	11	1	3	0	9	0
+inside the hairpin's paired span	755464	755509	46	5	10	5	23	0
+between the hairpin and the U-run	755510	755518	1400	60	684	25	666	30
+in the U-run	755519	755522	1547	37	525	23	680	14
+after the U-run, up to Saci_0944's stop	755523	755606	1474	137	581	78	906	80
+further on, across Saci_0944	755607	755834	2689	146	1574	89	3489	175

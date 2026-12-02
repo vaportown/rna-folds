@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="227" viewBox="0 0 440 182" role="img" aria-labelledby="t d">
+<title id="t">Genome context of the atpE leader</title>
+<desc id="d">In Edaphobacter paludis the fold lies in the 127-nucleotide spacer between atpB and atpE, at 2,623,450 to 2,623,502, ending 9 nucleotides before the nearer candidate Shine-Dalgarno sequence; atpE starts at 2,623,531. Drawn to scale; genes truncated.</desc>
+<style>text{font-family:'Latin Modern Roman', 'Computer Modern Serif', 'CMU Serif', Georgia, 'Times New Roman', serif}
+.f-none{fill:none}.s-none{stroke:none}.lab{font-size:11px;font-style:italic}.leg,.legm{font-size:10.5px}
+
+.g{stroke-width:0.8}.gl{font-size:11px;font-style:italic}.dna{stroke-width:1.2}
+.hp{fill:none;stroke-width:2.2;stroke-linejoin:round}.brk{stroke-width:1;fill:none}
+.t1{font-size:12px}.t2{font-size:10.5px}.ta{font-size:11px;font-weight:bold}
+.dim{stroke-width:0.8;fill:none}.dimt{font-size:10px}
+.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#1b1b1b}.f-red{fill:#c40000}.f-grey{fill:#77727f}.f-paper{fill:#ffffff}.f-sig{fill:#86d593}.f-hel{fill:#d6f6d0}.s-ink,.brk,.ar{stroke:#1b1b1b}.s-grey{stroke:#77727f}.legm,.t2,.s,.dimt{fill:#5f5b66}.dim{stroke:#5f5b66}.g{fill:#ddd8ce;stroke:#1b1b1b}.dna{stroke:#9a968f}.hp{stroke:#1d6b3a}.ta,.acc{fill:#1d6b3a}.box{fill:#f3f1ec;stroke:#9a968f}.frz{fill:#f3f1ec;stroke:#1d6b3a}
+@media (prefers-color-scheme: dark){.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#e9e6e1}.f-red{fill:#ff7b6c}.f-grey{fill:#a29eab}.f-paper{fill:none}.f-sig{fill:#2f7d46}.f-hel{fill:#22472a}.s-ink,.brk,.ar{stroke:#e9e6e1}.s-grey{stroke:#a29eab}.legm,.t2,.s,.dimt{fill:#aaa5b0}.dim{stroke:#aaa5b0}.g{fill:#3b3a40;stroke:#e9e6e1}.dna{stroke:#77736d}.hp{stroke:#6fd08f}.ta,.acc{fill:#6fd08f}.box{fill:#26252a;stroke:#77736d}.frz{fill:#26252a;stroke:#6fd08f}}</style>
+<text class="t1" x="20" y="18"><tspan font-style="italic">Edaphobacter paludis</tspan>, NZ_CP121194.1, atpE’s strand</text>
+<path class="dna" d="M 20.0 92 L 420.0 92"/>
+<polygon class="g" points="20.0,84.0 114.3,84.0 124.3,92.0 114.3,100.0 20.0,100.0"/>
+<path class="brk" d="M 22.0 82.0 l -4 20.0"/>
+<text class="gl" x="72.1" y="96.0" text-anchor="middle">atpB</text>
+<polygon class="g" points="307.1,84.0 410.0,84.0 420.0,92.0 410.0,100.0 307.1,100.0"/>
+<path class="brk" d="M 422.0 82.0 l -4 20.0"/>
+<text class="gl" x="363.6" y="96.0" text-anchor="middle">atpE</text>
+<path class="hp" d="M 191.4 90.0 L 216.2 64.0 A 12.4 12.4 0 1 1 241.0 64.0 L 265.7 90.0"/>
+<text class="ta" x="228.6" y="44" text-anchor="middle">atpE leader</text>
+<path class="dim" d="M 125.7 116.0 L 305.7 116.0 M 125.7 113.0 L 125.7 119.0 M 305.7 113.0 L 305.7 119.0"/><text class="dimt" x="215.7" y="112.0" text-anchor="middle">127-nt spacer</text>
+<text class="t2" x="228.6" y="136" text-anchor="middle">fold 2,623,450–2,623,502</text>
+<text class="t2" x="20" y="158">atpE starts at 2,623,531.</text>
+<text class="t2" x="20" y="174">The fold ends 9 nt before the nearer candidate Shine–Dalgarno sequence.</text>
+</svg>

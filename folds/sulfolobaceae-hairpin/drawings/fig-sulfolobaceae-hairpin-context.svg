@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="250" viewBox="0 0 440 200" role="img" aria-labelledby="t d">
+<title id="t">Genome context of the Sulfolobaceae hairpin</title>
+<desc id="d">In Acidianus sulfidivorans JP7 the hairpin (623,058 to 623,104) lies 28 nucleotides past the end of DFR86_RS14875, a 300-nucleotide gene for a hypothetical protein on the same strand, and 85 nucleotides before the end of the convergent gene DFR86_RS14880 for an Lrp/AsnC ligand-binding domain protein. An aCcr1-family gene lies beyond DFR86_RS14875 on the other strand. Drawn to scale.</desc>
+<style>text{font-family:'Latin Modern Roman', 'Computer Modern Serif', 'CMU Serif', Georgia, 'Times New Roman', serif}
+.f-none{fill:none}.s-none{stroke:none}.lab{font-size:11px;font-style:italic}.leg,.legm{font-size:10.5px}
+
+.g{stroke-width:0.8}.gl{font-size:11px;font-style:italic}.dna{stroke-width:1.2}
+.hp{fill:none;stroke-width:2.2;stroke-linejoin:round}.brk{stroke-width:1;fill:none}
+.t1{font-size:12px}.t2{font-size:10.5px}.ta{font-size:11px;font-weight:bold}
+.dim{stroke-width:0.8;fill:none}.dimt{font-size:10px}
+.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#1b1b1b}.f-red{fill:#c40000}.f-grey{fill:#77727f}.f-paper{fill:#ffffff}.f-sig{fill:#86d593}.f-hel{fill:#d6f6d0}.s-ink,.brk,.ar{stroke:#1b1b1b}.s-grey{stroke:#77727f}.legm,.t2,.s,.dimt{fill:#5f5b66}.dim{stroke:#5f5b66}.g{fill:#ddd8ce;stroke:#1b1b1b}.dna{stroke:#9a968f}.hp{stroke:#1d6b3a}.ta,.acc{fill:#1d6b3a}.box{fill:#f3f1ec;stroke:#9a968f}.frz{fill:#f3f1ec;stroke:#1d6b3a}
+@media (prefers-color-scheme: dark){.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#e9e6e1}.f-red{fill:#ff7b6c}.f-grey{fill:#a29eab}.f-paper{fill:none}.f-sig{fill:#2f7d46}.f-hel{fill:#22472a}.s-ink,.brk,.ar{stroke:#e9e6e1}.s-grey{stroke:#a29eab}.legm,.t2,.s,.dimt{fill:#aaa5b0}.dim{stroke:#aaa5b0}.g{fill:#3b3a40;stroke:#e9e6e1}.dna{stroke:#77736d}.hp{stroke:#6fd08f}.ta,.acc{fill:#6fd08f}.box{fill:#26252a;stroke:#77736d}.frz{fill:#26252a;stroke:#6fd08f}}</style>
+<text class="t1" x="20" y="18"><tspan font-style="italic">Acidianus sulfidivorans</tspan> JP7, NZ_CP029288.2</text>
+<path class="dna" d="M 20.0 84 L 420.0 84"/>
+<polygon class="g" points="41.2,90.0 97.0,90.0 97.0,104.0 41.2,104.0 31.2,97.0"/>
+<text class="gl" x="64.1" y="101.0" text-anchor="middle">aCcr1</text>
+<polygon class="g" points="150.8,64.0 252.6,64.0 262.6,71.0 252.6,78.0 150.8,78.0"/>
+<text class="gl" x="206.7" y="75.0" text-anchor="middle">DFR86_RS14875</text>
+<polygon class="g" points="332.8,90.0 408.8,90.0 408.8,104.0 332.8,104.0 322.8,97.0"/>
+<text class="gl" x="365.8" y="101.0" text-anchor="middle">Lrp/AsnC</text>
+<path class="hp" d="M 273.5 78.0 L 279.1 44.0 A 3.0 3.0 0 1 1 285.1 44.0 L 290.7 78.0"/>
+<text class="ta" x="282.1" y="34" text-anchor="middle">hairpin</text>
+<text class="t2" x="20" y="124">upper genes on the + strand (→), lower on the − strand (←)</text>
+<text class="t2" x="20" y="140">hypothetical protein (300 nt) ends 28 nt before the hairpin (623,058–623,104);</text>
+<text class="t2" x="20" y="154">the convergent Lrp/AsnC-domain gene ends 85 nt after it.</text>
+<text class="t2" x="20" y="170">In <tspan font-style="italic">S. acidocaldarius</tspan>, the one species measured, this gene’s</text>
+<text class="t2" x="20" y="184">message often ends just after the hairpin (Term-seq data).</text>
+</svg>

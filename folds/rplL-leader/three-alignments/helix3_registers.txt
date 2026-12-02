@@ -1,0 +1,42 @@
+seqonly.test.sto: 541 rows; folding columns 42-64 of each alone
+   48-63: canonical 517 (96%), other 23, gap 1; commonest GC 412, AU 66, GU 29, AC 16
+   49-62: canonical 300 (55%), other 241, gap 0; commonest UA 172, CC 139, CG 61, UG 37
+   50-61: canonical 316 (58%), other 225, gap 0; commonest CG 204, GA 119, UA 72, GG 61
+   51-60: canonical 457 (84%), other 84, gap 0; commonest CG 266, UA 115, UG 48, CC 23
+   52-59: canonical 366 (68%), other 162, gap 13; commonest CG 143, UA 134, UC 55, GC 46
+   50-62: canonical 381 (70%), other 160, gap 0; commonest GC 178, CA 127, CG 86, UA 66
+   51-61: canonical 431 (80%), other 110, gap 0; commonest CG 260, UA 147, CA 60, UG 17
+   52-60: canonical 428 (79%), other 109, gap 4; commonest CG 163, UA 116, UG 106, GG 42
+   47-64: canonical 471 (87%), other 70, gap 0; commonest CG 235, UG 233, CA 56, AA 6
+   column pairs the rows' own folds make (rows of 541):
+     48-63:444  50-61:280  49-62:277  51-60:251  47-64:227  51-61:190  52-60:187  50-62:187  53-59:184  52-59:180  54-58:127  53-58:81
+   commonest folds over columns 42-64:
+     .....((.(((((...)))))))  112
+     ......((((..--....)))).  44
+     .....((.((((.....))))))  39
+     ......((((((....)))))).  33
+     ......(((((.--...))))).  33
+     .....(((((((....)))))))  28
+     ......(((((......))))).  18
+     .....((((((.--...))))))  12
+
+mafft.test.sto: 541 rows; folding columns 51-71 of each alone
+   57-70: canonical 517 (96%), other 24, gap 0; commonest GC 415, AU 66, GU 26, AC 16
+   58-69: canonical 306 (57%), other 235, gap 0; commonest UA 172, CC 139, CG 69, UG 33
+   59-68: canonical 321 (59%), other 219, gap 1; commonest CG 208, GA 122, UA 71, GG 59
+   60-67: canonical 450 (83%), other 74, gap 17; commonest CG 254, UA 116, UG 46, CC 29
+   61-66: canonical 357 (66%), other 144, gap 40; commonest UA 142, CG 133, UC 49, GC 48
+   59-69: canonical 392 (72%), other 148, gap 1; commonest GC 178, CA 119, CG 95, UA 66
+   61-67: canonical 429 (79%), other 72, gap 40; commonest CG 160, UA 114, UG 101, GG 30
+   56-71: canonical 469 (87%), other 72, gap 0; commonest UG 233, CG 233, CA 59, AA 10
+   column pairs the rows' own folds make (rows of 541):
+     57-70:452  59-68:281  58-69:279  60-67:245  56-71:228  61-67:192  60-68:191  59-69:191  62-66:186  61-66:169
+   commonest folds over columns 51-71:
+     .....((.((((...))))))  165
+     ......(((((....))))).  110
+     ......((((......)))).  48
+     .....((((((....))))))  46
+     .....................  37
+     ......(((----....))).  12
+     ......(((........))).  11
+     ......((((--....)))).  11

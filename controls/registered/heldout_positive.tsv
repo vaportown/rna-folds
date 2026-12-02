@@ -1,0 +1,5 @@
+lead	label	candidates	heldout	hits	genomes	identical	mapped	frozen_pairs	nseq	avgid	sig_frozen	sig_helices	expected	verdict	status
+RLC-53-1	rpmI_akk	133	133	0	0	0	0	57						untested	
+RLC-53-1_caco	rpmI_akk	133	133	0	0	0	0	53						untested	
+SRC-36-2	pntA_strepto	118	118	5	5	0	27	27	5	76.01			0.0	untested	ok
+SRC-36-2_caco	pntA_strepto	118	118	5	5	0	37	37	5	76.01			0.0	untested	ok

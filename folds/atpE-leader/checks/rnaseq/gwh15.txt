@@ -1,0 +1,14 @@
+gwh15: 2 run(s); atpE reads + 20522, - 27301 (57% on one strand): unstranded
+   atpB, last 150 nt    1961331-1961480 (150 nt)  mean     84.3  =  0.54 of atpE
+   atpB end to y01      1961481-1961557 ( 77 nt)  mean     89.2  =  0.57 of atpE
+   y01 helix 2 span     1961558-1961612 ( 55 nt)  mean    100.3  =  0.64 of atpE
+   y01 to start codon   1961613-1961639 ( 27 nt)  mean    114.1  =  0.73 of atpE
+   atpE, first 100 nt   1961640-1961739 (100 nt)  mean    164.4  =  1.05 of atpE
+   atpE, rest           1961740-1961945 (206 nt)  mean    152.3  =  0.97 of atpE
+   150 nt after atpE    1961946-1962095 (150 nt)  mean     79.9  =  0.51 of atpE
+   10-nt bins from the start codon (share of atpE's mean):
+     -200:0.58  -190:0.61  -180:0.62  -170:0.62  -160:0.63<atpB end  -150:0.63  -140:0.59  -130:0.57  -120:0.60  -110:0.50
+     -100:0.51  -90:0.54<y01  -80:0.63  -70:0.63  -60:0.66  -50:0.64  -40:0.67  -30:0.68  -20:0.72<SD  -10:0.77
+     +0:0.82<ATG  +10:0.80  +20:0.91  +30:0.96  +40:1.08  +50:1.23  +60:1.32  +70:1.25  +80:1.11  +90:1.04
+     +100:0.94  +110:0.93  +120:0.94  +130:0.92  +140:0.86  +150:0.77  +160:0.68  +170:0.69  +180:0.88  +190:1.04
+   RNA 5' ends: not in these files (need window_map v2 for a reverse-stranded library)

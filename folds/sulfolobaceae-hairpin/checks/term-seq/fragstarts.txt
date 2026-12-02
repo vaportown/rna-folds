@@ -1,0 +1,33 @@
+s_acido_1.bam
+  ends 755,510-755,522 (hairpin base and U-run): 2334 fragments, median length 171; 0 (0%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 2311; from the hairpin to the U-run's end (755,464-755,522): 23; after the U-run: 0
+    begin, 20-nt bins (>= 2% of them): 755,120: 123, 755,260: 119, 755,280: 191, 755,300: 180, 755,320: 284, 755,340: 242, 755,360: 307, 755,380: 282, 755,400: 206, 755,420: 64, 755,440: 83, 755,460: 134
+  ends 755,523-755,606 (after the U-run, to Saci_0944's stop): 1157 fragments, median length 197; 61 (5%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 1018; from the hairpin to the U-run's end (755,464-755,522): 61; after the U-run: 78
+    begin, 20-nt bins (>= 2% of them): 755,260: 39, 755,280: 51, 755,300: 61, 755,320: 107, 755,340: 109, 755,360: 141, 755,380: 166, 755,400: 142, 755,420: 52, 755,440: 50, 755,460: 71, 755,480: 30, 755,540: 66
+  ends 755,585-755,620 (second cluster): 1719 fragments, median length 157; 397 (23%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 1107; from the hairpin to the U-run's end (755,464-755,522): 119; after the U-run: 493
+    begin, 20-nt bins (>= 2% of them): 755,300: 48, 755,320: 98, 755,340: 98, 755,360: 123, 755,380: 180, 755,400: 157, 755,420: 58, 755,440: 80, 755,460: 225, 755,480: 47, 755,520: 55, 755,540: 416
+  most frequent fragment beginnings, 755,440-755,620: 755,543 (215), 755,462 (187), 755,461 (89), 755,542 (56), 755,459 (45), 755,541 (33), 755,538 (28), 755,544 (27)
+s_acido_2.bam
+  ends 755,510-755,522 (hairpin base and U-run): 874 fragments, median length 148; 0 (0%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 863; from the hairpin to the U-run's end (755,464-755,522): 11; after the U-run: 0
+    begin, 20-nt bins (>= 2% of them): 755,260: 29, 755,280: 81, 755,300: 60, 755,320: 99, 755,340: 88, 755,360: 115, 755,380: 104, 755,400: 102, 755,420: 18, 755,440: 45, 755,460: 109
+  ends 755,523-755,606 (after the U-run, to Saci_0944's stop): 416 fragments, median length 163; 66 (16%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 306; from the hairpin to the U-run's end (755,464-755,522): 37; after the U-run: 73
+    begin, 20-nt bins (>= 2% of them): 755,280: 15, 755,300: 12, 755,320: 34, 755,340: 31, 755,360: 44, 755,380: 49, 755,400: 55, 755,420: 14, 755,440: 23, 755,460: 37, 755,480: 13, 755,520: 9, 755,540: 61
+  ends 755,585-755,620 (second cluster): 906 fragments, median length 110; 353 (39%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 395; from the hairpin to the U-run's end (755,464-755,522): 84; after the U-run: 427
+    begin, 20-nt bins (>= 2% of them): 755,320: 29, 755,340: 46, 755,360: 36, 755,380: 46, 755,400: 70, 755,420: 19, 755,440: 38, 755,460: 129, 755,480: 20, 755,520: 47, 755,540: 349, 755,560: 35
+  most frequent fragment beginnings, 755,440-755,620: 755,543 (188), 755,462 (124), 755,542 (62), 755,461 (47), 755,538 (24), 755,541 (24), 755,459 (22), 755,544 (19)
+s_acido_3.bam
+  ends 755,510-755,522 (hairpin base and U-run): 982 fragments, median length 175; 0 (0%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 979; from the hairpin to the U-run's end (755,464-755,522): 3; after the U-run: 0
+    begin, 20-nt bins (>= 2% of them): 755,240: 24, 755,260: 45, 755,280: 107, 755,300: 85, 755,320: 141, 755,340: 131, 755,360: 104, 755,380: 117, 755,400: 60, 755,420: 32, 755,440: 36, 755,460: 65
+  ends 755,523-755,606 (after the U-run, to Saci_0944's stop): 593 fragments, median length 191; 75 (13%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 478; from the hairpin to the U-run's end (755,464-755,522): 31; after the U-run: 84
+    begin, 20-nt bins (>= 2% of them): 755,260: 12, 755,280: 41, 755,300: 31, 755,320: 61, 755,340: 61, 755,360: 49, 755,380: 92, 755,400: 57, 755,420: 20, 755,440: 22, 755,460: 28, 755,480: 20, 755,540: 81
+  ends 755,585-755,620 (second cluster): 1390 fragments, median length 70; 638 (46%) begin at 755,519-755,545
+    begin before the hairpin (<= 755,463, so carry all of it): 582; from the hairpin to the U-run's end (755,464-755,522): 66; after the U-run: 742
+    begin, 20-nt bins (>= 2% of them): 755,280: 31, 755,320: 52, 755,340: 47, 755,360: 58, 755,380: 100, 755,400: 100, 755,420: 31, 755,440: 39, 755,460: 114, 755,480: 33, 755,540: 687, 755,560: 31
+  most frequent fragment beginnings, 755,440-755,620: 755,543 (449), 755,462 (98), 755,542 (92), 755,461 (49), 755,541 (39), 755,459 (24), 755,544 (22), 755,558 (21)

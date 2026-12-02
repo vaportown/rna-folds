@@ -1,0 +1,1 @@
+y01_q01321_2623386_2623550	dense_terriglobia	recorded=supported	frozen=supported	significant=5	distinct_columns=10	dropped=none	posthoc=supported

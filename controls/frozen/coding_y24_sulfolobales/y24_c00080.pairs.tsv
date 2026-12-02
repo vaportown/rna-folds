@@ -1,0 +1,5 @@
+helix	col_i	col_j	contig	pos_i	base_i	pos_j	base_j	evalue	line
+1	8	172	NZ_CP029288.2	1286581	U	1286745	G		SS_cons
+1	9	171	NZ_CP029288.2	1286582	A	1286744	A		SS_cons
+1	10	170	NZ_CP029288.2	1286583	U	1286743	G		SS_cons
+2	120	168	NZ_CP029288.2	1286693	G	1286741	U	0.0089	SS_cons

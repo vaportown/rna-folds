@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Four RNA Folds</title>
+<meta name="description" content="Four structured RNAs in bacteria and archaea, each predicted, frozen, and then tested on genomes the prediction never saw.">
+<style>
+@font-face { font-family: "LM Roman"; src: url("assets/fonts/lmroman10-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "LM Roman"; src: url("assets/fonts/lmroman10-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "LM Roman"; src: url("assets/fonts/lmroman10-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "LM Roman"; src: url("assets/fonts/lmroman10-bolditalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "LM Roman Caps"; src: url("assets/fonts/lmromancaps10-regular.otf") format("opentype"); font-display: swap; }
+@font-face { font-family: "LM Mono"; src: url("assets/fonts/lmmono10-regular.otf") format("opentype"); font-display: swap; }
+
+:root {
+  --bg: #fdfdfb;
+  --fg: #141414;
+  --muted: #4a4a4a;
+  --rule: #141414;
+  --link: #1c4a80;
+  --code-bg: #f2f1ec;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17181a;
+    --fg: #e4e2dc;
+    --muted: #b0ada5;
+    --rule: #d8d5cd;
+    --link: #9cc0ee;
+    --code-bg: #222326;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17181a; --fg: #e4e2dc; --muted: #b0ada5; --rule: #d8d5cd; --link: #9cc0ee; --code-bg: #222326;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "LM Roman", "Latin Modern Roman", "CMU Serif", "Computer Modern Serif", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.42;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+}
+main { max-width: 34em; margin: 0 auto; padding: 3em 16px 4em; }
+p, li, figcaption, .abstract p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+p { margin: 0; text-indent: 1.5em; }
+h2 + p, h3 + p, h4 + p, .abstract p, figure + p, .tbl + p, pre + p, ul + p, ol + p, .noindent { text-indent: 0; }
+p + p { margin-top: 0; }
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+
+header.title { text-align: center; margin-bottom: 2.2em; }
+header.title h1 { font-size: 1.6em; font-weight: 400; line-height: 1.2; margin: 0 0 0.9em; }
+header.title .author { font-size: 1.1em; margin: 0 0 0.35em; }
+header.title .date { font-size: 1.05em; margin: 0; }
+
+.abstract { margin: 0 1.6em 2.2em; font-size: 0.9em; }
+.abstract h2 { font-size: 1em; text-align: center; margin: 0 0 0.4em; font-weight: 700; }
+.abstract h2::before { content: none; }
+
+body { counter-reset: sec; }
+main > section { counter-reset: sub; }
+h2 { font-size: 1.2em; font-weight: 700; margin: 1.9em 0 0.7em; line-height: 1.25; }
+main > section > h2::before { counter-increment: sec; content: counter(sec) "\2003"; }
+main > section.unnumbered > h2::before { content: none; counter-increment: none; }
+h3 { font-size: 1.04em; font-weight: 700; margin: 1.5em 0 0.5em; line-height: 1.3; }
+main > section > section > h3::before { counter-increment: sub; content: counter(sec) "." counter(sub) "\2003"; }
+h4 { font-size: 1em; font-style: italic; font-weight: 400; margin: 1em 0 0.3em; }
+
+ul, ol { margin: 0.5em 0 0.6em; padding-left: 1.6em; }
+li { margin: 0.15em 0; }
+
+figure { margin: 1.6em 0; }
+figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+figure.narrow img { max-width: 24em; }
+figcaption { font-size: 0.88em; margin-top: 0.6em; }
+figcaption b, caption b { font-weight: 700; }
+
+.tbl { margin: 1.4em 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; font-size: 0.82em; width: 100%; line-height: 1.3; }
+caption { caption-side: top; text-align: justify; hyphens: auto; -webkit-hyphens: auto; font-size: 1.07em; margin-bottom: 0.5em; }
+thead tr:first-child th { border-top: 1.6px solid var(--rule); }
+thead th { border-bottom: 0.8px solid var(--rule); font-weight: 700; text-align: left; padding: 0.35em 0.45em; vertical-align: bottom; }
+tbody td { padding: 0.28em 0.45em; vertical-align: top; text-align: left; }
+tbody tr:last-child td { border-bottom: 1.6px solid var(--rule); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+code, pre, .mono { font-family: "LM Mono", "Latin Modern Mono", "CMU Typewriter Text", Menlo, Consolas, monospace; }
+code { font-size: 0.92em; overflow-wrap: anywhere; }
+pre { background: var(--code-bg); padding: 0.7em 0.8em; overflow-x: auto; font-size: 0.78em; line-height: 1.4; margin: 0.9em 0; text-align: left; white-space: pre; }
+.sc { font-family: "LM Roman Caps", "LM Roman", serif; }
+
+ol.refs { padding-left: 2.2em; font-size: 0.9em; }
+ol.refs li { text-align: left; margin: 0.35em 0; }
+.small { font-size: 0.88em; color: var(--muted); }
+.cite { white-space: nowrap; }
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  main { padding-top: 2em; }
+  .abstract { margin-left: 0; margin-right: 0; }
+  p { text-indent: 1.1em; }
+  pre { font-size: 0.72em; }
+}
+@media (max-width: 645px) {
+  table.wide { font-size: 0.88em; }
+  table.wide, table.wide caption, table.wide tbody, table.wide tr, table.wide td { display: block; }
+  table.wide thead { display: none; }
+  table.wide caption { font-size: 1em; margin-bottom: 0; padding-bottom: 0.5em; border-bottom: 1.6px solid var(--rule); }
+  table.wide tbody tr { padding: 0.45em 0; border-bottom: 0.8px solid var(--rule); }
+  table.wide tbody tr:last-child { border-bottom: 1.6px solid var(--rule); }
+  table.wide tbody td, table.wide tbody tr:last-child td { padding: 0.06em 0; border: 0; text-align: left; }
+  table.wide tbody td::before { content: attr(data-label) ": "; font-weight: 700; }
+  table.wide tbody td:first-child { font-weight: 700; }
+  table.wide tbody td:first-child::before { content: none; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<header class="title">
+  <h1>Four structured RNAs in little-studied microbes, each predicted, frozen, and then tested on genomes the prediction never saw</h1>
+  <p class="author">hraness</p>
+  <p class="date">December 2026</p>
+</header>
+
+<section class="abstract unnumbered" aria-label="Abstract">
+  <h2>Abstract</h2>
+  <p>Do the gaps between genes in little-studied microbes hold folded RNAs that nobody has described? We screened 17 bacterial and 4 archaeal genomes and took four leads further. For each, we wrote down the predicted fold and committed it before searching hundreds of genomes the prediction had never seen. A fold counted as supported if at least two of its predicted base pairs changed together across those genomes, stacked in one helix. All four passed. Two folds sit just before bacterial genes, rplL and atpE, and are new RNAs. A hairpin after a small gene in a family of archaea, the Sulfolobaceae, is new too, on narrower evidence. The fourth fold, before the rpsF gene, is most likely a known RNA in a form that the main RNA database misses. What any of the four does is unknown. None has been tested in a laboratory.</p>
+</section>
+
+<section id="introduction">
+<h2>Introduction</h2>
+
+<p>Most of a bacterial genome codes for proteins. The short gaps between genes are copied into RNA too, and some of that RNA folds. A <em>structured RNA</em> is a stretch of RNA that folds back on itself, the way a strip of tape folds so that two parts stick together. The parts that stick are <em>base pairs</em>: G with C, A with U, and the weaker G with U. Several pairs in a row make a <em>helix</em>. Many bacteria switch genes on or off with such a fold in the <em>leader</em>, the stretch of message just before the protein-coding part. A fold that senses a small molecule is a <em>riboswitch</em>; a fold that binds the gene’s own protein is a common way for a cell to stop making a protein it already has enough of.</p>
+
+<p>How can one tell a real fold from a stretch of sequence that merely could fold? Evolution keeps the shape, not the letters. When a mutation changes one letter of a pair, a second mutation that changes its partner restores the pair, so G–C may become A–U in a relative. Such paired changes across many genomes are called <em>covariation</em>. They are the standard evidence for a fold, because a sequence that is only conserved, such as a promoter, gives no reason for two distant letters to change together. The program R-scape <a class="cite" href="#ref-rscape">[1]</a> counts covarying pairs and asks how often such a signal would arise from shared ancestry alone. It reports an <em>E-value</em> for each pair, the number of pairs that would score as well by chance across everything tested. A pair with E below 0.05 counts here as covarying. R-scape also reports <em>power</em>: how many of the predicted pairs should show covariation if every one of them were real, given how much the sequences vary. A pair whose letters never change cannot show covariation however real it is.</p>
+
+<p>The laboratory of Ronald Breaker has searched the intergenic regions (the gaps between genes) of 5, then 26, then 50 bacterial genomes for such folds <a class="cite" href="#ref-5g">[2]</a><a class="cite" href="#ref-26g">[3]</a><a class="cite" href="#ref-50g">[4]</a>. Their method sorts a genome’s gaps by length and by their share of G and C, compares the long, G+C-rich ones with other genomes for shared sequence and structure, and refines the alignments of the candidates by hand. In the 50 genomes it picked out more than 4,700 such gaps and reported 44 candidates for new riboswitches, a little under one per genome. By our reading of that paper’s list of genomes, the 50 include no Acidobacteriota and one genome each of Chloroflexota and Verrucomicrobiota, the phyla where three of our four folds were found; we did not check the 5- and 26-genome lists. This project ran a screen with the same aim, built differently (Section 2), on genomes from such thinly sampled groups.</p>
+</section>
+
+<section id="approach">
+<h2>Approach</h2>
+
+<section>
+<h3>The screen</h3>
+<p>The screen took 21 query genomes: 17 bacterial genomes from thinly sampled groups and 4 archaeal genomes. Each query’s intergenic regions were compared with those of 28 to 80 of its relatives. Stretches conserved in at least four species, outside genes, were ranked by how many genera, then species, carry homologs (related copies) of them. The top-ranked stretches were then <em>expanded</em>: a model of the stretch searched a database of intergenic regions from a few hundred genomes, so that R-scape had enough varied copies to test. A stretch whose first search found fewer than two genera stopped there. A stretch reached <em>level 3</em>, the screen’s bar, if at least three pairs covaried, at least four columns apart, with two of them stacked in one helix. Each column counted in at most one pair, because a letter in a real helix pairs with only one partner.</p>
+</section>
+
+<section>
+<h3>Filters</h3>
+<p>Many things that are not new RNAs pass a covariation bar. A stretch at level 3 stayed a candidate only if it overlapped no annotated RNA gene and matched no family of Rfam 15.1 <a class="cite" href="#ref-rfam">[5]</a>, the main database of RNA families. The screen then set candidates aside in this order:</p>
+<ul>
+  <li><b>Transfer RNA and its relatives:</b> half or more of the stretch’s copies lie on a tRNA, tRNA-Sec or tmRNA gene. These genes were found with Rfam’s models, the tRNA model run without its fast pre-filter, because pieces of tRNA genes otherwise slip through.</li>
+  <li><b>Repeats:</b> many copies per genome and no shared neighbouring gene. Repeated palindromes and CRISPR arrays covary trivially, because the copies of a repeat change together.</li>
+  <li><b>Terminators:</b> a lone hairpin followed by a run of U’s, the signal that ends transcription in bacteria.</li>
+</ul>
+<p>What was left was called <em>structured</em>. Candidates also got second looks, which flag a stretch without setting it aside: a search with 6,812 motifs from six published collections of candidate RNAs and with Rfam’s families, and RNAcode <a class="cite" href="#ref-rnacode">[6]</a>, which detects the signature of a protein-coding sequence.</p>
+</section>
+
+<section>
+<h3>Choosing the leads</h3>
+<p>The bacterial stretches called structured that we examined closely were known RNAs that the first scan had missed, repeats, pieces of tRNA genes or weak hairpins (Section 3.5). Three near misses were kept instead: stretches with two covarying pairs where the bar asked for three, each in the leader of a housekeeping gene (a gene every cell needs), with no match to any known RNA family. They had 49 (atpE), 42 (rplL) and 29 (rpsF) homologs at the time. The archaeal genomes gave one stretch at level 3 with no flag of any kind, a hairpin in <i>Acidianus</i>. These four are the leads.</p>
+</section>
+
+<section>
+<h3>Freezing the predictions</h3>
+<p>Each lead’s structure was folded by CaCoFold <a class="cite" href="#ref-cacofold">[7]</a> from its first homologs. The alignment, its base pairs written as genome positions, the list of genomes it had seen and the verdict rule were then committed to version control before any search that could return new homologs: commit <code>7d4e3e6</code> for the three bacterial leads (30 November 2026) and <code>02988ed</code> for the archaeal hairpin (1 December 2026). The frozen files in this release are byte-identical to those commits, and each folder’s <code>MANIFEST.tsv</code> gives their SHA-256 sums.</p>
+</section>
+
+<section>
+<h3>The held-out test</h3>
+<p>For each bacterial lead, the same gene’s leaders were then collected from many more genomes of its lineage. For the hairpin, which is not in a leader, the intergenic regions of 745 archaeal genomes were searched. Only genomes the prediction had never seen counted. A model built from the frozen alignment <em>without</em> its structure (Infernal <a class="cite" href="#ref-infernal">[8]</a>, <code>cmbuild --noss</code>) found the homologs and aligned them, so that the predicted pairs could not shape the alignment. Hits identical to a frozen sequence were dropped. R-scape then scored only the frozen pairs (Figure 1). The verdict rule was fixed in advance:</p>
+<ul>
+  <li><i>supported</i>: at least 2 frozen pairs covary (E &lt; 0.05), stacked in one frozen helix;</li>
+  <li><i>not supported</i>: R-scape expects 3 or more to covary and at most 1 does;</li>
+  <li><i>untested</i>: anything else.</li>
+</ul>
+<p>Each test was repeated without the hits that are 90%, 85% or 80% identical to a frozen sequence, and with the same sequences realigned by MAFFT L-INS-i <a class="cite" href="#ref-mafft">[9]</a>, a second method that ignores structure. An alignment made with a structure model is shown beside these but never counted, because such a model can shift letters to create pairs.</p>
+
+<figure class="narrow" id="fig1">
+  <a href="assets/figures/fig-procedure.svg"><img src="assets/figures/fig-procedure.svg" alt="Flow diagram in three panels. A, Freeze: homologs from the screen are folded and the structure, genomes and rule are committed. B, Test: leaders from unseen genomes are found and aligned by a model without structure, and R-scape scores the frozen pairs. C, Controls: protein-coding windows go through the same procedure."></a>
+  <figcaption><b>Figure 1:</b> The freeze-then-test procedure. Everything in panel A was committed before any search in panel B. Panel C ran the same procedure on windows of protein-coding genes, which should fail.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3>Controls</h3>
+<p>A test is only as good as its ability to fail. Windows of protein-coding genes were frozen and tested in exactly the same way: 9 in Terriglobia, 8 in Caldilineales and 10 in Sulfolobales. Coding sequence is not expected to fold, but codon constraints can make groups of columns change together. A second rule, the <em>column rule</em>, drops every significant pair that shares a column with another significant pair. It was written after the Terriglobia controls had been seen, so for the bacterial leads it is labelled post hoc; for the hairpin and its controls it was fixed in advance. Two published motifs were frozen as positive controls, folds that should pass.</p>
+</section>
+</section>
+
+<section id="results">
+<h2>Results</h2>
+
+<p class="noindent">All four leads passed the frozen rule and the column rule (Table 1). Each held-out count comes from genomes the prediction never saw. All three bacterial folds show fewer covarying pairs than power predicts, the probable known RNA among them, so falling short of power does not by itself count against a fold. The hairpin shows more.</p>
+
+<div class="tbl">
+<table class="wide">
+<caption><b>Table 1:</b> The four folds. The codes in brackets are the ids used in file names. “Pairs” is the number of frozen pairs that covary in the held-out test, out of those that could be placed in the held-out alignment. “Expected” is R-scape’s power: how many of the pairs it scored would covary if every one were real. R-scape scores a pair only if each of its two columns holds a letter in more than a quarter of the sequences. That was so for all 20 placed pairs of the rplL leader and all 17 of the hairpin, but for only 22 of the atpE leader’s 39 and 28 of the rpsF leader’s 35.</caption>
+<thead>
+<tr><th>Fold</th><th>Where</th><th class="num">Held-out seqs</th><th class="num">Pairs</th><th class="num">Expected</th><th>Verdict</th></tr>
+</thead>
+<tbody>
+<tr><td data-label="Fold">rplL leader (y14, q01540)</td><td data-label="Where">before rplL; Opitutales, Verrucomicrobiota</td><td class="num" data-label="Held-out seqs">541</td><td class="num" data-label="Pairs">10 of 20</td><td class="num" data-label="Expected">16.5</td><td data-label="Verdict">new RNA</td></tr>
+<tr><td data-label="Fold">atpE leader (y01, q01321)</td><td data-label="Where">before atpE; Terriglobia, Acidobacteriota</td><td class="num" data-label="Held-out seqs">194</td><td class="num" data-label="Pairs">5 of 39</td><td class="num" data-label="Expected">13.3</td><td data-label="Verdict">new RNA</td></tr>
+<tr><td data-label="Fold">Sulfolobaceae hairpin (y24, q00303)</td><td data-label="Where">after a small gene; Sulfolobaceae, archaea</td><td class="num" data-label="Held-out seqs">26</td><td class="num" data-label="Pairs">6 of 17</td><td class="num" data-label="Expected">3.5</td><td data-label="Verdict">new structured RNA, narrower evidence</td></tr>
+<tr><td data-label="Fold">rpsF leader, Chloroflexota (y07, q01011)</td><td data-label="Where">before rpsF; Anaerolineae, Chloroflexota</td><td class="num" data-label="Held-out seqs">110</td><td class="num" data-label="Pairs">5 of 35</td><td class="num" data-label="Expected">13.6</td><td data-label="Verdict">most likely the known S6:S18 leader</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tbl">
+<table>
+<caption><b>Table 2:</b> Robustness. Covarying frozen pairs, and R-scape’s expected count in brackets, when the held-out hits closest to a frozen sequence are removed. “Sequences” is how many remain.</caption>
+<thead>
+<tr><th>Fold</th><th class="num">All hits</th><th class="num">Below 90%</th><th class="num">Below 85%</th><th class="num">Below 80%</th></tr>
+</thead>
+<tbody>
+<tr><td>rplL leader: sequences</td><td class="num">541</td><td class="num">487</td><td class="num">463</td><td class="num">418</td></tr>
+<tr><td>&emsp;pairs (expected)</td><td class="num">10 (16.5)</td><td class="num">11 (16.2)</td><td class="num">11 (16.2)</td><td class="num">12 (16.0)</td></tr>
+<tr><td>atpE leader: sequences</td><td class="num">194</td><td class="num">183</td><td class="num">152</td><td class="num">94</td></tr>
+<tr><td>&emsp;pairs (expected)</td><td class="num">5 (13.3)</td><td class="num">5 (13.2)</td><td class="num">6 (12.7)</td><td class="num">6 (11.2)</td></tr>
+<tr><td>hairpin: sequences</td><td class="num">26</td><td class="num">23</td><td class="num">18</td><td class="num">13</td></tr>
+<tr><td>&emsp;pairs (expected)</td><td class="num">6 (3.5)</td><td class="num">5 (2.5)</td><td class="num">5 (2.8)</td><td class="num">4 (1.6)</td></tr>
+<tr><td>rpsF leader: sequences</td><td class="num">110</td><td class="num">67</td><td class="num">58</td><td class="num">36</td></tr>
+<tr><td>&emsp;pairs (expected)</td><td class="num">5 (13.6)</td><td class="num">7 (11.6)</td><td class="num">5 (11.0)</td><td class="num">5 (9.0)</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Removing the hits closest to the frozen sequences leaves 4 to 12 covarying pairs in every row, so no count depends on near-copies of the sequences the prediction used. R-scape’s own summary line for the atpE leader reads one more than Table 2 in every column (6, 6, 7 and 7): it includes a pair between adjacent columns, which the test, like the screen, does not count. That pair and its neighbour also supply 1.7 of the 13.3 expected; the 20 scored pairs that the test can count have 11.6 expected.</p>
+
+<section id="rplL">
+<h3>The rplL leader, a three-way junction in Opitutales</h3>
+
+<h4>What was predicted</h4>
+<p>In <i>Coraliomargarita akajimensis</i> the fold spans positions 3,273,272 to 3,273,317 of the chromosome, inside the 147-letter gap between the genes rplJ and rplL (Figure 3). rplL codes for ribosomal protein L7/L12, part of the ribosome’s stalk. The frozen prediction had 20 pairs in three helices, from 42 sequences, with 2 pairs covarying where 7.0 were expected.</p>
+
+<h4>What the held-out test showed</h4>
+<p>The test searched 1,040 rplL leaders, 938 from Opitutales and 102 from other orders of Verrucomicrobiota; 998 came from genomes the prediction never saw. It found 541 hits in 541 genomes, and all 20 frozen pairs could be placed. 10 covary (E from 1.9e-10 to 0.018), 4 in helix 1, 3 in helix 2 and 3 in helix 3, where power predicted 16.5. The verdict is <i>supported</i>. The sequence-only alignment gives 10 and MAFFT gives 12. The curated structure keeps 15 pairs that the alignments and CaCoFold agree on; 11 of them covary where 11.6 are expected (Figure 2). That count is not independent evidence, because the pairs were chosen after seeing the sequences.</p>
+
+<figure id="fig2">
+  <a href="assets/figures/fig-rplL-leader-structure.svg"><img src="assets/figures/fig-rplL-leader-structure.svg" alt="Secondary-structure drawing of the rplL leader: a base helix with one hairpin branching to each side, covarying pairs shaded green."></a>
+  <figcaption><b>Figure 2:</b> The rplL leader’s curated structure on the 541 held-out sequences, drawn by R2R <a class="cite" href="#ref-r2r">[10]</a>. Dark green marks a pair that covaries (E &lt; 0.05). Letter colour shows how conserved each position is. Tap the figure for the full-size drawing.</figcaption>
+</figure>
+
+<figure id="fig3">
+  <a href="assets/figures/fig-rplL-leader-context.svg"><img src="assets/figures/fig-rplL-leader-context.svg" alt="Map of the rplJ–rplL region with the fold in the spacer between the two genes."></a>
+  <figcaption><b>Figure 3:</b> Genome context of the rplL leader in <i>C. akajimensis</i> (NC_014008.1, + strand). The fold ends 5 letters before rplL’s ribosome-binding site (its Shine–Dalgarno sequence) and leaves it unpaired.</figcaption>
+</figure>
+
+<h4>Where it is found</h4>
+<p>The last round of the search found the fold in 885 of 938 Opitutales leaders (94%), in 39 of the 40 Opitutales families with leaders in the set. Outside Opitutales it found the fold once: in 1 of the 2 leaders of CAZIPW01, an order known only by its database code, and in none of 100 leaders from 22 other orders. Two of those orders, Verrucomicrobiales and Chthoniobacterales, had only 3 leaders each in the set, so “almost only in Opitutales” is provisional.</p>
+
+<h4>Controls and checks</h4>
+<p>RNAcode’s best p-value over the core is 0.78, far from a coding call. BLAST finds the fold only in its own place in the genome. All of Rfam matches nothing better than an unrelated family at E 4. In another laboratory’s RNA sequencing of <i>Termitidicoccus mucosus</i> TSB47 (BioProject PRJNA890383, three runs taken together), reads cover the fold 0.72 times as deeply as rplL, the gene after it, and cover rplJ, the gene before it, 0.10 times as deeply as rplL. So the fold is read about 7 times as deeply as rplJ (3.5 to 16 times in the single runs). That shows the region is transcribed, at a level nearer rplL’s than rplJ’s; it does not show where the RNA starts. No Opitutales coding windows were run as controls.</p>
+
+<h4>What remains unknown</h4>
+<p>Its function. Leaders of ribosomal-protein genes often copy the protein’s binding site on ribosomal RNA, and L7/L12 sits on a stalk anchored at a three-way junction of ribosomal RNA. Imitation of that site is a hypothesis only; the two share no sequence, and our comparison used a fold predicted for a short piece of the ribosomal RNA, not its solved structure. A test-tube binding experiment with the L10–L12 stalk or with protein L11 would test it: binding would support imitation, and no binding would weaken it. Leaders from many more genomes of Verrucomicrobiales and Chthoniobacterales would show whether the fold is truly rare outside Opitutales.</p>
+</section>
+
+<section id="atpE">
+<h3>The atpE leader, a hairpin in Terriglobia</h3>
+
+<h4>What was predicted</h4>
+<p>In <i>Edaphobacter paludis</i> the fold spans 2,623,450 to 2,623,502, inside the 127-letter gap between atpB and atpE (Figure 5). atpE codes for subunit c of ATP synthase, the cell’s ATP-making machine. The frozen prediction had 39 pairs from 49 sequences, with 2 covarying where 12.6 were expected.</p>
+
+<h4>What the held-out test showed</h4>
+<p>The test searched a database built to hold at least two genomes of every Terriglobia genus that has them: 1.6 million intergenic sequences from 657 Acidobacteriota genomes, 466 of them Terriglobia, with 1.47 million from genomes the prediction never saw. It found 194 hits in 192 genomes. 5 frozen pairs covary: 4 stacked in helix 4 (E 1.8e-9 to 1.6e-4) and 1 in helix 2 (E 0.0016), where power predicted 13.3. The verdict is <i>supported</i>, on one helix. Helix 1, which holds 17 of the 39 frozen pairs, could not be tested: in more than nine in ten of the held-out sequences the alignment has gaps where its first strand should be, so R-scape did not score its pairs. The curated structure, one irregular hairpin of 15 pairs, shows 9 covarying pairs where 9.8 are expected on 301 leaders (Figure 4); its middle helix never varies, so it is conserved but cannot be tested by covariation.</p>
+
+<figure id="fig4">
+  <a href="assets/figures/fig-atpE-leader-structure.svg"><img src="assets/figures/fig-atpE-leader-structure.svg" alt="Secondary-structure drawing of the atpE leader: one tall irregular hairpin with green-shaded covarying pairs at its base and tip."></a>
+  <figcaption><b>Figure 4:</b> The atpE leader’s curated structure on 301 leaders from genomes the prediction never saw. Colours as in Figure 2.</figcaption>
+</figure>
+
+<figure id="fig5">
+  <a href="assets/figures/fig-atpE-leader-context.svg"><img src="assets/figures/fig-atpE-leader-context.svg" alt="Map of the atpB–atpE region with the fold in the spacer."></a>
+  <figcaption><b>Figure 5:</b> Genome context of the atpE leader in <i>E. paludis</i> (NZ_CP121194.1). The fold ends 9 letters before the nearer candidate ribosome-binding site.</figcaption>
+</figure>
+
+<h4>Where it is found</h4>
+<p>The fold is in 400 of the 418 Terriglobia leaders searched (96%) and in none of the 131 leaders from the phylum’s other four classes.</p>
+
+<h4>Controls and checks</h4>
+<p>RNAcode’s p-value is 0.85. BLAST finds no other copy in the genome, ribosomal RNA genes included. Of the 9 Terriglobia coding windows tested as controls, 1 met the frozen rule and none met the column rule. Other laboratories’ RNA sequencing of three strains that carry the fold reads it as part of atpE’s message; those data neither show nor exclude a separate RNA.</p>
+
+<h4>What remains unknown</h4>
+<p>Its function; the fold suggests no mechanism. Mapping where RNAs begin in a Terriglobia strain would show whether the message is cut at the fold. Changing one side of helix 4, then restoring the pairs from the other side, would show whether the fold matters for atpE’s expression.</p>
+</section>
+
+<section id="hairpin">
+<h3>The Sulfolobaceae hairpin, after a small gene in archaea</h3>
+
+<h4>What was predicted</h4>
+<p>In <i>Acidianus sulfidivorans</i> JP7 the hairpin lies 28 letters past the end of a 300-letter gene for a protein of unknown function (DFR86_RS14875), on the same strand, in a 160-letter gap before a gene on the other strand that points towards it (Figure 7). It is one hairpin of 17 pairs in two helices. The screen found it in 32 sequences from 11 genera of one family, the Sulfolobaceae, with 3 covarying pairs where power predicted 2.6. Its structure and test were frozen in commit <code>02988ed</code> with both the frozen rule and the column rule fixed in advance.</p>
+
+<h4>What the held-out test showed</h4>
+<p>The model searched the intergenic regions of 745 archaeal genomes: 336 of the order Sulfolobales, 278 of them added for this test, and 409 from 35 other orders. 713 were outside the prediction’s 32. It found 26 hits in 25 genomes, and all 17 frozen pairs could be placed. 6 covary (E from 6.6e-7 to 0.018), 2 in helix 1 and 4 in helix 2, where power predicted 3.5 (Figure 6). The three pairs that covaried at the freeze are among them. The verdict is <i>supported</i> by both rules. MAFFT’s alignment gives 5. None of the 10 Sulfolobales coding windows frozen and tested the same way was supported by either rule.</p>
+
+<figure id="fig6">
+  <a href="assets/figures/fig-sulfolobaceae-hairpin-structure.svg"><img src="assets/figures/fig-sulfolobaceae-hairpin-structure.svg" alt="Secondary-structure drawing of the hairpin: two helices separated by an internal loop, with green-shaded covarying pairs in both."></a>
+  <figcaption><b>Figure 6:</b> The hairpin’s frozen structure on the 26 held-out sequences. It was not curated afterwards. Colours as in Figure 2.</figcaption>
+</figure>
+
+<figure id="fig7">
+  <a href="assets/figures/fig-sulfolobaceae-hairpin-context.svg"><img src="assets/figures/fig-sulfolobaceae-hairpin-context.svg" alt="Map of the region in Acidianus sulfidivorans with the hairpin after a small gene and before a convergent gene."></a>
+  <figcaption><b>Figure 7:</b> Genome context of the hairpin in <i>A. sulfidivorans</i> JP7 (NZ_CP029288.2).</figcaption>
+</figure>
+
+<h4>Where it is found</h4>
+<p>The hairpin is in 56 of the 58 Sulfolobaceae genomes searched, one per species. The two without it are among the smallest assemblies, so they may simply be incomplete. Outside the family it is in 1 of 687 held-out genomes, a metagenome-derived <i>Caldisphaera</i> genome.</p>
+
+<h4>The history of the terminator question, told straight</h4>
+<p>A <em>terminator</em> is a hairpin followed by a run of U’s that makes the RNA polymerase stop. An early version of this write-up checked the 8 letters after the hairpin in all 58 sequences, found no run of U’s, and said that the hairpin “does not look like an intrinsic terminator”. That statement was wrong, and it was corrected on 1 December 2026: the check had missed a run of four U’s that begins 10 letters after the hairpin in <i>Sulfolobus acidocaldarius</i>.</p>
+<p>The error came to light through the next test. Dar and colleagues mapped RNA 3′ ends, the points where RNAs end, by Term-seq in <i>S. acidocaldarius</i> <a class="cite" href="#ref-dar">[11]</a>, one of the 32 genomes the prediction saw. We mapped their three libraries (ENA PRJEB14292) to its genome:</p>
+<ul>
+  <li>The message runs through the hairpin. The 9 letters between the gene’s stop codon and the hairpin hold 11, 3 and 9 ends in the three libraries, and the hairpin’s paired span 46, 10 and 23.</li>
+  <li>Within 75 letters past the hairpin, most ends fall in the 9 letters right after it (1,400, 684 and 666) and at the run of four U’s 10 to 13 letters after it (1,547, 525 and 680). 99% of the fragments that end there begin before the hairpin, so they carry all of it.</li>
+  <li>A second, larger cluster of ends lies 76 to 111 letters past the hairpin, and 42 to 64% of those fragments begin before it. So part of the transcription carries on.</li>
+</ul>
+<p>In this one species, then, the gene’s message often ends just after the hairpin, where an intrinsic terminator would be. Term-seq cannot tell termination there from a longer RNA trimmed back to the hairpin.</p>
+<p>Only after seeing these data did we look for four U’s in a row in all 58 sequences. Such a run, within 9 to 20 letters after the hairpin, where it lies in <i>S. acidocaldarius</i>, follows 12 of the 58, against 6.2 expected by chance. 10 of the 12 are in <i>Sulfolobus</i> and <i>Saccharolobus</i>, which have 13 of the 58 sequences. None of the 9 <i>Acidianus</i>, 6 <i>Metallosphaera</i> or 3 <i>Stygiolobus</i> sequences has one. This check was made after the fact, and the sequences are relatives rather than independent samples, so its comparison with chance is optimistic. Its main point does not depend on that comparison: a U-run that follows only some sequences cannot explain why the hairpin and its pairs are conserved across the family.</p>
+
+<h4>What remains unknown</h4>
+<p>Covariation cannot by itself tell an RNA hairpin from the same shape in DNA, such as a protein’s binding site. The pair types lean towards RNA on the gene’s strand: read on that strand the held-out sequences have 43 G·U pairs and 9 A·C mismatches, the reverse of what the other strand would show. That check is also post hoc and biased, because CaCoFold chose the pairs on the gene’s strand. Its function, and whether the message ends at it outside <i>S. acidocaldarius</i>, are unknown. Mapping RNA ends in a genus without the U-run, such as <i>Acidianus</i> or <i>Metallosphaera</i>, would show whether messages end at it there too. Breaking its pairs in <i>S. acidocaldarius</i>, then restoring them, would show whether the fold sets where the message ends or how long it lasts.</p>
+</section>
+
+<section id="rpsF">
+<h3>The rpsF leader in Chloroflexota, most likely a known RNA</h3>
+
+<h4>What was predicted</h4>
+<p>In <i>Caldilinea aerophila</i> two hairpins lie before rpsF, which codes for ribosomal protein S6: helix 3, a 9-pair hairpin ending about 30 letters before the start codon, and helix 4, a 14-pair hairpin 60 to 93 letters upstream (Figure 9). The frozen prediction drew 46 pairs from 29 sequences, with 2 covarying where 10.2 were expected. Three of the 46 pair a gap in the reference sequence and have no genome position, so 43 entered the test.</p>
+
+<h4>What the held-out tests showed</h4>
+<p>The first test searched 167 rpsF leaders, 138 from unseen genomes, found no hits and was therefore <i>untested</i>. The second searched 312 rpsF leaders from Chloroflexota genomes, 145 of them Caldilineales and 283 from unseen genomes. It found 110 hits; 35 of the 43 frozen pairs could be placed, and 5 covary, 3 in helix 3 and 2 in helix 4, where power predicted 13.6. The verdict is <i>supported</i>. R-scape scored 28 of the 35 placed pairs: in more than four in five of the held-out sequences the alignment has gaps where the first strand of helix 1 should be, so its 7 placed pairs went untested. The curated structure has 24 pairs, 5 of them covarying where 6.3 are expected (Figure 8). None of the 8 Caldilineales coding windows tested as controls was supported by either rule.</p>
+
+<figure id="fig8">
+  <a href="assets/figures/fig-rpsF-leader-chloroflexota-structure.svg"><img src="assets/figures/fig-rpsF-leader-chloroflexota-structure.svg" alt="Secondary-structure drawing of the rpsF leader: an extra hairpin on the 5′ side, then a helix enclosing a second hairpin and a bulge."></a>
+  <figcaption><b>Figure 8:</b> The rpsF leader’s curated structure on 110 held-out sequences. Colours as in Figure 2.</figcaption>
+</figure>
+
+<figure id="fig9">
+  <a href="assets/figures/fig-rpsF-leader-chloroflexota-context.svg"><img src="assets/figures/fig-rpsF-leader-chloroflexota-context.svg" alt="Map of the rpsF region in Caldilinea aerophila with helices 4 and 3 before rpsF, followed by ssb and rpsR."></a>
+  <figcaption><b>Figure 9:</b> Genome context of the rpsF leader in <i>C. aerophila</i> (NC_017079.1, rpsF on the − strand).</figcaption>
+</figure>
+
+<h4>Why it is most likely the known S6:S18 leader</h4>
+<p>In many bacteria the ribosomal proteins S6 and S18 bind a fold in the leader of their own message, the S6:S18 leader <a class="cite" href="#ref-fu">[12]</a>. Our fold’s layout is the one Fu and colleagues drew for that leader in Bacillota and Actinomycetota: an extra hairpin, which they call potential, then a helix enclosing a second hairpin and a bulge. Its genes run rpsF, ssb, rpsR, the order they report there. A model of our fold recognizes 8 of the 13 <i>Chloroflexus</i> leaders, which carry the known form’s hallmark. Yet Rfam’s model of the known leader (RF02893) detects none of the 312 Chloroflexota leaders even at a score of 10 bits, where Rfam asks 37 for a match. So the lead is most likely a known family, in a form Rfam misses in these genomes. Something similar is on record for another phylum: in the Chlorobi, where the known form is missing, Eckert and Weinberg found a different leader that most likely binds the same two proteins <a class="cite" href="#ref-ew">[13]</a>. This lead also served as a working positive control: it was frozen before we suspected its identity, and it passes.</p>
+
+<h4>What remains unknown</h4>
+<p>No binding test was done. The S6 and S18 proteins binding a <i>Caldilinea</i> leader in a test tube would confirm the identity; no binding would reopen it.</p>
+</section>
+
+<section id="else">
+<h3>What else was found, and what failed</h3>
+
+<p class="noindent"><b>Known RNAs rediscovered.</b> In three genomes that the earlier 50-genome screen had searched by hand, used here as a recall check, 170 stretches were expanded and 43 reached level 3. All 43 were explained: 31 by Rfam families, 2 by Rfam’s filter models alone, 1 annotated RNA gene, 2 motifs that screen had published and 7 repeats. None was left unexplained, which is the right answer for genomes already searched by hand. In the four archaeal genomes, 27 of 242 expanded stretches reached level 3, and 13 of the 27 are RNAs already annotated: ten tRNAs, a 5S ribosomal RNA, the RNA of ribonuclease P and the RNA of the signal recognition particle.</p>
+
+<p><b>The recall check against the published screen.</b> In six genomes of the 50-genome screen, ranking stretches by the number of genera that carry them placed 76 of the 82 known RNAs, transfer RNAs left out, in the top 100 of their genome. The published motifs themselves were mostly too narrow to test: 6 to 26 homologs from one genus, too few for covariation.</p>
+
+<p><b>Repeats.</b> Several bacterial candidates were repeated palindromes. In <i>Tichowtungia aerotolerans</i>, two “structured” candidates shared a 39-letter core made of two inverted palindromes, the shape of a REPIN element. In <i>Coraliomargarita</i>, the one structured candidate after the repeat filter was the end of a tRNA gene left behind as an attachment site by an integrating element. Of the 14 archaeal candidates, 6 are repeats and 3 are tRNA-derived.</p>
+
+<p><b>CRISPR arrays.</b> The five long archaeal stretches left in the screen are CRISPR arrays, rows of a short repeat. 91 to 100% of their covarying pairs were spaced by the repeat’s period, and none formed a stacked helix, so none reached level 3.</p>
+
+<p><b>A known guide RNA.</b> Three of the four structured archaeal candidates carry the boxes of an H/ACA guide RNA, which directs a chemical change in another RNA. One, in <i>Methanoculleus</i>, belongs to the family of sR-h45, a guide RNA studied in <i>Haloferax volcanii</i> <a class="cite" href="#ref-srh45">[14]</a>, for which Rfam has no family. The other two each showed 3 covarying pairs where power predicted 34.9 and 28.1, and were not followed up. The hairpin was the fourth.</p>
+
+<p><b>How often controls passed.</b> In one recall genome, 2 of 60 expanded coding windows reached level 3 by the all-pairs test and 3 by CaCoFold’s fold (3.3% and 5.0%), each with columns that covaried with two or three partners. Counting each column in at most one pair brought both to 0, and that rule has been used since. In the frozen tests, 1 of 27 coding windows met the frozen rule and 0 of 27 met the column rule. The two positive controls could not be tested: one had no homologs among 133 held-out leaders, the other 5 among 118, too few for any pair to be expected to covary.</p>
+
+<p><b>Two machines.</b> The bacterial work ran on an arm64 machine. The end of the archaeal screen and the hairpin’s test ran on another machine, an x86_64 Linux server, with the same tool versions. The hairpin’s screen results come from the second machine. Four long archaeal stretches had been partly run on the first machine and were run again on the second. Their results agree except for near-tied hits: in one search, 2 of 340 kept hits differed, and one hit scored 118.2 bits on one machine and 118.8 on the other. None of those stretches is a candidate.</p>
+</section>
+</section>
+
+<section id="limits">
+<h2>Limits</h2>
+<ul>
+  <li><b>No laboratory test.</b> None of the four folds has been made, probed, mutated or bound in a laboratory. Function is unknown for all four.</li>
+  <li><b>Genome coverage.</b> “Every genome of the lineage” was approximated by GTDB species representatives of medium quality or better and, for Terriglobia, at least two genomes per genus. Raw metagenome assemblies were not searched.</li>
+  <li><b>Controls.</b> No Opitutales coding windows were run. The positive controls had too few homologs to test. The column rule is post hoc for the bacterial leads.</li>
+  <li><b>Pairs that could not be scored.</b> R-scape skips a pair when either of its columns is a gap in three quarters or more of the sequences. That left out helix 1 of the atpE leader (17 of its 39 frozen pairs) and 7 pairs of the rpsF leader’s helix 1. Those helices are untested, not confirmed.</li>
+  <li><b>Curated structures.</b> Their covariation counts are not independent of the sequences, and the rplL leader’s helix 3 folds in two registers across the order (168 and 151 of the 541 sequences), which was not curated sequence by sequence.</li>
+  <li><b>The hairpin.</b> Its evidence rests on 26 held-out sequences, all but one from one family. Its search was not run to convergence and its structure was not curated. Its RNA data come from one species. The U-run check was made after seeing the data.</li>
+  <li><b>RNA sequencing</b> shows only that each region is transcribed. No 5′ ends were mapped and the rpsF leader’s own RNA data were not mapped.</li>
+  <li><b>Freeze dates.</b> The freeze commits are in a private working repository. This release gives their ids and the SHA-256 of every frozen file, but a reader cannot check the commit dates independently.</li>
+  <li><b>Outputs not published.</b> The files behind the screen-wide counts of Section 3.5, and the outputs of a few checks that ruled things out, are not in this release. The repository’s <code>LEFT-OUT.tsv</code> lists what was left out and why.</li>
+</ul>
+</section>
+
+<section id="check">
+<h2>How to check each claim</h2>
+<p class="noindent">Everything below uses public tools: Infernal 1.1.5, R-scape 2.0.4.a and standard shell tools. None of these commands needs more than a few seconds.</p>
+<h4>That the frozen files are the ones described</h4>
+<pre>git clone https://github.com/hraness/rna-folds
+cd rna-folds
+# compare the sums with each MANIFEST.tsv
+shasum -a 256 folds/*/frozen/*</pre>
+<h4>That the frozen pairs covary on held-out sequences</h4>
+<pre>mkdir -p out
+R-scape --nofigures --lancaster -s \
+    --outdir out --outname r \
+    folds/rplL-leader/heldout-test/test.sto
+# shows 16.5 +/- 1.2
+grep 'BPAIRS expected' out/r.power
+# prints 10, the significant frozen pairs
+grep -c '^\*' out/r.cov</pre>
+<p class="noindent">Repeat with each fold’s <code>heldout-test/test.sto</code> and, for the three bacterial folds, <code>subset_80.sto</code>. Pairs fewer than 4 columns apart are not counted, so for the atpE leader the last command prints 6 where the test counts 5. The registered counts are in <code>heldout-test/registered_result.tsv</code> for the bacterial folds and in <code>heldout-test/verdicts.tsv</code> for the hairpin, whose subset runs are saved as R-scape output only.</p>
+<h4>That a genome carries a fold</h4>
+<pre>cmsearch --hmmonly -E 1e-5 -Z 353.2 \
+    folds/atpE-leader/model/frozen.noss.cm \
+    genome.fna
+cmsearch -E 1e-5 \
+    folds/atpE-leader/model/atpE-leader.r4.cm \
+    genome.fna</pre>
+<p class="noindent">The first model is the structure-blind search model of the registered test; it is not calibrated, so it is run with <code>--hmmonly</code>. The second is the refined model with structure; it is calibrated. Each folder’s <code>model/</code> says which is which.</p>
+<h4>That the hairpin’s message ends there</h4>
+<p class="noindent">Download ENA PRJEB14292, map it with <code>folds/sulfolobaceae-hairpin/checks/term-seq/run_dar2016.sh</code>, and count 3′ ends with <code>analysis/analyze_dar2016.py</code>; the counts above are in <code>checks/term-seq/report.txt</code>.</p>
+</section>
+
+<section id="availability">
+<h2>Data and code availability</h2>
+<p class="noindent">All files are in the repository <a href="https://github.com/hraness/rna-folds">github.com/hraness/rna-folds</a>. Each fold has a folder with its frozen prediction, held-out alignment, R-scape outputs, controls, genome lists, drawings and models:</p>
+<ul>
+  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/rplL-leader">folds/rplL-leader</a></li>
+  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/atpE-leader">folds/atpE-leader</a></li>
+  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/sulfolobaceae-hairpin">folds/sulfolobaceae-hairpin</a></li>
+  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/rpsF-leader-chloroflexota">folds/rpsF-leader-chloroflexota</a></li>
+  <li><a href="https://github.com/hraness/rna-folds/tree/main/controls">controls</a>, <a href="https://github.com/hraness/rna-folds/tree/main/design">design</a> (the frozen test designs), <a href="https://github.com/hraness/rna-folds/tree/main/pipeline">pipeline</a> and <a href="https://github.com/hraness/rna-folds/tree/main/analysis">analysis</a> (the code), and <a href="https://github.com/hraness/rna-folds/blob/main/TECHNICAL-SUMMARY.md">TECHNICAL-SUMMARY.md</a>.</li>
+</ul>
+<p>Every genome is public in NCBI and is named by its assembly accession; lineages follow GTDB release 232 <a class="cite" href="#ref-gtdb">[15]</a>. RNA-sequencing data are public: PRJEB14292, PRJNA890383, PRJNA635786 and PRJNA559284. Code is under the MIT licence; this project’s text, figures, alignments and tables are under CC BY 4.0. Material from others keeps its own terms: lineage names come from GTDB (CC BY-SA 4.0), RNA family names from Rfam (CC0), sequences from public genome records at NCBI, the two positive-control alignments from the 50-genome paper <a class="cite" href="#ref-50g">[4]</a> (CC BY 4.0), and the Latin Modern fonts are under the GUST Font License.</p>
+</section>
+
+<section id="how" class="unnumbered">
+<h2>How this work was done</h2>
+<p class="noindent">The screen was designed and run with AI coding agents (Claude, made by Anthropic) under a person’s direction. The agents wrote the code, ran the searches, and drafted the analysis and this text; the person set the questions and the standards of evidence. Every claim rests on saved outputs and on public genomes and sequencing data. The outputs behind the four folds’ tests are published with this article; those behind the screen-wide counts of Section 3.5 and a few checks are not. No claim has been tested in a laboratory. The commits that froze the predictions are in a repository that is not public, so nobody outside the project can check when they were made.</p>
+</section>
+
+<section id="references" class="unnumbered">
+<h2>References</h2>
+<ol class="refs">
+  <li id="ref-rscape">Rivas E, Clements J, Eddy SR. A statistical test for conserved RNA structure shows lack of evidence for structure in lncRNAs. <i>Nature Methods</i> 14:45–48 (2017). <a href="https://doi.org/10.1038/nmeth.4066">doi:10.1038/nmeth.4066</a></li>
+  <li id="ref-5g">Stav S, et al. Genome-wide discovery of structured noncoding RNAs in bacteria. <i>BMC Microbiology</i> 19:66 (2019). <a href="https://doi.org/10.1186/s12866-019-1433-7">doi:10.1186/s12866-019-1433-7</a></li>
+  <li id="ref-26g">Brewer KI, et al. Comprehensive discovery of novel structured noncoding RNAs in 26 bacterial genomes. <i>RNA Biology</i> 18:2417–2432 (2021). <a href="https://doi.org/10.1080/15476286.2021.1917891">doi:10.1080/15476286.2021.1917891</a></li>
+  <li id="ref-50g">Narunsky A, et al. The discovery of novel noncoding RNAs in 50 bacterial genomes. <i>Nucleic Acids Research</i> 52:5152–5165 (2024). <a href="https://doi.org/10.1093/nar/gkae248">doi:10.1093/nar/gkae248</a></li>
+  <li id="ref-rfam">Ontiveros-Palacios N, et al. Rfam 15: RNA families database in 2025. <i>Nucleic Acids Research</i> 53:D258–D267 (2025). <a href="https://doi.org/10.1093/nar/gkae1023">doi:10.1093/nar/gkae1023</a></li>
+  <li id="ref-rnacode">Washietl S, et al. RNAcode: robust discrimination of coding and noncoding regions in comparative sequence data. <i>RNA</i> 17:578–594 (2011). <a href="https://doi.org/10.1261/rna.2536111">doi:10.1261/rna.2536111</a></li>
+  <li id="ref-cacofold">Rivas E. RNA structure prediction using positive and negative evolutionary information. <i>PLOS Computational Biology</i> 16:e1008387 (2020). <a href="https://doi.org/10.1371/journal.pcbi.1008387">doi:10.1371/journal.pcbi.1008387</a></li>
+  <li id="ref-infernal">Nawrocki EP, Eddy SR. Infernal 1.1: 100-fold faster RNA homology searches. <i>Bioinformatics</i> 29:2933–2935 (2013). <a href="https://doi.org/10.1093/bioinformatics/btt509">doi:10.1093/bioinformatics/btt509</a></li>
+  <li id="ref-mafft">Katoh K, Standley DM. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. <i>Molecular Biology and Evolution</i> 30:772–780 (2013). <a href="https://doi.org/10.1093/molbev/mst010">doi:10.1093/molbev/mst010</a></li>
+  <li id="ref-r2r">Weinberg Z, Breaker RR. R2R: software to speed the depiction of aesthetic consensus RNA secondary structures. <i>BMC Bioinformatics</i> 12:3 (2011). <a href="https://doi.org/10.1186/1471-2105-12-3">doi:10.1186/1471-2105-12-3</a></li>
+  <li id="ref-dar">Dar D, Prasse D, Schmitz RA, Sorek R. Widespread formation of alternative 3′ UTR isoforms via transcription termination in archaea. <i>Nature Microbiology</i> 1:16143 (2016). <a href="https://doi.org/10.1038/nmicrobiol.2016.143">doi:10.1038/nmicrobiol.2016.143</a></li>
+  <li id="ref-fu">Fu Y, Deiorio-Haggar K, Soo MW, Meyer MM. Bacterial RNA motif in the 5′ UTR of rpsF interacts with an S6:S18 complex. <i>RNA</i> 20:168–176 (2014). <a href="https://doi.org/10.1261/rna.041285.113">doi:10.1261/rna.041285.113</a></li>
+  <li id="ref-ew">Eckert I, Weinberg Z. Discovery of 20 novel ribosomal leader candidates in bacteria and archaea. <i>BMC Microbiology</i> 20:130 (2020). <a href="https://doi.org/10.1186/s12866-020-01823-6">doi:10.1186/s12866-020-01823-6</a></li>
+  <li id="ref-srh45">Majumder M, Mukhopadhyay S, Kharel P, Gupta R. The presence of the ACA box in archaeal H/ACA guide RNAs promotes atypical pseudouridylation. <i>RNA</i> 26:396–418 (2020). <a href="https://doi.org/10.1261/rna.073734.119">doi:10.1261/rna.073734.119</a></li>
+  <li id="ref-gtdb">Parks DH, et al. GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy. <i>Nucleic Acids Research</i> 50:D785–D794 (2022). <a href="https://doi.org/10.1093/nar/gkab776">doi:10.1093/nar/gkab776</a></li>
+</ol>
+</section>
+
+</main>
+</body>
+</html>

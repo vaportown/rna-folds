@@ -1,0 +1,30 @@
+58 copies (32 frozen, 26 held-out) in 57 genomes
+left out: 0
+rows missing residues: 28; stem end not unique: 0; tail test's 8 nt differ from the genome's +1..+8: 0
+check, S. acidocaldarius (Term-seq: stem base 755,510, UUUU at +10): +1 at 755,510, first TTTT at +10
+4 or more U in +1..+8 (the tail test): 0
+TTTT within +9..+20: 12 of 58 (6 of 32 frozen), (6 of 26 held-out)
+  frozen	GCA_032834875.1	Sulfuracidifex metallicus DSM 6482 = JCM 9184 strain DSM 6482 chromosome	TTTT at +15	chance 0.121
+  frozen	GCA_000508305.1	Sulfolobus acidocaldarius SUSAZ	TTTT at +10	chance 0.1195
+  frozen	GCF_000012285.1	Sulfolobus acidocaldarius DSM 639	TTTT at +10	chance 0.1168
+  frozen	GCF_020886315.1	Saccharolobus caldissimus strain JCM 32116 chromosome	TTTT at +14	chance 0.1215
+  frozen	GCF_036967215.1	Sulfolobus tengchongensis strain RT2 chromosome	TTTT at +14	chance 0.1217
+  frozen	GCF_019175345.1	Saccharolobus shibatae B12 chromosome	TTTT at +15	chance 0.1105
+  held-out	GCF_059755235.1	MAG: Sulfurisphaera sp. isolate MAG2515 contig48	TTTT at +11	chance 0.1239
+  held-out	GCA_038734615.1	MAG: Saccharolobus sp. isolate DRTY-1_201705_bins_33 DRTY-1_201705_bins_33_scaffold_7	TTTT at +14	chance 0.1278
+  held-out	GCA_017838265.1	MAG: Sulfolobus sp. isolate LBMA-MAG-0011 c_000000001775	TTTT at +15	chance 0.1028
+  held-out	GCF_009601705.1	Saccharolobus sp. E5-1-F chromosome	TTTT at +15	chance 0.1101
+  held-out	GCF_000022485.1	Saccharolobus islandicus Y.N.15.51	TTTT at +15	chance 0.1101
+  held-out	GCF_900079115.1	Saccharolobus solfataricus strain P1 chromosome I	TTTT at +15	chance 0.1049
+chance per copy (intergenic 12-nt windows holding TTTT): min 0.038, median 0.112, max 0.170; expected 6.2 of 58
+P(>= 12 by chance, Poisson-binomial, copies taken as independent): 1.72e-02
+first TTTT after the stem, by offset (+1..+30; none = no TTTT in the 30 nt): +10: 2, +11: 1, +14: 3, +15: 6, +18: 1, +19: 1, +20: 1, +21: 1, +23: 2, +27: 1, none: 39
+commonest +1..+20 (frozen and held-out):
+  GGGTCCTAATTTTAGGAAAA 2
+  GGGTCCCCTAATTCTATGTT 2
+  GGGTCACCCCCGGATTTTAT 2
+  GGGTCCCAGATTTACGTTCA 2
+  GGGTCCCCCCGTGCCTTTCT 2
+  GGGTCCCCCTAATTAAATAT 1
+  GGGTCCCCTTTATACTAATA 1
+  GGGTCCCCTTATGCTTATTT 1

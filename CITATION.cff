@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these folds, data or code, please cite them as below."
+title: "rna-folds: four structured RNAs in bacteria and archaea, each predicted, frozen and tested on held-out genomes"
+authors:
+  - name: "hraness"
+version: "0.1.0"
+date-released: "2026-12-02"
+repository-code: "https://github.com/hraness/rna-folds"
+url: "https://hraness.github.io/rna-folds/"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - RNA structure
+  - covariation
+  - R-scape
+  - Infernal
+  - bacteria
+  - archaea

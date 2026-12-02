@@ -1,0 +1,2 @@
+lead	label	hits	expected	sig_frozen	frozen_rule	kept	consistency_rule	supported_by_both
+y24_q00303_623013_623118_f	dense	26	3.5	62-70:6.6e-07(h2),61-71:7.7e-05(h2),47-85:0.0012(h1),48-84:0.0012(h1),59-73:0.0077(h2),58-74:0.018(h2)	supported	62-70(h2),61-71(h2),47-85(h1),48-84(h1),59-73(h2),58-74(h2)	supported	yes

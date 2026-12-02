@@ -1,0 +1,68 @@
+# R-scape :: RNA Structural Covariation Above Phylogenetic Expectation
+# R-scape 2.0.4.a (Dec 2023)
+# Copyright (C) 2016 Howard Hughes Medical Institute.
+# Freely distributed under the GNU General Public License (GPLv3).
+gnuplot not found. Some plots will not display
+#-------------------------------------------------------------------------------------------------------
+# MSA mafft nseq 26 (26) alen 102 (112) avgid 60.58 (60.30) nbpairs 17 (17)
+# Two-set statistical test (one test for annotated basepairs, another for all other pairs)
+#
+#
+# Method Target_E-val [cov_min,cov_max] [FP | TP True Found | Sen PPV F] 
+# GTp    0.05         [-9.94,31.29]     [0 | 5 17 5 | 29.41 100.00 45.45] 
+#
+#       left_pos       right_pos        score          E-value           pvalue       substitutions      power
+#--------------------------------------------------------------------------------------------------------------
+*	      65	      73	31.28926	5.93016e-06	3.48833e-07	9		0.28
+*	      50	      88	25.86897	0.000179969	1.05864e-05	4		0.07
+*	      51	      87	24.79791	0.000355408	2.09064e-05	4		0.07
+*	      61	      77	19.19692	0.00817858	0.000481093	14		0.45
+*	      64	      74	16.28278	0.0247525	0.00145603	7		0.20
+
+# The given structure
+# SS_cons :::::::::::::::::::::::::::::::::::::::::::::<<<<<<<<----<<<
+#
+# SS_cons <<<<<<_____>>>>>>>>>---->>>>>>>>::::::::::::::::::::
+#
+
+# Power analysis of given structure 
+#
+# Powertype = SINGLE SUBSTITUTIONS
+# covary  left_pos      right_pos    substitutions      power
+#----------------------------------------------------------------
+          46		92		6		0.16
+          47		91		2		0.00
+          48		90		0		0.00
+          49		89		5		0.11
+     *    50		88		4		0.07
+     *    51		87		4		0.07
+          52		86		2		0.00
+          53		85		11		0.35
+          58		80		15		0.47
+          59		79		10		0.32
+          60		78		12		0.39
+     *    61		77		14		0.45
+          62		76		5		0.11
+          63		75		0		0.00
+     *    64		74		7		0.20
+     *    65		73		9		0.28
+          66		72		1		0.00
+#
+# BPAIRS 17
+# avg substitutions per BP  6.3
+# BPAIRS expected to covary 3.0 +/- 1.4
+# BPAIRS observed to covary 5
+#
+# RMs = 2 L = 108
+
+# RM 58-66 72-80, nbp = 9 nbp_cov = 3
+# aggregated LANCASTER        E-value: 4.84241e-07 *
+NESTED  :::::::::::::::::::::::::::::::::::::::::::::::::::<<<<<<<<<_____>>>>>>>>>::::::::::::::::::::::::::::
+        ::::::::::::::::::::::::::::::::::::::::::::::::::::::<--<<_______>>-->:::::::::::::::::::::::::::::::
+
+# RM 46-53 85-92, nbp = 8 nbp_cov = 2
+# aggregated LANCASTER        E-value: 2.22737e-10 *
+NESTED  :::::::::::::::::::::::::::::::::::::::<<<<<<<<_______________________________>>>>>>>>::::::::::::::::
+        :::::::::::::::::::::::::::::::::::::::::::<<___________________________________>>::::::::::::::::::::
+# Number of covarying pairs = 5
+

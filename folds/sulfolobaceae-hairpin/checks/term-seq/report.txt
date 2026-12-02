@@ -1,0 +1,1350 @@
+Dar et al. 2016 Term-seq, Sulfolobus acidocaldarius DSM 639 (ENA PRJEB14292), mapped to NC_007181.1
+  s_acido_1: 7,701,015 read 1s with MAPQ >= 10; 6,542,355 with an unclipped 5' end, 488,591 clipped 1-3 nt
+  s_acido_2: 4,012,465 read 1s with MAPQ >= 10; 3,289,134 with an unclipped 5' end, 275,010 clipped 1-3 nt
+  s_acido_3: 6,181,571 read 1s with MAPQ >= 10; 5,216,738 with an unclipped 5' end, 331,867 clipped 1-3 nt
+
+Calibration at tRNA 3' ends (read 1 5' ends within 3 nt, unclipped + clipped 1-3 nt, all libraries):
+  46 tRNAs: 1,884 ends on the tRNA's strand as read (A), 42 on the other strand (B)
+  A by offset from the annotated end (- inside the tRNA, + past it), unclipped [clipped 1-3 nt]: -3: 5 [0], -2: 26 [1], -1: 46 [6], +0: 172 [223], +1: 229 [578], +2: 249 [177], +3: 161 [11]
+
+Strongest 3' end within -50..+300 nt of each of 2319 protein-coding genes' stops (pooled reads):
+  quartiles 4, 9, 33; 90th percentile 187; genes with 0: 0
+  SACI_RS04505: 2637 reads at 755610 (+); above 2276 of 2319 genes
+  SACI_RS04510: 55 reads at 755555 (-); above 1884 of 2319 genes
+  SACI_RS04500: 292 reads at 754745 (-); above 2136 of 2319 genes
+  SACI_RS04495: 5 reads at 754833 (+); above 710 of 2319 genes
+
+Read 3' ends on Saci_0943's strand (+), per library: unclipped [5' clipped 1-3 nt]
+  755,140-755,454 inside Saci_0943: s_acido_1 3594 [423], s_acido_2 1197 [176], s_acido_3 2228 [214]
+  755,455-755,463 after its stop, before the hairpin: s_acido_1 11 [1], s_acido_2 3 [0], s_acido_3 9 [0]
+  755,464-755,509 inside the hairpin's paired span: s_acido_1 46 [5], s_acido_2 10 [5], s_acido_3 23 [0]
+  755,510-755,518 between the hairpin and the U-run: s_acido_1 1400 [60], s_acido_2 684 [25], s_acido_3 666 [30]
+  755,519-755,522 in the U-run: s_acido_1 1547 [37], s_acido_2 525 [23], s_acido_3 680 [14]
+  755,523-755,606 after the U-run, up to Saci_0944's stop: s_acido_1 1474 [137], s_acido_2 581 [78], s_acido_3 906 [80]
+  755,607-755,834 further on, across Saci_0944: s_acido_1 2689 [146], s_acido_2 1574 [89], s_acido_3 3489 [175]
+  For comparison, the other strand (Saci_0944's), 755,455-755,606: s_acido_1 405 [30], s_acido_2 87 [6], s_acido_3 175 [22]
+
+Every + strand end from 755,140 to 755,700 (unclipped [clipped] per library):
+  + 755,151  0[0] 0[0] 1[0]  AAUACAUAUUGCCCACUAUAcacuua  Saci_0943 (DFR86_RS14875 homolog) nt 12/315 (+)
+  + 755,152  1[0] 0[0] 0[0]  AUACAUAUUGCCCACUAUACacuuau  Saci_0943 (DFR86_RS14875 homolog) nt 13/315 (+)
+  + 755,153  2[0] 0[0] 2[0]  UACAUAUUGCCCACUAUACAcuuauc  Saci_0943 (DFR86_RS14875 homolog) nt 14/315 (+)
+  + 755,154  1[0] 0[0] 0[0]  ACAUAUUGCCCACUAUACACuuauca  Saci_0943 (DFR86_RS14875 homolog) nt 15/315 (+)
+  + 755,156  0[0] 0[0] 1[0]  AUAUUGCCCACUAUACACUUaucacu  Saci_0943 (DFR86_RS14875 homolog) nt 17/315 (+)
+  + 755,158  0[0] 1[0] 0[0]  AUUGCCCACUAUACACUUAUcacuac  Saci_0943 (DFR86_RS14875 homolog) nt 19/315 (+)
+  + 755,159  1[0] 1[0] 0[0]  UUGCCCACUAUACACUUAUCacuacc  Saci_0943 (DFR86_RS14875 homolog) nt 20/315 (+)
+  + 755,160  0[0] 0[0] 1[0]  UGCCCACUAUACACUUAUCAcuaccg  Saci_0943 (DFR86_RS14875 homolog) nt 21/315 (+)
+  + 755,161  1[0] 0[0] 0[0]  GCCCACUAUACACUUAUCACuaccgg  Saci_0943 (DFR86_RS14875 homolog) nt 22/315 (+)
+  + 755,162  0[0] 1[0] 0[0]  CCCACUAUACACUUAUCACUaccgga  Saci_0943 (DFR86_RS14875 homolog) nt 23/315 (+)
+  + 755,163  0[0] 1[0] 0[0]  CCACUAUACACUUAUCACUAccggaa  Saci_0943 (DFR86_RS14875 homolog) nt 24/315 (+)
+  + 755,164  2[0] 2[0] 2[0]  CACUAUACACUUAUCACUACcggaau  Saci_0943 (DFR86_RS14875 homolog) nt 25/315 (+)
+  + 755,165  1[0] 3[1] 1[0]  ACUAUACACUUAUCACUACCggaaug  Saci_0943 (DFR86_RS14875 homolog) nt 26/315 (+)
+  + 755,166  0[0] 0[0] 1[0]  CUAUACACUUAUCACUACCGgaaugg  Saci_0943 (DFR86_RS14875 homolog) nt 27/315 (+)
+  + 755,167  0[0] 2[0] 1[0]  UAUACACUUAUCACUACCGGaaugga  Saci_0943 (DFR86_RS14875 homolog) nt 28/315 (+)
+  + 755,168  0[0] 0[0] 2[0]  AUACACUUAUCACUACCGGAauggau  Saci_0943 (DFR86_RS14875 homolog) nt 29/315 (+)
+  + 755,169  1[0] 1[1] 1[0]  UACACUUAUCACUACCGGAAuggaua  Saci_0943 (DFR86_RS14875 homolog) nt 30/315 (+)
+  + 755,170  1[0] 2[0] 0[0]  ACACUUAUCACUACCGGAAUggauau  Saci_0943 (DFR86_RS14875 homolog) nt 31/315 (+)
+  + 755,171  1[0] 1[0] 1[1]  CACUUAUCACUACCGGAAUGgauaua  Saci_0943 (DFR86_RS14875 homolog) nt 32/315 (+)
+  + 755,172  1[0] 0[1] 1[0]  ACUUAUCACUACCGGAAUGGauauau  Saci_0943 (DFR86_RS14875 homolog) nt 33/315 (+)
+  + 755,173  0[0] 0[0] 1[1]  CUUAUCACUACCGGAAUGGAuauaug  Saci_0943 (DFR86_RS14875 homolog) nt 34/315 (+)
+  + 755,174  0[0] 1[0] 1[0]  UUAUCACUACCGGAAUGGAUauauga  Saci_0943 (DFR86_RS14875 homolog) nt 35/315 (+)
+  + 755,175  1[0] 0[0] 2[0]  UAUCACUACCGGAAUGGAUAuaugag  Saci_0943 (DFR86_RS14875 homolog) nt 36/315 (+)
+  + 755,176  0[0] 1[0] 0[0]  AUCACUACCGGAAUGGAUAUaugagg  Saci_0943 (DFR86_RS14875 homolog) nt 37/315 (+)
+  + 755,179  0[0] 1[0] 0[0]  ACUACCGGAAUGGAUAUAUGaggagc  Saci_0943 (DFR86_RS14875 homolog) nt 40/315 (+)
+  + 755,180  2[0] 1[1] 2[0]  CUACCGGAAUGGAUAUAUGAggagcu  Saci_0943 (DFR86_RS14875 homolog) nt 41/315 (+)
+  + 755,181  0[0] 1[0] 0[1]  UACCGGAAUGGAUAUAUGAGgagcuu  Saci_0943 (DFR86_RS14875 homolog) nt 42/315 (+)
+  + 755,182  0[0] 0[0] 1[0]  ACCGGAAUGGAUAUAUGAGGagcuua  Saci_0943 (DFR86_RS14875 homolog) nt 43/315 (+)
+  + 755,183  0[1] 0[0] 0[1]  CCGGAAUGGAUAUAUGAGGAgcuuaa  Saci_0943 (DFR86_RS14875 homolog) nt 44/315 (+)
+  + 755,184  2[2] 0[0] 1[0]  CGGAAUGGAUAUAUGAGGAGcuuaag  Saci_0943 (DFR86_RS14875 homolog) nt 45/315 (+)
+  + 755,185  3[0] 0[0] 1[0]  GGAAUGGAUAUAUGAGGAGCuuaaga  Saci_0943 (DFR86_RS14875 homolog) nt 46/315 (+)
+  + 755,186  1[1] 1[0] 2[0]  GAAUGGAUAUAUGAGGAGCUuaagag  Saci_0943 (DFR86_RS14875 homolog) nt 47/315 (+)
+  + 755,187  1[0] 1[0] 0[0]  AAUGGAUAUAUGAGGAGCUUaagagg  Saci_0943 (DFR86_RS14875 homolog) nt 48/315 (+)
+  + 755,189  1[0] 0[1] 1[0]  UGGAUAUAUGAGGAGCUUAAgaggaa  Saci_0943 (DFR86_RS14875 homolog) nt 50/315 (+)
+  + 755,190  2[0] 0[0] 0[0]  GGAUAUAUGAGGAGCUUAAGaggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 51/315 (+)
+  + 755,191  0[1] 2[0] 0[0]  GAUAUAUGAGGAGCUUAAGAggaaag  Saci_0943 (DFR86_RS14875 homolog) nt 52/315 (+)
+  + 755,192  0[0] 1[0] 0[0]  AUAUAUGAGGAGCUUAAGAGgaaagc  Saci_0943 (DFR86_RS14875 homolog) nt 53/315 (+)
+  + 755,193  3[0] 1[0] 1[0]  UAUAUGAGGAGCUUAAGAGGaaagcu  Saci_0943 (DFR86_RS14875 homolog) nt 54/315 (+)
+  + 755,194  0[1] 0[0] 1[0]  AUAUGAGGAGCUUAAGAGGAaagcug  Saci_0943 (DFR86_RS14875 homolog) nt 55/315 (+)
+  + 755,196  2[0] 0[0] 1[0]  AUGAGGAGCUUAAGAGGAAAgcugau  Saci_0943 (DFR86_RS14875 homolog) nt 57/315 (+)
+  + 755,197  1[2] 0[0] 1[0]  UGAGGAGCUUAAGAGGAAAGcugaug  Saci_0943 (DFR86_RS14875 homolog) nt 58/315 (+)
+  + 755,198  2[0] 0[0] 1[0]  GAGGAGCUUAAGAGGAAAGCugauga  Saci_0943 (DFR86_RS14875 homolog) nt 59/315 (+)
+  + 755,199  1[0] 0[0] 1[0]  AGGAGCUUAAGAGGAAAGCUgaugau  Saci_0943 (DFR86_RS14875 homolog) nt 60/315 (+)
+  + 755,200  1[0] 0[0] 0[0]  GGAGCUUAAGAGGAAAGCUGaugaua  Saci_0943 (DFR86_RS14875 homolog) nt 61/315 (+)
+  + 755,201  0[0] 0[1] 2[0]  GAGCUUAAGAGGAAAGCUGAugauau  Saci_0943 (DFR86_RS14875 homolog) nt 62/315 (+)
+  + 755,202  1[0] 0[0] 0[0]  AGCUUAAGAGGAAAGCUGAUgauaug  Saci_0943 (DFR86_RS14875 homolog) nt 63/315 (+)
+  + 755,203  1[0] 1[0] 0[1]  GCUUAAGAGGAAAGCUGAUGauaugg  Saci_0943 (DFR86_RS14875 homolog) nt 64/315 (+)
+  + 755,204  0[0] 1[0] 2[0]  CUUAAGAGGAAAGCUGAUGAuauggg  Saci_0943 (DFR86_RS14875 homolog) nt 65/315 (+)
+  + 755,205  0[0] 1[0] 1[0]  UUAAGAGGAAAGCUGAUGAUaugggu  Saci_0943 (DFR86_RS14875 homolog) nt 66/315 (+)
+  + 755,206  3[0] 0[0] 1[0]  UAAGAGGAAAGCUGAUGAUAugggug  Saci_0943 (DFR86_RS14875 homolog) nt 67/315 (+)
+  + 755,207  4[0] 0[0] 1[0]  AAGAGGAAAGCUGAUGAUAUgggugu  Saci_0943 (DFR86_RS14875 homolog) nt 68/315 (+)
+  + 755,209  0[1] 0[0] 1[0]  GAGGAAAGCUGAUGAUAUGGgugugc  Saci_0943 (DFR86_RS14875 homolog) nt 70/315 (+)
+  + 755,210  4[0] 0[0] 0[0]  AGGAAAGCUGAUGAUAUGGGugugca  Saci_0943 (DFR86_RS14875 homolog) nt 71/315 (+)
+  + 755,211  5[0] 0[0] 2[0]  GGAAAGCUGAUGAUAUGGGUgugcag  Saci_0943 (DFR86_RS14875 homolog) nt 72/315 (+)
+  + 755,212  5[0] 4[0] 3[0]  GAAAGCUGAUGAUAUGGGUGugcaga  Saci_0943 (DFR86_RS14875 homolog) nt 73/315 (+)
+  + 755,213  3[0] 2[0] 4[0]  AAAGCUGAUGAUAUGGGUGUgcagau  Saci_0943 (DFR86_RS14875 homolog) nt 74/315 (+)
+  + 755,214  0[1] 1[0] 0[0]  AAGCUGAUGAUAUGGGUGUGcagauu  Saci_0943 (DFR86_RS14875 homolog) nt 75/315 (+)
+  + 755,215  1[0] 4[0] 0[0]  AGCUGAUGAUAUGGGUGUGCagauua  Saci_0943 (DFR86_RS14875 homolog) nt 76/315 (+)
+  + 755,216  2[0] 3[1] 2[1]  GCUGAUGAUAUGGGUGUGCAgauuac  Saci_0943 (DFR86_RS14875 homolog) nt 77/315 (+)
+  + 755,217  0[0] 1[0] 3[0]  CUGAUGAUAUGGGUGUGCAGauuacu  Saci_0943 (DFR86_RS14875 homolog) nt 78/315 (+)
+  + 755,218  6[1] 1[0] 1[1]  UGAUGAUAUGGGUGUGCAGAuuacug  Saci_0943 (DFR86_RS14875 homolog) nt 79/315 (+)
+  + 755,219  1[0] 1[0] 0[0]  GAUGAUAUGGGUGUGCAGAUuacuga  Saci_0943 (DFR86_RS14875 homolog) nt 80/315 (+)
+  + 755,220  0[0] 0[0] 1[0]  AUGAUAUGGGUGUGCAGAUUacugac  Saci_0943 (DFR86_RS14875 homolog) nt 81/315 (+)
+  + 755,221  2[0] 1[0] 2[0]  UGAUAUGGGUGUGCAGAUUAcugacc  Saci_0943 (DFR86_RS14875 homolog) nt 82/315 (+)
+  + 755,222  4[1] 1[0] 4[0]  GAUAUGGGUGUGCAGAUUACugaccu  Saci_0943 (DFR86_RS14875 homolog) nt 83/315 (+)
+  + 755,223  3[0] 0[0] 3[0]  AUAUGGGUGUGCAGAUUACUgaccuu  Saci_0943 (DFR86_RS14875 homolog) nt 84/315 (+)
+  + 755,224  2[0] 0[0] 1[0]  UAUGGGUGUGCAGAUUACUGaccuug  Saci_0943 (DFR86_RS14875 homolog) nt 85/315 (+)
+  + 755,225  1[1] 2[1] 1[0]  AUGGGUGUGCAGAUUACUGAccuugu  Saci_0943 (DFR86_RS14875 homolog) nt 86/315 (+)
+  + 755,226  0[0] 2[0] 2[0]  UGGGUGUGCAGAUUACUGACcuugua  Saci_0943 (DFR86_RS14875 homolog) nt 87/315 (+)
+  + 755,227  13[0] 11[0] 3[0]  GGGUGUGCAGAUUACUGACCuuguaa  Saci_0943 (DFR86_RS14875 homolog) nt 88/315 (+)
+  + 755,228  2[0] 0[0] 3[0]  GGUGUGCAGAUUACUGACCUuguaaa  Saci_0943 (DFR86_RS14875 homolog) nt 89/315 (+)
+  + 755,229  11[0] 3[0] 2[0]  GUGUGCAGAUUACUGACCUUguaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 90/315 (+)
+  + 755,230  3[0] 5[0] 1[1]  UGUGCAGAUUACUGACCUUGuaaaau  Saci_0943 (DFR86_RS14875 homolog) nt 91/315 (+)
+  + 755,231  15[1] 5[0] 3[0]  GUGCAGAUUACUGACCUUGUaaaauu  Saci_0943 (DFR86_RS14875 homolog) nt 92/315 (+)
+  + 755,232  9[0] 3[0] 8[0]  UGCAGAUUACUGACCUUGUAaaauuc  Saci_0943 (DFR86_RS14875 homolog) nt 93/315 (+)
+  + 755,233  4[1] 2[1] 4[1]  GCAGAUUACUGACCUUGUAAaauucu  Saci_0943 (DFR86_RS14875 homolog) nt 94/315 (+)
+  + 755,234  10[2] 4[0] 7[1]  CAGAUUACUGACCUUGUAAAauucuu  Saci_0943 (DFR86_RS14875 homolog) nt 95/315 (+)
+  + 755,235  9[0] 6[4] 5[0]  AGAUUACUGACCUUGUAAAAuucuuu  Saci_0943 (DFR86_RS14875 homolog) nt 96/315 (+)
+  + 755,236  11[0] 1[0] 4[0]  GAUUACUGACCUUGUAAAAUucuuua  Saci_0943 (DFR86_RS14875 homolog) nt 97/315 (+)
+  + 755,237  6[0] 2[0] 6[0]  AUUACUGACCUUGUAAAAUUcuuuau  Saci_0943 (DFR86_RS14875 homolog) nt 98/315 (+)
+  + 755,238  15[4] 6[0] 9[0]  UUACUGACCUUGUAAAAUUCuuuaua  Saci_0943 (DFR86_RS14875 homolog) nt 99/315 (+)
+  + 755,239  17[2] 5[1] 5[0]  UACUGACCUUGUAAAAUUCUuuauaa  Saci_0943 (DFR86_RS14875 homolog) nt 100/315 (+)
+  + 755,240  5[2] 3[0] 8[1]  ACUGACCUUGUAAAAUUCUUuauaaa  Saci_0943 (DFR86_RS14875 homolog) nt 101/315 (+)
+  + 755,241  10[0] 4[0] 7[0]  CUGACCUUGUAAAAUUCUUUauaaag  Saci_0943 (DFR86_RS14875 homolog) nt 102/315 (+)
+  + 755,242  5[0] 4[0] 3[0]  UGACCUUGUAAAAUUCUUUAuaaaga  Saci_0943 (DFR86_RS14875 homolog) nt 103/315 (+)
+  + 755,243  8[0] 9[0] 6[0]  GACCUUGUAAAAUUCUUUAUaaagau  Saci_0943 (DFR86_RS14875 homolog) nt 104/315 (+)
+  + 755,244  4[1] 4[1] 2[1]  ACCUUGUAAAAUUCUUUAUAaagaug  Saci_0943 (DFR86_RS14875 homolog) nt 105/315 (+)
+  + 755,245  2[1] 2[0] 7[0]  CCUUGUAAAAUUCUUUAUAAagaugg  Saci_0943 (DFR86_RS14875 homolog) nt 106/315 (+)
+  + 755,246  7[0] 2[1] 2[1]  CUUGUAAAAUUCUUUAUAAAgauggg  Saci_0943 (DFR86_RS14875 homolog) nt 107/315 (+)
+  + 755,247  5[0] 4[0] 6[0]  UUGUAAAAUUCUUUAUAAAGaugggu  Saci_0943 (DFR86_RS14875 homolog) nt 108/315 (+)
+  + 755,248  4[1] 4[1] 6[3]  UGUAAAAUUCUUUAUAAAGAugggua  Saci_0943 (DFR86_RS14875 homolog) nt 109/315 (+)
+  + 755,249  8[0] 3[0] 7[0]  GUAAAAUUCUUUAUAAAGAUggguau  Saci_0943 (DFR86_RS14875 homolog) nt 110/315 (+)
+  + 755,250  7[1] 4[0] 3[0]  UAAAAUUCUUUAUAAAGAUGgguaua  Saci_0943 (DFR86_RS14875 homolog) nt 111/315 (+)
+  + 755,251  5[2] 4[2] 15[0]  AAAAUUCUUUAUAAAGAUGGguauag  Saci_0943 (DFR86_RS14875 homolog) nt 112/315 (+)
+  + 755,252  7[4] 3[2] 6[1]  AAAUUCUUUAUAAAGAUGGGuauaga  Saci_0943 (DFR86_RS14875 homolog) nt 113/315 (+)
+  + 755,253  10[1] 7[2] 10[2]  AAUUCUUUAUAAAGAUGGGUauagag  Saci_0943 (DFR86_RS14875 homolog) nt 114/315 (+)
+  + 755,254  29[5] 7[2] 17[0]  AUUCUUUAUAAAGAUGGGUAuagagg  Saci_0943 (DFR86_RS14875 homolog) nt 115/315 (+)
+  + 755,255  45[1] 23[1] 28[2]  UUCUUUAUAAAGAUGGGUAUagaggg  Saci_0943 (DFR86_RS14875 homolog) nt 116/315 (+)
+  + 755,256  21[1] 9[1] 19[4]  UCUUUAUAAAGAUGGGUAUAgaggga  Saci_0943 (DFR86_RS14875 homolog) nt 117/315 (+)
+  + 755,257  24[0] 18[0] 23[0]  CUUUAUAAAGAUGGGUAUAGagggau  Saci_0943 (DFR86_RS14875 homolog) nt 118/315 (+)
+  + 755,258  31[0] 20[1] 28[1]  UUUAUAAAGAUGGGUAUAGAgggauc  Saci_0943 (DFR86_RS14875 homolog) nt 119/315 (+)
+  + 755,259  8[1] 9[0] 6[0]  UUAUAAAGAUGGGUAUAGAGggaucu  Saci_0943 (DFR86_RS14875 homolog) nt 120/315 (+)
+  + 755,260  7[0] 7[0] 6[0]  UAUAAAGAUGGGUAUAGAGGgaucuu  Saci_0943 (DFR86_RS14875 homolog) nt 121/315 (+)
+  + 755,261  3[1] 2[1] 1[0]  AUAAAGAUGGGUAUAGAGGGaucuuu  Saci_0943 (DFR86_RS14875 homolog) nt 122/315 (+)
+  + 755,262  8[1] 3[0] 6[0]  UAAAGAUGGGUAUAGAGGGAucuuuu  Saci_0943 (DFR86_RS14875 homolog) nt 123/315 (+)
+  + 755,263  1[0] 2[0] 4[1]  AAAGAUGGGUAUAGAGGGAUcuuuug  Saci_0943 (DFR86_RS14875 homolog) nt 124/315 (+)
+  + 755,264  15[0] 5[1] 7[0]  AAGAUGGGUAUAGAGGGAUCuuuuga  Saci_0943 (DFR86_RS14875 homolog) nt 125/315 (+)
+  + 755,265  10[1] 1[1] 4[0]  AGAUGGGUAUAGAGGGAUCUuuugag  Saci_0943 (DFR86_RS14875 homolog) nt 126/315 (+)
+  + 755,266  8[0] 0[0] 1[0]  GAUGGGUAUAGAGGGAUCUUuugagg  Saci_0943 (DFR86_RS14875 homolog) nt 127/315 (+)
+  + 755,267  7[1] 3[0] 2[0]  AUGGGUAUAGAGGGAUCUUUugaggg  Saci_0943 (DFR86_RS14875 homolog) nt 128/315 (+)
+  + 755,268  5[0] 0[1] 4[0]  UGGGUAUAGAGGGAUCUUUUgagggu  Saci_0943 (DFR86_RS14875 homolog) nt 129/315 (+)
+  + 755,269  1[0] 3[0] 2[0]  GGGUAUAGAGGGAUCUUUUGagggua  Saci_0943 (DFR86_RS14875 homolog) nt 130/315 (+)
+  + 755,270  5[2] 4[0] 9[1]  GGUAUAGAGGGAUCUUUUGAggguaa  Saci_0943 (DFR86_RS14875 homolog) nt 131/315 (+)
+  + 755,271  6[0] 2[1] 3[1]  GUAUAGAGGGAUCUUUUGAGgguaaa  Saci_0943 (DFR86_RS14875 homolog) nt 132/315 (+)
+  + 755,272  4[0] 0[0] 3[0]  UAUAGAGGGAUCUUUUGAGGguaaac  Saci_0943 (DFR86_RS14875 homolog) nt 133/315 (+)
+  + 755,273  2[1] 3[2] 0[0]  AUAGAGGGAUCUUUUGAGGGuaaaca  Saci_0943 (DFR86_RS14875 homolog) nt 134/315 (+)
+  + 755,274  4[0] 1[0] 7[0]  UAGAGGGAUCUUUUGAGGGUaaacag  Saci_0943 (DFR86_RS14875 homolog) nt 135/315 (+)
+  + 755,275  5[0] 4[1] 5[0]  AGAGGGAUCUUUUGAGGGUAaacagg  Saci_0943 (DFR86_RS14875 homolog) nt 136/315 (+)
+  + 755,276  1[1] 2[0] 5[1]  GAGGGAUCUUUUGAGGGUAAacaggg  Saci_0943 (DFR86_RS14875 homolog) nt 137/315 (+)
+  + 755,277  7[1] 1[0] 7[0]  AGGGAUCUUUUGAGGGUAAAcagggu  Saci_0943 (DFR86_RS14875 homolog) nt 138/315 (+)
+  + 755,278  7[0] 10[0] 9[1]  GGGAUCUUUUGAGGGUAAACagggug  Saci_0943 (DFR86_RS14875 homolog) nt 139/315 (+)
+  + 755,279  7[2] 8[3] 6[1]  GGAUCUUUUGAGGGUAAACAggguga  Saci_0943 (DFR86_RS14875 homolog) nt 140/315 (+)
+  + 755,280  5[0] 6[0] 11[0]  GAUCUUUUGAGGGUAAACAGggugaa  Saci_0943 (DFR86_RS14875 homolog) nt 141/315 (+)
+  + 755,281  9[0] 11[1] 13[0]  AUCUUUUGAGGGUAAACAGGgugaag  Saci_0943 (DFR86_RS14875 homolog) nt 142/315 (+)
+  + 755,282  2[0] 0[0] 3[1]  UCUUUUGAGGGUAAACAGGGugaaga  Saci_0943 (DFR86_RS14875 homolog) nt 143/315 (+)
+  + 755,283  16[3] 4[4] 12[3]  CUUUUGAGGGUAAACAGGGUgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 144/315 (+)
+  + 755,284  11[0] 2[0] 4[0]  UUUUGAGGGUAAACAGGGUGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 145/315 (+)
+  + 755,285  6[1] 2[2] 4[1]  UUUGAGGGUAAACAGGGUGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 146/315 (+)
+  + 755,286  5[10] 2[4] 22[1]  UUGAGGGUAAACAGGGUGAAgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 147/315 (+)
+  + 755,287  18[0] 5[0] 17[0]  UGAGGGUAAACAGGGUGAAGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 148/315 (+)
+  + 755,288  9[1] 1[0] 10[0]  GAGGGUAAACAGGGUGAAGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 149/315 (+)
+  + 755,289  9[3] 7[2] 19[1]  AGGGUAAACAGGGUGAAGAAgaagag  Saci_0943 (DFR86_RS14875 homolog) nt 150/315 (+)
+  + 755,290  12[0] 5[1] 22[3]  GGGUAAACAGGGUGAAGAAGaagaga  Saci_0943 (DFR86_RS14875 homolog) nt 151/315 (+)
+  + 755,291  7[0] 2[0] 7[2]  GGUAAACAGGGUGAAGAAGAagagaa  Saci_0943 (DFR86_RS14875 homolog) nt 152/315 (+)
+  + 755,292  2[0] 5[0] 14[1]  GUAAACAGGGUGAAGAAGAAgagaag  Saci_0943 (DFR86_RS14875 homolog) nt 153/315 (+)
+  + 755,293  4[0] 1[0] 10[0]  UAAACAGGGUGAAGAAGAAGagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 154/315 (+)
+  + 755,294  5[1] 3[0] 11[0]  AAACAGGGUGAAGAAGAAGAgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 155/315 (+)
+  + 755,295  4[0] 1[0] 8[1]  AACAGGGUGAAGAAGAAGAGaagaaa  Saci_0943 (DFR86_RS14875 homolog) nt 156/315 (+)
+  + 755,296  6[2] 3[0] 8[2]  ACAGGGUGAAGAAGAAGAGAagaaag  Saci_0943 (DFR86_RS14875 homolog) nt 157/315 (+)
+  + 755,297  6[4] 3[0] 6[0]  CAGGGUGAAGAAGAAGAGAAgaaaga  Saci_0943 (DFR86_RS14875 homolog) nt 158/315 (+)
+  + 755,298  6[1] 1[1] 5[0]  AGGGUGAAGAAGAAGAGAAGaaagau  Saci_0943 (DFR86_RS14875 homolog) nt 159/315 (+)
+  + 755,299  4[1] 1[0] 4[1]  GGGUGAAGAAGAAGAGAAGAaagaug  Saci_0943 (DFR86_RS14875 homolog) nt 160/315 (+)
+  + 755,300  4[1] 2[2] 3[0]  GGUGAAGAAGAAGAGAAGAAagauga  Saci_0943 (DFR86_RS14875 homolog) nt 161/315 (+)
+  + 755,301  7[0] 1[0] 6[0]  GUGAAGAAGAAGAGAAGAAAgaugau  Saci_0943 (DFR86_RS14875 homolog) nt 162/315 (+)
+  + 755,302  1[0] 1[0] 5[1]  UGAAGAAGAAGAGAAGAAAGaugaua  Saci_0943 (DFR86_RS14875 homolog) nt 163/315 (+)
+  + 755,303  4[0] 2[0] 3[0]  GAAGAAGAAGAGAAGAAAGAugauaa  Saci_0943 (DFR86_RS14875 homolog) nt 164/315 (+)
+  + 755,304  1[0] 1[0] 4[0]  AAGAAGAAGAGAAGAAAGAUgauaag  Saci_0943 (DFR86_RS14875 homolog) nt 165/315 (+)
+  + 755,305  3[1] 0[0] 0[0]  AGAAGAAGAGAAGAAAGAUGauaagu  Saci_0943 (DFR86_RS14875 homolog) nt 166/315 (+)
+  + 755,306  0[0] 0[0] 7[0]  GAAGAAGAGAAGAAAGAUGAuaagua  Saci_0943 (DFR86_RS14875 homolog) nt 167/315 (+)
+  + 755,307  5[0] 1[0] 8[0]  AAGAAGAGAAGAAAGAUGAUaaguau  Saci_0943 (DFR86_RS14875 homolog) nt 168/315 (+)
+  + 755,308  4[1] 1[0] 3[0]  AGAAGAGAAGAAAGAUGAUAaguaug  Saci_0943 (DFR86_RS14875 homolog) nt 169/315 (+)
+  + 755,309  2[0] 1[0] 1[0]  GAAGAGAAGAAAGAUGAUAAguaugc  Saci_0943 (DFR86_RS14875 homolog) nt 170/315 (+)
+  + 755,310  5[0] 0[0] 6[0]  AAGAGAAGAAAGAUGAUAAGuaugcu  Saci_0943 (DFR86_RS14875 homolog) nt 171/315 (+)
+  + 755,311  10[2] 3[0] 7[0]  AGAGAAGAAAGAUGAUAAGUaugcua  Saci_0943 (DFR86_RS14875 homolog) nt 172/315 (+)
+  + 755,312  7[0] 3[0] 8[0]  GAGAAGAAAGAUGAUAAGUAugcuaa  Saci_0943 (DFR86_RS14875 homolog) nt 173/315 (+)
+  + 755,313  5[0] 1[0] 3[0]  AGAAGAAAGAUGAUAAGUAUgcuaaa  Saci_0943 (DFR86_RS14875 homolog) nt 174/315 (+)
+  + 755,314  2[0] 1[0] 2[0]  GAAGAAAGAUGAUAAGUAUGcuaaac  Saci_0943 (DFR86_RS14875 homolog) nt 175/315 (+)
+  + 755,315  2[0] 4[0] 1[0]  AAGAAAGAUGAUAAGUAUGCuaaacu  Saci_0943 (DFR86_RS14875 homolog) nt 176/315 (+)
+  + 755,316  13[0] 2[0] 7[1]  AGAAAGAUGAUAAGUAUGCUaaacua  Saci_0943 (DFR86_RS14875 homolog) nt 177/315 (+)
+  + 755,317  6[0] 2[2] 8[0]  GAAAGAUGAUAAGUAUGCUAaacuag  Saci_0943 (DFR86_RS14875 homolog) nt 178/315 (+)
+  + 755,318  4[0] 1[0] 4[0]  AAAGAUGAUAAGUAUGCUAAacuaga  Saci_0943 (DFR86_RS14875 homolog) nt 179/315 (+)
+  + 755,319  15[4] 0[3] 10[0]  AAGAUGAUAAGUAUGCUAAAcuagag  Saci_0943 (DFR86_RS14875 homolog) nt 180/315 (+)
+  + 755,320  37[0] 14[0] 14[0]  AGAUGAUAAGUAUGCUAAACuagagg  Saci_0943 (DFR86_RS14875 homolog) nt 181/315 (+)
+  + 755,321  10[1] 2[0] 2[1]  GAUGAUAAGUAUGCUAAACUagagga  Saci_0943 (DFR86_RS14875 homolog) nt 182/315 (+)
+  + 755,322  4[0] 3[0] 6[0]  AUGAUAAGUAUGCUAAACUAgaggaa  Saci_0943 (DFR86_RS14875 homolog) nt 183/315 (+)
+  + 755,323  7[1] 3[2] 6[0]  UGAUAAGUAUGCUAAACUAGaggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 184/315 (+)
+  + 755,324  13[1] 4[0] 11[0]  GAUAAGUAUGCUAAACUAGAggaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 185/315 (+)
+  + 755,325  6[3] 2[1] 4[1]  AUAAGUAUGCUAAACUAGAGgaaaau  Saci_0943 (DFR86_RS14875 homolog) nt 186/315 (+)
+  + 755,326  7[1] 2[1] 8[0]  UAAGUAUGCUAAACUAGAGGaaaaua  Saci_0943 (DFR86_RS14875 homolog) nt 187/315 (+)
+  + 755,327  8[3] 5[0] 11[1]  AAGUAUGCUAAACUAGAGGAaaauau  Saci_0943 (DFR86_RS14875 homolog) nt 188/315 (+)
+  + 755,328  11[2] 4[0] 9[1]  AGUAUGCUAAACUAGAGGAAaauauc  Saci_0943 (DFR86_RS14875 homolog) nt 189/315 (+)
+  + 755,329  25[4] 8[2] 13[3]  GUAUGCUAAACUAGAGGAAAauauca  Saci_0943 (DFR86_RS14875 homolog) nt 190/315 (+)
+  + 755,330  17[4] 15[0] 22[2]  UAUGCUAAACUAGAGGAAAAuaucau  Saci_0943 (DFR86_RS14875 homolog) nt 191/315 (+)
+  + 755,331  46[2] 11[1] 27[1]  AUGCUAAACUAGAGGAAAAUaucauu  Saci_0943 (DFR86_RS14875 homolog) nt 192/315 (+)
+  + 755,332  21[1] 10[0] 12[2]  UGCUAAACUAGAGGAAAAUAucauuu  Saci_0943 (DFR86_RS14875 homolog) nt 193/315 (+)
+  + 755,333  113[1] 46[0] 98[0]  GCUAAACUAGAGGAAAAUAUcauuua  Saci_0943 (DFR86_RS14875 homolog) nt 194/315 (+)
+  + 755,334  20[0] 3[0] 10[1]  CUAAACUAGAGGAAAAUAUCauuuau  Saci_0943 (DFR86_RS14875 homolog) nt 195/315 (+)
+  + 755,335  11[1] 3[0] 8[1]  UAAACUAGAGGAAAAUAUCAuuuauu  Saci_0943 (DFR86_RS14875 homolog) nt 196/315 (+)
+  + 755,336  21[1] 2[0] 11[0]  AAACUAGAGGAAAAUAUCAUuuauuu  Saci_0943 (DFR86_RS14875 homolog) nt 197/315 (+)
+  + 755,337  16[1] 6[0] 9[0]  AACUAGAGGAAAAUAUCAUUuauuua  Saci_0943 (DFR86_RS14875 homolog) nt 198/315 (+)
+  + 755,338  10[0] 3[0] 8[0]  ACUAGAGGAAAAUAUCAUUUauuuag  Saci_0943 (DFR86_RS14875 homolog) nt 199/315 (+)
+  + 755,339  7[3] 9[0] 2[1]  CUAGAGGAAAAUAUCAUUUAuuuaga  Saci_0943 (DFR86_RS14875 homolog) nt 200/315 (+)
+  + 755,340  8[0] 6[0] 4[0]  UAGAGGAAAAUAUCAUUUAUuuagaa  Saci_0943 (DFR86_RS14875 homolog) nt 201/315 (+)
+  + 755,341  13[0] 3[0] 8[0]  AGAGGAAAAUAUCAUUUAUUuagaag  Saci_0943 (DFR86_RS14875 homolog) nt 202/315 (+)
+  + 755,342  49[0] 15[1] 34[1]  GAGGAAAAUAUCAUUUAUUUagaagc  Saci_0943 (DFR86_RS14875 homolog) nt 203/315 (+)
+  + 755,343  8[3] 2[0] 7[0]  AGGAAAAUAUCAUUUAUUUAgaagcg  Saci_0943 (DFR86_RS14875 homolog) nt 204/315 (+)
+  + 755,344  5[2] 2[0] 5[0]  GGAAAAUAUCAUUUAUUUAGaagcga  Saci_0943 (DFR86_RS14875 homolog) nt 205/315 (+)
+  + 755,345  6[0] 1[1] 7[0]  GAAAAUAUCAUUUAUUUAGAagcgag  Saci_0943 (DFR86_RS14875 homolog) nt 206/315 (+)
+  + 755,346  9[2] 3[0] 3[1]  AAAAUAUCAUUUAUUUAGAAgcgaga  Saci_0943 (DFR86_RS14875 homolog) nt 207/315 (+)
+  + 755,347  4[1] 0[0] 7[0]  AAAUAUCAUUUAUUUAGAAGcgagaa  Saci_0943 (DFR86_RS14875 homolog) nt 208/315 (+)
+  + 755,348  11[1] 5[0] 6[0]  AAUAUCAUUUAUUUAGAAGCgagaau  Saci_0943 (DFR86_RS14875 homolog) nt 209/315 (+)
+  + 755,349  3[0] 2[0] 7[0]  AUAUCAUUUAUUUAGAAGCGagaaug  Saci_0943 (DFR86_RS14875 homolog) nt 210/315 (+)
+  + 755,350  5[6] 4[1] 13[4]  UAUCAUUUAUUUAGAAGCGAgaaugg  Saci_0943 (DFR86_RS14875 homolog) nt 211/315 (+)
+  + 755,351  2[2] 2[0] 6[1]  AUCAUUUAUUUAGAAGCGAGaauggc  Saci_0943 (DFR86_RS14875 homolog) nt 212/315 (+)
+  + 755,352  4[0] 1[0] 7[0]  UCAUUUAUUUAGAAGCGAGAauggca  Saci_0943 (DFR86_RS14875 homolog) nt 213/315 (+)
+  + 755,353  8[2] 7[2] 5[3]  CAUUUAUUUAGAAGCGAGAAuggcac  Saci_0943 (DFR86_RS14875 homolog) nt 214/315 (+)
+  + 755,354  7[2] 7[0] 4[0]  AUUUAUUUAGAAGCGAGAAUggcaca  Saci_0943 (DFR86_RS14875 homolog) nt 215/315 (+)
+  + 755,355  0[0] 2[1] 0[1]  UUUAUUUAGAAGCGAGAAUGgcacag  Saci_0943 (DFR86_RS14875 homolog) nt 216/315 (+)
+  + 755,356  1[0] 0[0] 1[0]  UUAUUUAGAAGCGAGAAUGGcacagc  Saci_0943 (DFR86_RS14875 homolog) nt 217/315 (+)
+  + 755,357  2[0] 1[0] 1[0]  UAUUUAGAAGCGAGAAUGGCacagcu  Saci_0943 (DFR86_RS14875 homolog) nt 218/315 (+)
+  + 755,358  3[3] 3[0] 4[0]  AUUUAGAAGCGAGAAUGGCAcagcug  Saci_0943 (DFR86_RS14875 homolog) nt 219/315 (+)
+  + 755,359  2[0] 2[0] 0[1]  UUUAGAAGCGAGAAUGGCACagcugg  Saci_0943 (DFR86_RS14875 homolog) nt 220/315 (+)
+  + 755,360  0[1] 1[1] 3[1]  UUAGAAGCGAGAAUGGCACAgcugga  Saci_0943 (DFR86_RS14875 homolog) nt 221/315 (+)
+  + 755,361  3[0] 2[0] 1[2]  UAGAAGCGAGAAUGGCACAGcuggaa  Saci_0943 (DFR86_RS14875 homolog) nt 222/315 (+)
+  + 755,362  1[1] 1[0] 3[0]  AGAAGCGAGAAUGGCACAGCuggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 223/315 (+)
+  + 755,363  8[0] 2[0] 4[0]  GAAGCGAGAAUGGCACAGCUggaaac  Saci_0943 (DFR86_RS14875 homolog) nt 224/315 (+)
+  + 755,364  2[0] 0[0] 0[0]  AAGCGAGAAUGGCACAGCUGgaaacu  Saci_0943 (DFR86_RS14875 homolog) nt 225/315 (+)
+  + 755,365  3[0] 0[1] 3[0]  AGCGAGAAUGGCACAGCUGGaaacuu  Saci_0943 (DFR86_RS14875 homolog) nt 226/315 (+)
+  + 755,366  5[0] 2[0] 3[1]  GCGAGAAUGGCACAGCUGGAaacuuu  Saci_0943 (DFR86_RS14875 homolog) nt 227/315 (+)
+  + 755,367  2[0] 1[0] 0[0]  CGAGAAUGGCACAGCUGGAAacuuua  Saci_0943 (DFR86_RS14875 homolog) nt 228/315 (+)
+  + 755,368  3[0] 0[0] 4[0]  GAGAAUGGCACAGCUGGAAAcuuuag  Saci_0943 (DFR86_RS14875 homolog) nt 229/315 (+)
+  + 755,369  4[0] 2[1] 6[0]  AGAAUGGCACAGCUGGAAACuuuagu  Saci_0943 (DFR86_RS14875 homolog) nt 230/315 (+)
+  + 755,370  5[0] 1[0] 5[1]  GAAUGGCACAGCUGGAAACUuuagug  Saci_0943 (DFR86_RS14875 homolog) nt 231/315 (+)
+  + 755,371  4[0] 0[0] 2[0]  AAUGGCACAGCUGGAAACUUuagugg  Saci_0943 (DFR86_RS14875 homolog) nt 232/315 (+)
+  + 755,372  1[0] 0[0] 1[1]  AUGGCACAGCUGGAAACUUUaguggg  Saci_0943 (DFR86_RS14875 homolog) nt 233/315 (+)
+  + 755,373  0[0] 0[0] 1[1]  UGGCACAGCUGGAAACUUUAgugggc  Saci_0943 (DFR86_RS14875 homolog) nt 234/315 (+)
+  + 755,374  1[0] 0[0] 2[0]  GGCACAGCUGGAAACUUUAGugggcg  Saci_0943 (DFR86_RS14875 homolog) nt 235/315 (+)
+  + 755,375  2[0] 1[0] 0[1]  GCACAGCUGGAAACUUUAGUgggcga  Saci_0943 (DFR86_RS14875 homolog) nt 236/315 (+)
+  + 755,376  3[0] 0[0] 1[0]  CACAGCUGGAAACUUUAGUGggcgag  Saci_0943 (DFR86_RS14875 homolog) nt 237/315 (+)
+  + 755,377  2[0] 1[0] 2[0]  ACAGCUGGAAACUUUAGUGGgcgagc  Saci_0943 (DFR86_RS14875 homolog) nt 238/315 (+)
+  + 755,378  2[3] 0[0] 0[0]  CAGCUGGAAACUUUAGUGGGcgagcu  Saci_0943 (DFR86_RS14875 homolog) nt 239/315 (+)
+  + 755,379  13[10] 3[4] 6[5]  AGCUGGAAACUUUAGUGGGCgagcug  Saci_0943 (DFR86_RS14875 homolog) nt 240/315 (+)
+  + 755,380  24[3] 1[0] 5[0]  GCUGGAAACUUUAGUGGGCGagcuga  Saci_0943 (DFR86_RS14875 homolog) nt 241/315 (+)
+  + 755,381  17[5] 3[1] 8[1]  CUGGAAACUUUAGUGGGCGAgcugau  Saci_0943 (DFR86_RS14875 homolog) nt 242/315 (+)
+  + 755,382  74[7] 13[0] 16[2]  UGGAAACUUUAGUGGGCGAGcugauc  Saci_0943 (DFR86_RS14875 homolog) nt 243/315 (+)
+  + 755,383  59[5] 14[5] 24[0]  GGAAACUUUAGUGGGCGAGCugauca  Saci_0943 (DFR86_RS14875 homolog) nt 244/315 (+)
+  + 755,384  252[5] 46[2] 44[0]  GAAACUUUAGUGGGCGAGCUgaucaa  Saci_0943 (DFR86_RS14875 homolog) nt 245/315 (+)
+  + 755,385  70[8] 8[0] 10[2]  AAACUUUAGUGGGCGAGCUGaucaaa  Saci_0943 (DFR86_RS14875 homolog) nt 246/315 (+)
+  + 755,386  71[0] 14[0] 16[0]  AACUUUAGUGGGCGAGCUGAucaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 247/315 (+)
+  + 755,387  93[1] 16[0] 13[0]  ACUUUAGUGGGCGAGCUGAUcaaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 248/315 (+)
+  + 755,388  74[3] 10[1] 6[0]  CUUUAGUGGGCGAGCUGAUCaaaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 249/315 (+)
+  + 755,389  69[5] 11[2] 15[1]  UUUAGUGGGCGAGCUGAUCAaaaaau  Saci_0943 (DFR86_RS14875 homolog) nt 250/315 (+)
+  + 755,390  47[4] 14[2] 22[2]  UUAGUGGGCGAGCUGAUCAAaaaauu  Saci_0943 (DFR86_RS14875 homolog) nt 251/315 (+)
+  + 755,391  124[12] 47[2] 55[1]  UAGUGGGCGAGCUGAUCAAAaaauuu  Saci_0943 (DFR86_RS14875 homolog) nt 252/315 (+)
+  + 755,392  92[10] 29[3] 40[6]  AGUGGGCGAGCUGAUCAAAAaauuug  Saci_0943 (DFR86_RS14875 homolog) nt 253/315 (+)
+  + 755,393  100[4] 29[6] 62[5]  GUGGGCGAGCUGAUCAAAAAauuuga  Saci_0943 (DFR86_RS14875 homolog) nt 254/315 (+)
+  + 755,394  211[38] 53[21] 102[26]  UGGGCGAGCUGAUCAAAAAAuuugaa  Saci_0943 (DFR86_RS14875 homolog) nt 255/315 (+)
+  + 755,395  124[8] 41[1] 42[1]  GGGCGAGCUGAUCAAAAAAUuugaag  Saci_0943 (DFR86_RS14875 homolog) nt 256/315 (+)
+  + 755,396  42[1] 13[1] 20[1]  GGCGAGCUGAUCAAAAAAUUugaaga  Saci_0943 (DFR86_RS14875 homolog) nt 257/315 (+)
+  + 755,397  15[4] 11[1] 9[1]  GCGAGCUGAUCAAAAAAUUUgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 258/315 (+)
+  + 755,398  8[2] 3[1] 4[1]  CGAGCUGAUCAAAAAAUUUGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 259/315 (+)
+  + 755,399  17[13] 12[4] 10[5]  GAGCUGAUCAAAAAAUUUGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 260/315 (+)
+  + 755,400  15[11] 11[4] 27[6]  AGCUGAUCAAAAAAUUUGAAgaagag  Saci_0943 (DFR86_RS14875 homolog) nt 261/315 (+)
+  + 755,401  22[0] 4[0] 11[0]  GCUGAUCAAAAAAUUUGAAGaagagg  Saci_0943 (DFR86_RS14875 homolog) nt 262/315 (+)
+  + 755,402  11[6] 3[1] 8[2]  CUGAUCAAAAAAUUUGAAGAagagga  Saci_0943 (DFR86_RS14875 homolog) nt 263/315 (+)
+  + 755,403  20[22] 4[7] 12[6]  UGAUCAAAAAAUUUGAAGAAgaggau  Saci_0943 (DFR86_RS14875 homolog) nt 264/315 (+)
+  + 755,404  26[0] 2[0] 8[1]  GAUCAAAAAAUUUGAAGAAGaggaug  Saci_0943 (DFR86_RS14875 homolog) nt 265/315 (+)
+  + 755,405  15[4] 4[1] 9[0]  AUCAAAAAAUUUGAAGAAGAggauga  Saci_0943 (DFR86_RS14875 homolog) nt 266/315 (+)
+  + 755,406  11[3] 5[0] 7[0]  UCAAAAAAUUUGAAGAAGAGgaugaa  Saci_0943 (DFR86_RS14875 homolog) nt 267/315 (+)
+  + 755,407  8[1] 0[1] 4[0]  CAAAAAAUUUGAAGAAGAGGaugaag  Saci_0943 (DFR86_RS14875 homolog) nt 268/315 (+)
+  + 755,408  6[7] 0[0] 1[9]  AAAAAAUUUGAAGAAGAGGAugaaga  Saci_0943 (DFR86_RS14875 homolog) nt 269/315 (+)
+  + 755,409  4[1] 2[0] 7[0]  AAAAAUUUGAAGAAGAGGAUgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 270/315 (+)
+  + 755,410  5[2] 2[0] 2[0]  AAAAUUUGAAGAAGAGGAUGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 271/315 (+)
+  + 755,411  9[1] 2[0] 3[0]  AAAUUUGAAGAAGAGGAUGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 272/315 (+)
+  + 755,412  6[2] 2[2] 8[2]  AAUUUGAAGAAGAGGAUGAAgaagag  Saci_0943 (DFR86_RS14875 homolog) nt 273/315 (+)
+  + 755,413  6[0] 2[0] 7[1]  AUUUGAAGAAGAGGAUGAAGaagagg  Saci_0943 (DFR86_RS14875 homolog) nt 274/315 (+)
+  + 755,414  7[0] 3[0] 6[0]  UUUGAAGAAGAGGAUGAAGAagagga  Saci_0943 (DFR86_RS14875 homolog) nt 275/315 (+)
+  + 755,415  5[3] 3[3] 5[2]  UUGAAGAAGAGGAUGAAGAAgaggaa  Saci_0943 (DFR86_RS14875 homolog) nt 276/315 (+)
+  + 755,416  2[0] 3[2] 11[0]  UGAAGAAGAGGAUGAAGAAGaggaag  Saci_0943 (DFR86_RS14875 homolog) nt 277/315 (+)
+  + 755,417  9[1] 4[0] 14[0]  GAAGAAGAGGAUGAAGAAGAggaagu  Saci_0943 (DFR86_RS14875 homolog) nt 278/315 (+)
+  + 755,418  20[0] 3[0] 12[0]  AAGAAGAGGAUGAAGAAGAGgaagug  Saci_0943 (DFR86_RS14875 homolog) nt 279/315 (+)
+  + 755,419  6[1] 3[1] 10[2]  AGAAGAGGAUGAAGAAGAGGaagugg  Saci_0943 (DFR86_RS14875 homolog) nt 280/315 (+)
+  + 755,420  8[1] 2[0] 18[3]  GAAGAGGAUGAAGAAGAGGAagugga  Saci_0943 (DFR86_RS14875 homolog) nt 281/315 (+)
+  + 755,421  12[4] 6[5] 19[5]  AAGAGGAUGAAGAAGAGGAAguggaa  Saci_0943 (DFR86_RS14875 homolog) nt 282/315 (+)
+  + 755,422  8[0] 2[0] 13[1]  AGAGGAUGAAGAAGAGGAAGuggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 283/315 (+)
+  + 755,423  16[1] 3[0] 31[1]  GAGGAUGAAGAAGAGGAAGUggaaau  Saci_0943 (DFR86_RS14875 homolog) nt 284/315 (+)
+  + 755,424  6[1] 5[0] 17[0]  AGGAUGAAGAAGAGGAAGUGgaaauu  Saci_0943 (DFR86_RS14875 homolog) nt 285/315 (+)
+  + 755,425  14[4] 4[0] 15[2]  GGAUGAAGAAGAGGAAGUGGaaauua  Saci_0943 (DFR86_RS14875 homolog) nt 286/315 (+)
+  + 755,426  21[6] 9[0] 33[2]  GAUGAAGAAGAGGAAGUGGAaauuau  Saci_0943 (DFR86_RS14875 homolog) nt 287/315 (+)
+  + 755,427  52[4] 7[0] 49[2]  AUGAAGAAGAGGAAGUGGAAauuaua  Saci_0943 (DFR86_RS14875 homolog) nt 288/315 (+)
+  + 755,428  29[16] 8[3] 26[9]  UGAAGAAGAGGAAGUGGAAAuuauaa  Saci_0943 (DFR86_RS14875 homolog) nt 289/315 (+)
+  + 755,429  35[9] 11[4] 41[8]  GAAGAAGAGGAAGUGGAAAUuauaaa  Saci_0943 (DFR86_RS14875 homolog) nt 290/315 (+)
+  + 755,430  28[2] 11[0] 15[0]  AAGAAGAGGAAGUGGAAAUUauaaau  Saci_0943 (DFR86_RS14875 homolog) nt 291/315 (+)
+  + 755,431  13[2] 4[2] 11[1]  AGAAGAGGAAGUGGAAAUUAuaaaua  Saci_0943 (DFR86_RS14875 homolog) nt 292/315 (+)
+  + 755,432  23[0] 5[0] 6[0]  GAAGAGGAAGUGGAAAUUAUaaauag  Saci_0943 (DFR86_RS14875 homolog) nt 293/315 (+)
+  + 755,433  11[2] 1[2] 4[0]  AAGAGGAAGUGGAAAUUAUAaauagg  Saci_0943 (DFR86_RS14875 homolog) nt 294/315 (+)
+  + 755,434  7[0] 1[0] 2[0]  AGAGGAAGUGGAAAUUAUAAauaggg  Saci_0943 (DFR86_RS14875 homolog) nt 295/315 (+)
+  + 755,435  7[4] 2[1] 2[2]  GAGGAAGUGGAAAUUAUAAAuaggga  Saci_0943 (DFR86_RS14875 homolog) nt 296/315 (+)
+  + 755,436  2[0] 5[0] 1[0]  AGGAAGUGGAAAUUAUAAAUagggau  Saci_0943 (DFR86_RS14875 homolog) nt 297/315 (+)
+  + 755,437  2[0] 1[1] 0[0]  GGAAGUGGAAAUUAUAAAUAgggaua  Saci_0943 (DFR86_RS14875 homolog) nt 298/315 (+)
+  + 755,438  2[0] 1[0] 3[0]  GAAGUGGAAAUUAUAAAUAGggauau  Saci_0943 (DFR86_RS14875 homolog) nt 299/315 (+)
+  + 755,439  2[0] 0[0] 3[0]  AAGUGGAAAUUAUAAAUAGGgauauu  Saci_0943 (DFR86_RS14875 homolog) nt 300/315 (+)
+  + 755,440  6[0] 1[0] 3[0]  AGUGGAAAUUAUAAAUAGGGauauua  Saci_0943 (DFR86_RS14875 homolog) nt 301/315 (+)
+  + 755,441  8[1] 0[1] 1[0]  GUGGAAAUUAUAAAUAGGGAuauuaa  Saci_0943 (DFR86_RS14875 homolog) nt 302/315 (+)
+  + 755,442  7[1] 3[0] 1[0]  UGGAAAUUAUAAAUAGGGAUauuaag  Saci_0943 (DFR86_RS14875 homolog) nt 303/315 (+)
+  + 755,443  13[1] 2[0] 4[0]  GGAAAUUAUAAAUAGGGAUAuuaaga  Saci_0943 (DFR86_RS14875 homolog) nt 304/315 (+)
+  + 755,444  1[0] 0[0] 1[0]  GAAAUUAUAAAUAGGGAUAUuaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 305/315 (+)
+  + 755,445  1[0] 0[0] 1[0]  AAAUUAUAAAUAGGGAUAUUaagaaa  Saci_0943 (DFR86_RS14875 homolog) nt 306/315 (+)
+  + 755,446  3[0] 0[0] 0[0]  AAUUAUAAAUAGGGAUAUUAagaaau  Saci_0943 (DFR86_RS14875 homolog) nt 307/315 (+)
+  + 755,447  1[0] 2[0] 0[0]  AUUAUAAAUAGGGAUAUUAAgaaaua  Saci_0943 (DFR86_RS14875 homolog) nt 308/315 (+)
+  + 755,448  1[0] 2[0] 2[0]  UUAUAAAUAGGGAUAUUAAGaaauaa  Saci_0943 (DFR86_RS14875 homolog) nt 309/315 (+)
+  + 755,449  0[1] 0[0] 0[1]  UAUAAAUAGGGAUAUUAAGAaauaau  Saci_0943 (DFR86_RS14875 homolog) nt 310/315 (+)
+  + 755,450  3[0] 1[1] 2[0]  AUAAAUAGGGAUAUUAAGAAauaauu  Saci_0943 (DFR86_RS14875 homolog) nt 311/315 (+)
+  + 755,451  3[0] 2[0] 2[0]  UAAAUAGGGAUAUUAAGAAAuaauua  Saci_0943 (DFR86_RS14875 homolog) nt 312/315 (+)
+  + 755,452  7[0] 3[0] 1[0]  AAAUAGGGAUAUUAAGAAAUaauuau  Saci_0943 (DFR86_RS14875 homolog) nt 313/315 (+)
+  + 755,453  7[0] 2[0] 2[0]  AAUAGGGAUAUUAAGAAAUAauuaua  Saci_0943 (DFR86_RS14875 homolog) nt 314/315 (+)
+  + 755,454  2[0] 0[0] 1[0]  AUAGGGAUAUUAAGAAAUAAuuauau  Saci_0943 (DFR86_RS14875 homolog) nt 315/315 (+)
+  + 755,455  8[0] 1[0] 5[0]  UAGGGAUAUUAAGAAAUAAUuauauu  1 nt after Saci_0943's stop
+  + 755,456  0[0] 0[0] 1[0]  AGGGAUAUUAAGAAAUAAUUauauug  2 nt after Saci_0943's stop
+  + 755,457  1[0] 0[0] 0[0]  GGGAUAUUAAGAAAUAAUUAuauugg  3 nt after Saci_0943's stop
+  + 755,458  1[1] 0[0] 1[0]  GGAUAUUAAGAAAUAAUUAUauuggg  4 nt after Saci_0943's stop
+  + 755,459  1[0] 1[0] 0[0]  GAUAUUAAGAAAUAAUUAUAuugggc  5 nt after Saci_0943's stop
+  + 755,460  0[0] 0[0] 1[0]  AUAUUAAGAAAUAAUUAUAUugggcc  6 nt after Saci_0943's stop
+  + 755,461  0[0] 0[0] 1[0]  UAUUAAGAAAUAAUUAUAUUgggccu  7 nt after Saci_0943's stop
+  + 755,463  0[0] 1[0] 0[0]  UUAAGAAAUAAUUAUAUUGGgccugc  9 nt after Saci_0943's stop
+  + 755,465  1[0] 0[0] 0[0]  AAGAAAUAAUUAUAUUGGGCcugcgu  hairpin nt 2/46 (+); 11 nt after Saci_0943's stop
+  + 755,466  3[0] 0[0] 0[0]  AGAAAUAAUUAUAUUGGGCCugcgug  hairpin nt 3/46 (+); 12 nt after Saci_0943's stop
+  + 755,467  1[1] 0[0] 1[0]  GAAAUAAUUAUAUUGGGCCUgcguga  hairpin nt 4/46 (+); 13 nt after Saci_0943's stop
+  + 755,468  0[0] 1[0] 0[0]  AAAUAAUUAUAUUGGGCCUGcgugaa  hairpin nt 5/46 (+); 14 nt after Saci_0943's stop
+  + 755,472  1[0] 0[0] 0[0]  AAUUAUAUUGGGCCUGCGUGaaaugu  hairpin nt 9/46 (+); 18 nt after Saci_0943's stop
+  + 755,475  0[0] 0[0] 1[0]  UAUAUUGGGCCUGCGUGAAAuguccu  hairpin nt 12/46 (+); 21 nt after Saci_0943's stop
+  + 755,477  0[0] 2[0] 0[0]  UAUUGGGCCUGCGUGAAAUGuccucg  hairpin nt 14/46 (+); 23 nt after Saci_0943's stop
+  + 755,480  0[0] 0[0] 1[0]  UGGGCCUGCGUGAAAUGUCCucgugu  hairpin nt 17/46 (+); 26 nt after Saci_0943's stop
+  + 755,481  1[0] 0[0] 2[0]  GGGCCUGCGUGAAAUGUCCUcguguu  hairpin nt 18/46 (+); 27 nt after Saci_0943's stop
+  + 755,482  2[0] 0[0] 2[0]  GGCCUGCGUGAAAUGUCCUCguguuc  hairpin nt 19/46 (+); 28 nt after Saci_0943's stop
+  + 755,483  4[2] 0[0] 2[0]  GCCUGCGUGAAAUGUCCUCGuguucc  hairpin nt 20/46 (+); 29 nt after Saci_0943's stop
+  + 755,484  9[0] 2[0] 4[0]  CCUGCGUGAAAUGUCCUCGUguuccg  hairpin nt 21/46 (+); 30 nt after Saci_0943's stop
+  + 755,486  1[0] 1[0] 0[0]  UGCGUGAAAUGUCCUCGUGUuccgag  hairpin nt 23/46 (+); 32 nt after Saci_0943's stop
+  + 755,487  2[0] 0[0] 0[0]  GCGUGAAAUGUCCUCGUGUUccgagg  hairpin nt 24/46 (+); 33 nt after Saci_0943's stop
+  + 755,488  1[0] 0[0] 1[0]  CGUGAAAUGUCCUCGUGUUCcgaggg  hairpin nt 25/46 (+); 34 nt after Saci_0943's stop
+  + 755,489  5[0] 0[0] 0[0]  GUGAAAUGUCCUCGUGUUCCgagggc  hairpin nt 26/46 (+); 35 nt after Saci_0943's stop
+  + 755,490  1[0] 1[0] 0[0]  UGAAAUGUCCUCGUGUUCCGagggcu  hairpin nt 27/46 (+); 36 nt after Saci_0943's stop
+  + 755,492  0[0] 0[0] 2[0]  AAAUGUCCUCGUGUUCCGAGggcuua  hairpin nt 29/46 (+); 38 nt after Saci_0943's stop
+  + 755,496  1[0] 0[0] 2[0]  GUCCUCGUGUUCCGAGGGCUuaugag  hairpin nt 33/46 (+); 42 nt after Saci_0943's stop
+  + 755,497  3[0] 0[0] 0[0]  UCCUCGUGUUCCGAGGGCUUaugagc  hairpin nt 34/46 (+); 43 nt after Saci_0943's stop
+  + 755,498  2[0] 0[0] 1[0]  CCUCGUGUUCCGAGGGCUUAugagcg  hairpin nt 35/46 (+); 44 nt after Saci_0943's stop
+  + 755,501  0[0] 0[0] 1[0]  CGUGUUCCGAGGGCUUAUGAgcgcag  hairpin nt 38/46 (+); 47 nt after Saci_0943's stop
+  + 755,503  1[0] 0[0] 1[0]  UGUUCCGAGGGCUUAUGAGCgcagga  hairpin nt 40/46 (+); 49 nt after Saci_0943's stop
+  + 755,505  2[0] 0[0] 0[0]  UUCCGAGGGCUUAUGAGCGCaggagg  hairpin nt 42/46 (+); 51 nt after Saci_0943's stop
+  + 755,506  1[1] 0[0] 0[0]  UCCGAGGGCUUAUGAGCGCAggaggg  hairpin nt 43/46 (+); 52 nt after Saci_0943's stop
+  + 755,507  1[0] 0[0] 0[0]  CCGAGGGCUUAUGAGCGCAGgagggu  hairpin nt 44/46 (+); 53 nt after Saci_0943's stop
+  + 755,509  3[1] 3[5] 2[0]  GAGGGCUUAUGAGCGCAGGAgggucc  hairpin nt 46/46 (+); 55 nt after Saci_0943's stop
+  + 755,510  11[3] 12[0] 6[1]  AGGGCUUAUGAGCGCAGGAGgguccu  56 nt after Saci_0943's stop
+  + 755,511  36[4] 37[1] 24[0]  GGGCUUAUGAGCGCAGGAGGguccua  57 nt after Saci_0943's stop
+  + 755,512  33[3] 31[1] 28[2]  GGCUUAUGAGCGCAGGAGGGuccuaa  58 nt after Saci_0943's stop
+  + 755,513  30[6] 28[0] 17[2]  GCUUAUGAGCGCAGGAGGGUccuaau  59 nt after Saci_0943's stop
+  + 755,514  51[4] 28[0] 27[1]  CUUAUGAGCGCAGGAGGGUCcuaauu  60 nt after Saci_0943's stop
+  + 755,515  273[9] 130[6] 121[2]  UUAUGAGCGCAGGAGGGUCCuaauuu  61 nt after Saci_0943's stop
+  + 755,516  533[15] 227[8] 221[9]  UAUGAGCGCAGGAGGGUCCUaauuuu  62 nt after Saci_0943's stop
+  + 755,517  301[8] 146[6] 149[9]  AUGAGCGCAGGAGGGUCCUAauuuua  63 nt after Saci_0943's stop
+  + 755,518  132[8] 45[3] 73[4]  UGAGCGCAGGAGGGUCCUAAuuuuag  64 nt after Saci_0943's stop
+  + 755,519  416[9] 155[5] 202[4]  GAGCGCAGGAGGGUCCUAAUuuuagg  U-run nt 1/4 (+); 65 nt after Saci_0943's stop
+  + 755,520  495[10] 186[6] 251[5]  AGCGCAGGAGGGUCCUAAUUuuagga  U-run nt 2/4 (+); 66 nt after Saci_0943's stop
+  + 755,521  359[10] 111[8] 124[2]  GCGCAGGAGGGUCCUAAUUUuaggaa  U-run nt 3/4 (+); 67 nt after Saci_0943's stop
+  + 755,522  277[8] 73[4] 103[3]  CGCAGGAGGGUCCUAAUUUUaggaaa  U-run nt 4/4 (+); 68 nt after Saci_0943's stop
+  + 755,523  37[8] 12[3] 24[2]  GCAGGAGGGUCCUAAUUUUAggaaaa  69 nt after Saci_0943's stop
+  + 755,524  19[2] 6[2] 19[1]  CAGGAGGGUCCUAAUUUUAGgaaaaa  70 nt after Saci_0943's stop
+  + 755,525  33[3] 11[1] 30[0]  AGGAGGGUCCUAAUUUUAGGaaaaau  71 nt after Saci_0943's stop
+  + 755,526  37[4] 15[4] 38[6]  GGAGGGUCCUAAUUUUAGGAaaaauu  72 nt after Saci_0943's stop
+  + 755,527  26[4] 7[3] 16[4]  GAGGGUCCUAAUUUUAGGAAaaauuu  73 nt after Saci_0943's stop
+  + 755,528  22[6] 7[2] 7[2]  AGGGUCCUAAUUUUAGGAAAaauuug  74 nt after Saci_0943's stop
+  + 755,529  31[5] 7[2] 6[0]  GGGUCCUAAUUUUAGGAAAAauuuga  75 nt after Saci_0943's stop
+  + 755,530  16[9] 6[4] 5[1]  GGUCCUAAUUUUAGGAAAAAuuugau  76 nt after Saci_0943's stop
+  + 755,531  26[3] 7[0] 9[1]  GUCCUAAUUUUAGGAAAAAUuugauu  77 nt after Saci_0943's stop
+  + 755,532  29[3] 4[0] 5[0]  UCCUAAUUUUAGGAAAAAUUugauua  78 nt after Saci_0943's stop
+  + 755,533  5[0] 3[0] 7[0]  CCUAAUUUUAGGAAAAAUUUgauuau  79 nt after Saci_0943's stop
+  + 755,534  3[0] 2[0] 0[0]  CUAAUUUUAGGAAAAAUUUGauuauu  80 nt after Saci_0943's stop
+  + 755,535  5[1] 1[0] 0[1]  UAAUUUUAGGAAAAAUUUGAuuauua  81 nt after Saci_0943's stop
+  + 755,536  6[1] 1[0] 0[0]  AAUUUUAGGAAAAAUUUGAUuauuau  82 nt after Saci_0943's stop
+  + 755,537  4[0] 2[0] 3[0]  AUUUUAGGAAAAAUUUGAUUauuaua  83 nt after Saci_0943's stop
+  + 755,538  4[0] 0[0] 2[1]  UUUUAGGAAAAAUUUGAUUAuuauaa  84 nt after Saci_0943's stop
+  + 755,539  2[0] 0[0] 0[1]  UUUAGGAAAAAUUUGAUUAUuauaau  85 nt after Saci_0943's stop
+  + 755,540  4[0] 0[0] 0[0]  UUAGGAAAAAUUUGAUUAUUauaaua  86 nt after Saci_0943's stop
+  + 755,541  1[0] 1[0] 0[0]  UAGGAAAAAUUUGAUUAUUAuaauaa  87 nt after Saci_0943's stop
+  + 755,542  4[0] 1[0] 0[0]  AGGAAAAAUUUGAUUAUUAUaauaau  88 nt after Saci_0943's stop
+  + 755,543  2[0] 0[0] 3[1]  GGAAAAAUUUGAUUAUUAUAauaaug  89 nt after Saci_0943's stop
+  + 755,544  0[0] 0[0] 2[0]  GAAAAAUUUGAUUAUUAUAAuaauga  90 nt after Saci_0943's stop
+  + 755,545  2[0] 0[0] 2[0]  AAAAAUUUGAUUAUUAUAAUaaugau  91 nt after Saci_0943's stop
+  + 755,546  0[0] 1[0] 0[0]  AAAAUUUGAUUAUUAUAAUAaugaug  92 nt after Saci_0943's stop
+  + 755,547  0[0] 1[0] 1[0]  AAAUUUGAUUAUUAUAAUAAugaugu  93 nt after Saci_0943's stop
+  + 755,548  1[0] 0[0] 0[0]  AAUUUGAUUAUUAUAAUAAUgauguu  94 nt after Saci_0943's stop
+  + 755,549  0[0] 1[0] 0[0]  AUUUGAUUAUUAUAAUAAUGauguua  95 nt after Saci_0943's stop
+  + 755,550  1[0] 0[0] 1[1]  UUUGAUUAUUAUAAUAAUGAuguuac  96 nt after Saci_0943's stop
+  + 755,551  3[0] 1[0] 1[0]  UUGAUUAUUAUAAUAAUGAUguuaca  97 nt after Saci_0943's stop
+  + 755,552  3[0] 0[0] 2[0]  UGAUUAUUAUAAUAAUGAUGuuacag  98 nt after Saci_0943's stop
+  + 755,553  1[0] 0[0] 0[0]  GAUUAUUAUAAUAAUGAUGUuacagg  99 nt after Saci_0943's stop
+  + 755,554  1[0] 0[0] 1[0]  AUUAUUAUAAUAAUGAUGUUacaggg  100 nt after Saci_0943's stop
+  + 755,555  3[0] 0[0] 1[0]  UUAUUAUAAUAAUGAUGUUAcaggga  101 nt after Saci_0943's stop
+  + 755,556  1[0] 1[0] 1[0]  UAUUAUAAUAAUGAUGUUACagggac  102 nt after Saci_0943's stop
+  + 755,557  1[0] 1[0] 3[0]  AUUAUAAUAAUGAUGUUACAgggacg  103 nt after Saci_0943's stop
+  + 755,558  3[0] 2[0] 4[0]  UUAUAAUAAUGAUGUUACAGggacga  104 nt after Saci_0943's stop
+  + 755,559  0[0] 0[0] 1[0]  UAUAAUAAUGAUGUUACAGGgacgaa  105 nt after Saci_0943's stop
+  + 755,560  2[0] 1[0] 0[0]  AUAAUAAUGAUGUUACAGGGacgaac  106 nt after Saci_0943's stop
+  + 755,561  0[0] 2[0] 0[0]  UAAUAAUGAUGUUACAGGGAcgaacu  107 nt after Saci_0943's stop
+  + 755,562  1[1] 1[0] 1[0]  AAUAAUGAUGUUACAGGGACgaacug  108 nt after Saci_0943's stop
+  + 755,563  1[0] 0[0] 2[0]  AUAAUGAUGUUACAGGGACGaacuga  109 nt after Saci_0943's stop
+  + 755,564  1[1] 1[0] 1[0]  UAAUGAUGUUACAGGGACGAacugaa  110 nt after Saci_0943's stop
+  + 755,565  1[0] 1[0] 0[0]  AAUGAUGUUACAGGGACGAAcugaaa  111 nt after Saci_0943's stop
+  + 755,566  4[0] 1[0] 3[0]  AUGAUGUUACAGGGACGAACugaaaa  112 nt after Saci_0943's stop
+  + 755,567  1[0] 0[0] 1[0]  UGAUGUUACAGGGACGAACUgaaaaa  113 nt after Saci_0943's stop
+  + 755,568  3[0] 0[0] 1[0]  GAUGUUACAGGGACGAACUGaaaaac  114 nt after Saci_0943's stop
+  + 755,569  5[0] 0[0] 4[0]  AUGUUACAGGGACGAACUGAaaaacu  115 nt after Saci_0943's stop
+  + 755,570  4[0] 2[1] 0[0]  UGUUACAGGGACGAACUGAAaaacua  116 nt after Saci_0943's stop
+  + 755,571  2[0] 1[0] 1[0]  GUUACAGGGACGAACUGAAAaacuau  117 nt after Saci_0943's stop
+  + 755,572  6[1] 1[1] 2[2]  UUACAGGGACGAACUGAAAAacuaua  118 nt after Saci_0943's stop
+  + 755,573  15[0] 5[1] 3[0]  UACAGGGACGAACUGAAAAAcuauau  119 nt after Saci_0943's stop
+  + 755,574  17[1] 15[0] 11[1]  ACAGGGACGAACUGAAAAACuauauu  120 nt after Saci_0943's stop
+  + 755,575  18[0] 6[0] 4[0]  CAGGGACGAACUGAAAAACUauauua  121 nt after Saci_0943's stop
+  + 755,576  3[0] 1[0] 1[0]  AGGGACGAACUGAAAAACUAuauuau  122 nt after Saci_0943's stop
+  + 755,577  4[0] 2[0] 1[1]  GGGACGAACUGAAAAACUAUauuaug  123 nt after Saci_0943's stop
+  + 755,578  4[0] 1[0] 2[0]  GGACGAACUGAAAAACUAUAuuauga  124 nt after Saci_0943's stop
+  + 755,579  6[0] 1[0] 0[0]  GACGAACUGAAAAACUAUAUuaugau  125 nt after Saci_0943's stop
+  + 755,580  9[0] 4[0] 1[0]  ACGAACUGAAAAACUAUAUUaugaug  126 nt after Saci_0943's stop
+  + 755,581  2[1] 1[0] 2[0]  CGAACUGAAAAACUAUAUUAugauga  127 nt after Saci_0943's stop
+  + 755,582  7[0] 2[0] 1[0]  GAACUGAAAAACUAUAUUAUgaugac  128 nt after Saci_0943's stop
+  + 755,583  7[0] 3[0] 3[0]  AACUGAAAAACUAUAUUAUGaugacu  129 nt after Saci_0943's stop
+  + 755,584  2[0] 0[0] 0[0]  ACUGAAAAACUAUAUUAUGAugacuu  130 nt after Saci_0943's stop
+  + 755,585  3[2] 2[0] 2[0]  CUGAAAAACUAUAUUAUGAUgacuug  131 nt after Saci_0943's stop
+  + 755,586  5[1] 1[0] 1[1]  UGAAAAACUAUAUUAUGAUGacuuga  132 nt after Saci_0943's stop
+  + 755,587  2[4] 1[0] 2[2]  GAAAAACUAUAUUAUGAUGAcuugau  133 nt after Saci_0943's stop
+  + 755,588  19[3] 2[0] 5[0]  AAAAACUAUAUUAUGAUGACuugauu  134 nt after Saci_0943's stop
+  + 755,589  20[3] 5[3] 12[0]  AAAACUAUAUUAUGAUGACUugauuc  135 nt after Saci_0943's stop
+  + 755,590  67[5] 24[0] 41[3]  AAACUAUAUUAUGAUGACUUgauucc  136 nt after Saci_0943's stop
+  + 755,591  82[2] 31[0] 46[1]  AACUAUAUUAUGAUGACUUGauuccu  137 nt after Saci_0943's stop
+  + 755,592  11[2] 8[0] 6[1]  ACUAUAUUAUGAUGACUUGAuuccuc  138 nt after Saci_0943's stop
+  + 755,593  9[1] 2[0] 8[0]  CUAUAUUAUGAUGACUUGAUuccucg  139 nt after Saci_0943's stop
+  + 755,594  16[1] 5[1] 10[1]  UAUAUUAUGAUGACUUGAUUccucgu  140 nt after Saci_0943's stop
+  + 755,595  23[0] 8[0] 5[0]  AUAUUAUGAUGACUUGAUUCcucgua  141 nt after Saci_0943's stop
+  + 755,596  12[2] 11[4] 3[2]  UAUUAUGAUGACUUGAUUCCucguac  142 nt after Saci_0943's stop
+  + 755,597  37[2] 7[1] 6[0]  AUUAUGAUGACUUGAUUCCUcguacu  143 nt after Saci_0943's stop
+  + 755,598  56[6] 19[1] 15[0]  UUAUGAUGACUUGAUUCCUCguacug  144 nt after Saci_0943's stop
+  + 755,599  46[1] 20[1] 23[4]  UAUGAUGACUUGAUUCCUCGuacuga  145 nt after Saci_0943's stop
+  + 755,600  42[2] 10[0] 19[2]  AUGAUGACUUGAUUCCUCGUacugaa  146 nt after Saci_0943's stop
+  + 755,601  27[1] 13[1] 9[0]  UGAUGACUUGAUUCCUCGUAcugaau  147 nt after Saci_0943's stop
+  + 755,602  34[2] 20[4] 15[0]  GAUGACUUGAUUCCUCGUACugaauu  148 nt after Saci_0943's stop
+  + 755,603  139[9] 45[5] 66[2]  AUGACUUGAUUCCUCGUACUgaauua  149 nt after Saci_0943's stop
+  + 755,604  75[3] 33[3] 34[4]  UGACUUGAUUCCUCGUACUGaauuac  150 nt after Saci_0943's stop
+  + 755,605  94[17] 58[17] 132[19]  GACUUGAUUCCUCGUACUGAauuaca  151 nt after Saci_0943's stop
+  + 755,606  194[14] 103[13] 207[12]  ACUUGAUUCCUCGUACUGAAuuacau  152 nt after Saci_0943's stop
+  + 755,607  367[11] 211[11] 393[18]  CUUGAUUCCUCGUACUGAAUuacaua  Saci_0944 (Lrp/AsnC) nt 228/228 (-); 153 nt after Saci_0943's stop
+  + 755,608  489[23] 268[23] 631[49]  UUGAUUCCUCGUACUGAAUUacauaa  Saci_0944 (Lrp/AsnC) nt 227/228 (-); 154 nt after Saci_0943's stop
+  + 755,609  368[32] 192[6] 488[22]  UGAUUCCUCGUACUGAAUUAcauaac  Saci_0944 (Lrp/AsnC) nt 226/228 (-); 155 nt after Saci_0943's stop
+  + 755,610  794[26] 501[14] 1342[30]  GAUUCCUCGUACUGAAUUACauaacg  Saci_0944 (Lrp/AsnC) nt 225/228 (-); 156 nt after Saci_0943's stop
+  + 755,611  223[17] 170[12] 175[16]  AUUCCUCGUACUGAAUUACAuaacga  Saci_0944 (Lrp/AsnC) nt 224/228 (-); 157 nt after Saci_0943's stop
+  + 755,612  83[6] 31[1] 58[1]  UUCCUCGUACUGAAUUACAUaacgau  Saci_0944 (Lrp/AsnC) nt 223/228 (-); 158 nt after Saci_0943's stop
+  + 755,613  20[2] 9[4] 13[2]  UCCUCGUACUGAAUUACAUAacgauu  Saci_0944 (Lrp/AsnC) nt 222/228 (-); 159 nt after Saci_0943's stop
+  + 755,614  17[2] 7[2] 17[3]  CCUCGUACUGAAUUACAUAAcgauua  Saci_0944 (Lrp/AsnC) nt 221/228 (-); 160 nt after Saci_0943's stop
+  + 755,615  24[4] 10[2] 15[1]  CUCGUACUGAAUUACAUAACgauuaa  Saci_0944 (Lrp/AsnC) nt 220/228 (-); 161 nt after Saci_0943's stop
+  + 755,616  48[1] 45[0] 64[2]  UCGUACUGAAUUACAUAACGauuaaa  Saci_0944 (Lrp/AsnC) nt 219/228 (-); 162 nt after Saci_0943's stop
+  + 755,617  5[3] 5[2] 17[1]  CGUACUGAAUUACAUAACGAuuaaag  Saci_0944 (Lrp/AsnC) nt 218/228 (-); 163 nt after Saci_0943's stop
+  + 755,618  14[2] 4[0] 7[0]  GUACUGAAUUACAUAACGAUuaaagu  Saci_0944 (Lrp/AsnC) nt 217/228 (-); 164 nt after Saci_0943's stop
+  + 755,619  16[1] 4[0] 11[0]  UACUGAAUUACAUAACGAUUaaaguu  Saci_0944 (Lrp/AsnC) nt 216/228 (-); 165 nt after Saci_0943's stop
+  + 755,620  12[1] 3[1] 20[4]  ACUGAAUUACAUAACGAUUAaaguua  Saci_0944 (Lrp/AsnC) nt 215/228 (-); 166 nt after Saci_0943's stop
+  + 755,621  12[0] 5[0] 17[1]  CUGAAUUACAUAACGAUUAAaguuac  Saci_0944 (Lrp/AsnC) nt 214/228 (-); 167 nt after Saci_0943's stop
+  + 755,622  5[2] 5[0] 14[1]  UGAAUUACAUAACGAUUAAAguuacg  Saci_0944 (Lrp/AsnC) nt 213/228 (-); 168 nt after Saci_0943's stop
+  + 755,623  2[0] 2[0] 2[0]  GAAUUACAUAACGAUUAAAGuuacgg  Saci_0944 (Lrp/AsnC) nt 212/228 (-); 169 nt after Saci_0943's stop
+  + 755,624  1[1] 3[0] 1[0]  AAUUACAUAACGAUUAAAGUuacggu  Saci_0944 (Lrp/AsnC) nt 211/228 (-); 170 nt after Saci_0943's stop
+  + 755,625  6[0] 2[0] 2[0]  AUUACAUAACGAUUAAAGUUacgguu  Saci_0944 (Lrp/AsnC) nt 210/228 (-); 171 nt after Saci_0943's stop
+  + 755,626  2[0] 0[0] 1[0]  UUACAUAACGAUUAAAGUUAcgguuc  Saci_0944 (Lrp/AsnC) nt 209/228 (-); 172 nt after Saci_0943's stop
+  + 755,627  2[0] 1[0] 1[0]  UACAUAACGAUUAAAGUUACgguucu  Saci_0944 (Lrp/AsnC) nt 208/228 (-); 173 nt after Saci_0943's stop
+  + 755,628  1[0] 1[1] 3[0]  ACAUAACGAUUAAAGUUACGguucuc  Saci_0944 (Lrp/AsnC) nt 207/228 (-); 174 nt after Saci_0943's stop
+  + 755,629  0[0] 0[0] 1[0]  CAUAACGAUUAAAGUUACGGuucuca  Saci_0944 (Lrp/AsnC) nt 206/228 (-); 175 nt after Saci_0943's stop
+  + 755,630  1[0] 0[0] 1[0]  AUAACGAUUAAAGUUACGGUucucaa  Saci_0944 (Lrp/AsnC) nt 205/228 (-); 176 nt after Saci_0943's stop
+  + 755,631  0[0] 1[0] 1[1]  UAACGAUUAAAGUUACGGUUcucaaa  Saci_0944 (Lrp/AsnC) nt 204/228 (-); 177 nt after Saci_0943's stop
+  + 755,632  2[0] 0[0] 0[0]  AACGAUUAAAGUUACGGUUCucaaaa  Saci_0944 (Lrp/AsnC) nt 203/228 (-); 178 nt after Saci_0943's stop
+  + 755,633  4[0] 4[2] 6[0]  ACGAUUAAAGUUACGGUUCUcaaaau  Saci_0944 (Lrp/AsnC) nt 202/228 (-); 179 nt after Saci_0943's stop
+  + 755,634  1[0] 0[0] 2[1]  CGAUUAAAGUUACGGUUCUCaaaaua  Saci_0944 (Lrp/AsnC) nt 201/228 (-); 180 nt after Saci_0943's stop
+  + 755,635  2[0] 0[0] 2[0]  GAUUAAAGUUACGGUUCUCAaaauag  Saci_0944 (Lrp/AsnC) nt 200/228 (-); 181 nt after Saci_0943's stop
+  + 755,636  2[0] 0[0] 0[0]  AUUAAAGUUACGGUUCUCAAaauaga  Saci_0944 (Lrp/AsnC) nt 199/228 (-); 182 nt after Saci_0943's stop
+  + 755,637  2[0] 2[0] 1[0]  UUAAAGUUACGGUUCUCAAAauagag  Saci_0944 (Lrp/AsnC) nt 198/228 (-); 183 nt after Saci_0943's stop
+  + 755,638  3[0] 1[0] 2[0]  UAAAGUUACGGUUCUCAAAAuagagg  Saci_0944 (Lrp/AsnC) nt 197/228 (-); 184 nt after Saci_0943's stop
+  + 755,639  2[0] 3[0] 2[0]  AAAGUUACGGUUCUCAAAAUagaggu  Saci_0944 (Lrp/AsnC) nt 196/228 (-); 185 nt after Saci_0943's stop
+  + 755,640  1[1] 0[0] 2[0]  AAGUUACGGUUCUCAAAAUAgaggua  Saci_0944 (Lrp/AsnC) nt 195/228 (-); 186 nt after Saci_0943's stop
+  + 755,641  2[0] 1[0] 3[0]  AGUUACGGUUCUCAAAAUAGagguau  Saci_0944 (Lrp/AsnC) nt 194/228 (-); 187 nt after Saci_0943's stop
+  + 755,642  0[0] 2[0] 3[1]  GUUACGGUUCUCAAAAUAGAgguauu  Saci_0944 (Lrp/AsnC) nt 193/228 (-); 188 nt after Saci_0943's stop
+  + 755,643  1[0] 0[0] 0[0]  UUACGGUUCUCAAAAUAGAGguauuc  Saci_0944 (Lrp/AsnC) nt 192/228 (-); 189 nt after Saci_0943's stop
+  + 755,644  1[0] 0[1] 1[0]  UACGGUUCUCAAAAUAGAGGuauucc  Saci_0944 (Lrp/AsnC) nt 191/228 (-); 190 nt after Saci_0943's stop
+  + 755,645  1[0] 0[0] 0[0]  ACGGUUCUCAAAAUAGAGGUauuccu  Saci_0944 (Lrp/AsnC) nt 190/228 (-); 191 nt after Saci_0943's stop
+  + 755,646  1[0] 0[0] 2[1]  CGGUUCUCAAAAUAGAGGUAuuccuu  Saci_0944 (Lrp/AsnC) nt 189/228 (-); 192 nt after Saci_0943's stop
+  + 755,647  0[0] 0[0] 2[0]  GGUUCUCAAAAUAGAGGUAUuccuuc  Saci_0944 (Lrp/AsnC) nt 188/228 (-); 193 nt after Saci_0943's stop
+  + 755,649  0[0] 0[0] 1[1]  UUCUCAAAAUAGAGGUAUUCcuucuu  Saci_0944 (Lrp/AsnC) nt 186/228 (-); 195 nt after Saci_0943's stop
+  + 755,650  3[0] 1[0] 0[0]  UCUCAAAAUAGAGGUAUUCCuucuua  Saci_0944 (Lrp/AsnC) nt 185/228 (-); 196 nt after Saci_0943's stop
+  + 755,651  5[2] 2[1] 5[0]  CUCAAAAUAGAGGUAUUCCUucuuac  Saci_0944 (Lrp/AsnC) nt 184/228 (-); 197 nt after Saci_0943's stop
+  + 755,652  1[0] 1[0] 1[0]  UCAAAAUAGAGGUAUUCCUUcuuacc  Saci_0944 (Lrp/AsnC) nt 183/228 (-); 198 nt after Saci_0943's stop
+  + 755,654  4[0] 0[0] 3[0]  AAAAUAGAGGUAUUCCUUCUuaccug  Saci_0944 (Lrp/AsnC) nt 181/228 (-); 200 nt after Saci_0943's stop
+  + 755,655  0[0] 1[0] 0[0]  AAAUAGAGGUAUUCCUUCUUaccuga  Saci_0944 (Lrp/AsnC) nt 180/228 (-); 201 nt after Saci_0943's stop
+  + 755,656  0[0] 0[0] 1[0]  AAUAGAGGUAUUCCUUCUUAccugaa  Saci_0944 (Lrp/AsnC) nt 179/228 (-); 202 nt after Saci_0943's stop
+  + 755,657  2[0] 0[0] 2[1]  AUAGAGGUAUUCCUUCUUACcugaaa  Saci_0944 (Lrp/AsnC) nt 178/228 (-); 203 nt after Saci_0943's stop
+  + 755,658  1[0] 3[0] 3[0]  UAGAGGUAUUCCUUCUUACCugaaau  Saci_0944 (Lrp/AsnC) nt 177/228 (-); 204 nt after Saci_0943's stop
+  + 755,659  6[0] 2[0] 4[0]  AGAGGUAUUCCUUCUUACCUgaaaua  Saci_0944 (Lrp/AsnC) nt 176/228 (-); 205 nt after Saci_0943's stop
+  + 755,660  3[0] 1[0] 1[0]  GAGGUAUUCCUUCUUACCUGaaauau  Saci_0944 (Lrp/AsnC) nt 175/228 (-); 206 nt after Saci_0943's stop
+  + 755,661  1[0] 1[0] 0[0]  AGGUAUUCCUUCUUACCUGAaauauu  Saci_0944 (Lrp/AsnC) nt 174/228 (-); 207 nt after Saci_0943's stop
+  + 755,662  1[0] 0[0] 1[0]  GGUAUUCCUUCUUACCUGAAauauua  Saci_0944 (Lrp/AsnC) nt 173/228 (-); 208 nt after Saci_0943's stop
+  + 755,663  2[0] 0[0] 2[0]  GUAUUCCUUCUUACCUGAAAuauuac  Saci_0944 (Lrp/AsnC) nt 172/228 (-); 209 nt after Saci_0943's stop
+  + 755,664  1[0] 1[0] 1[0]  UAUUCCUUCUUACCUGAAAUauuacu  Saci_0944 (Lrp/AsnC) nt 171/228 (-); 210 nt after Saci_0943's stop
+  + 755,665  1[0] 0[0] 2[0]  AUUCCUUCUUACCUGAAAUAuuacuu  Saci_0944 (Lrp/AsnC) nt 170/228 (-); 211 nt after Saci_0943's stop
+  + 755,666  1[0] 0[0] 1[1]  UUCCUUCUUACCUGAAAUAUuacuuu  Saci_0944 (Lrp/AsnC) nt 169/228 (-); 212 nt after Saci_0943's stop
+  + 755,667  4[1] 3[1] 6[0]  UCCUUCUUACCUGAAAUAUUacuuua  Saci_0944 (Lrp/AsnC) nt 168/228 (-); 213 nt after Saci_0943's stop
+  + 755,668  0[0] 0[0] 1[0]  CCUUCUUACCUGAAAUAUUAcuuuau  Saci_0944 (Lrp/AsnC) nt 167/228 (-); 214 nt after Saci_0943's stop
+  + 755,669  5[0] 1[2] 1[0]  CUUCUUACCUGAAAUAUUACuuuauu  Saci_0944 (Lrp/AsnC) nt 166/228 (-); 215 nt after Saci_0943's stop
+  + 755,670  2[0] 3[0] 2[0]  UUCUUACCUGAAAUAUUACUuuauuu  Saci_0944 (Lrp/AsnC) nt 165/228 (-); 216 nt after Saci_0943's stop
+  + 755,671  5[1] 0[0] 2[1]  UCUUACCUGAAAUAUUACUUuauuua  Saci_0944 (Lrp/AsnC) nt 164/228 (-); 217 nt after Saci_0943's stop
+  + 755,672  1[0] 1[0] 0[0]  CUUACCUGAAAUAUUACUUUauuuaa  Saci_0944 (Lrp/AsnC) nt 163/228 (-); 218 nt after Saci_0943's stop
+  + 755,673  1[0] 2[0] 1[0]  UUACCUGAAAUAUUACUUUAuuuaau  Saci_0944 (Lrp/AsnC) nt 162/228 (-); 219 nt after Saci_0943's stop
+  + 755,674  0[0] 0[0] 2[0]  UACCUGAAAUAUUACUUUAUuuaauu  Saci_0944 (Lrp/AsnC) nt 161/228 (-); 220 nt after Saci_0943's stop
+  + 755,675  2[0] 1[0] 2[0]  ACCUGAAAUAUUACUUUAUUuaauuc  Saci_0944 (Lrp/AsnC) nt 160/228 (-); 221 nt after Saci_0943's stop
+  + 755,676  13[0] 7[0] 10[0]  CCUGAAAUAUUACUUUAUUUaauuca  Saci_0944 (Lrp/AsnC) nt 159/228 (-); 222 nt after Saci_0943's stop
+  + 755,677  0[0] 0[1] 1[0]  CUGAAAUAUUACUUUAUUUAauucau  Saci_0944 (Lrp/AsnC) nt 158/228 (-); 223 nt after Saci_0943's stop
+  + 755,678  1[2] 1[0] 1[0]  UGAAAUAUUACUUUAUUUAAuucauc  Saci_0944 (Lrp/AsnC) nt 157/228 (-); 224 nt after Saci_0943's stop
+  + 755,679  3[0] 1[0] 3[1]  GAAAUAUUACUUUAUUUAAUucaucu  Saci_0944 (Lrp/AsnC) nt 156/228 (-); 225 nt after Saci_0943's stop
+  + 755,680  1[1] 2[0] 1[0]  AAAUAUUACUUUAUUUAAUUcaucua  Saci_0944 (Lrp/AsnC) nt 155/228 (-); 226 nt after Saci_0943's stop
+  + 755,681  2[0] 1[0] 2[0]  AAUAUUACUUUAUUUAAUUCaucuag  Saci_0944 (Lrp/AsnC) nt 154/228 (-); 227 nt after Saci_0943's stop
+  + 755,682  2[0] 0[0] 0[1]  AUAUUACUUUAUUUAAUUCAucuaga  Saci_0944 (Lrp/AsnC) nt 153/228 (-); 228 nt after Saci_0943's stop
+  + 755,683  2[0] 1[0] 0[0]  UAUUACUUUAUUUAAUUCAUcuagau  Saci_0944 (Lrp/AsnC) nt 152/228 (-); 229 nt after Saci_0943's stop
+  + 755,684  2[0] 1[0] 1[0]  AUUACUUUAUUUAAUUCAUCuagauu  Saci_0944 (Lrp/AsnC) nt 151/228 (-); 230 nt after Saci_0943's stop
+  + 755,685  3[0] 0[0] 1[0]  UUACUUUAUUUAAUUCAUCUagauua  Saci_0944 (Lrp/AsnC) nt 150/228 (-); 231 nt after Saci_0943's stop
+  + 755,686  1[0] 0[0] 2[1]  UACUUUAUUUAAUUCAUCUAgauuau  Saci_0944 (Lrp/AsnC) nt 149/228 (-); 232 nt after Saci_0943's stop
+  + 755,687  3[0] 1[0] 0[0]  ACUUUAUUUAAUUCAUCUAGauuauc  Saci_0944 (Lrp/AsnC) nt 148/228 (-); 233 nt after Saci_0943's stop
+  + 755,688  2[0] 0[0] 1[0]  CUUUAUUUAAUUCAUCUAGAuuaucu  Saci_0944 (Lrp/AsnC) nt 147/228 (-); 234 nt after Saci_0943's stop
+  + 755,689  1[0] 1[0] 4[0]  UUUAUUUAAUUCAUCUAGAUuaucug  Saci_0944 (Lrp/AsnC) nt 146/228 (-); 235 nt after Saci_0943's stop
+  + 755,690  0[0] 2[0] 2[0]  UUAUUUAAUUCAUCUAGAUUaucugc  Saci_0944 (Lrp/AsnC) nt 145/228 (-); 236 nt after Saci_0943's stop
+  + 755,691  5[0] 0[0] 2[0]  UAUUUAAUUCAUCUAGAUUAucugcu  Saci_0944 (Lrp/AsnC) nt 144/228 (-); 237 nt after Saci_0943's stop
+  + 755,692  4[0] 6[1] 2[0]  AUUUAAUUCAUCUAGAUUAUcugcua  Saci_0944 (Lrp/AsnC) nt 143/228 (-); 238 nt after Saci_0943's stop
+  + 755,693  2[0] 0[0] 1[0]  UUUAAUUCAUCUAGAUUAUCugcuac  Saci_0944 (Lrp/AsnC) nt 142/228 (-); 239 nt after Saci_0943's stop
+  + 755,694  1[0] 0[0] 3[0]  UUAAUUCAUCUAGAUUAUCUgcuacg  Saci_0944 (Lrp/AsnC) nt 141/228 (-); 240 nt after Saci_0943's stop
+  + 755,696  0[0] 1[0] 0[0]  AAUUCAUCUAGAUUAUCUGCuacgau  Saci_0944 (Lrp/AsnC) nt 139/228 (-); 242 nt after Saci_0943's stop
+  + 755,697  3[0] 0[0] 0[0]  AUUCAUCUAGAUUAUCUGCUacgauu  Saci_0944 (Lrp/AsnC) nt 138/228 (-); 243 nt after Saci_0943's stop
+  + 755,699  1[0] 1[0] 0[0]  UCAUCUAGAUUAUCUGCUACgauuuc  Saci_0944 (Lrp/AsnC) nt 136/228 (-); 245 nt after Saci_0943's stop
+
+3' ends in NC_007181.1:754,800-755,900 with >= 2 reads (unclipped; clipped 1-3 nt in brackets), per library:
+  + 754,833  2[0] 1[0] 2[0]         total 5     UUUAAAGUUUGACUUUUUCUacccug  Saci_0942 (aCcr1) nt 159/177 (-)
+  + 754,846  1[0] 0[0] 1[0]         total 2     UUUUUCUACCCUGGCAACCGgcacug  Saci_0942 (aCcr1) nt 146/177 (-)
+  + 754,851  1[0] 0[0] 1[0]         total 2     CUACCCUGGCAACCGGCACUgucucc  Saci_0942 (aCcr1) nt 141/177 (-)
+  + 754,856  0[0] 1[0] 1[0]         total 2     CUGGCAACCGGCACUGUCUCcuugcu  Saci_0942 (aCcr1) nt 136/177 (-)
+  + 754,881  0[0] 0[0] 1[1]         total 2     UUAUCUCAUCCCUAACUAGUuuuuca  Saci_0942 (aCcr1) nt 111/177 (-)
+  + 754,897  1[0] 2[0] 0[0]         total 3     UAGUUUUUCAAUUGCUUUCCuuauug  Saci_0942 (aCcr1) nt 95/177 (-)
+  + 754,917  1[0] 0[0] 2[0]         total 3     UUAUUGCUUCUGAUCUGUUUaaaccu  Saci_0942 (aCcr1) nt 75/177 (-)
+  + 754,918  1[0] 0[0] 1[0]         total 2     UAUUGCUUCUGAUCUGUUUAaaccug  Saci_0942 (aCcr1) nt 74/177 (-)
+  + 754,997  0[0] 0[0] 2[0]         total 2     GUAACUACUCUCAUCUUUGUuauccc  -
+  + 755,012  0[0] 0[0] 2[0]         total 2     UUUGUUAUCCCGAUAUUAUAcuucuc  -
+  + 755,153  2[0] 0[0] 2[0]         total 4     UACAUAUUGCCCACUAUACAcuuauc  Saci_0943 (DFR86_RS14875 homolog) nt 14/315 (+)
+  + 755,159  1[0] 1[0] 0[0]         total 2     UUGCCCACUAUACACUUAUCacuacc  Saci_0943 (DFR86_RS14875 homolog) nt 20/315 (+)
+  + 755,164  2[0] 2[0] 2[0]         total 6     CACUAUACACUUAUCACUACcggaau  Saci_0943 (DFR86_RS14875 homolog) nt 25/315 (+)
+  + 755,165  1[0] 3[1] 1[0]         total 6     ACUAUACACUUAUCACUACCggaaug  Saci_0943 (DFR86_RS14875 homolog) nt 26/315 (+)
+  + 755,167  0[0] 2[0] 1[0]         total 3     UAUACACUUAUCACUACCGGaaugga  Saci_0943 (DFR86_RS14875 homolog) nt 28/315 (+)
+  + 755,168  0[0] 0[0] 2[0]         total 2     AUACACUUAUCACUACCGGAauggau  Saci_0943 (DFR86_RS14875 homolog) nt 29/315 (+)
+  + 755,169  1[0] 1[1] 1[0]         total 4     UACACUUAUCACUACCGGAAuggaua  Saci_0943 (DFR86_RS14875 homolog) nt 30/315 (+)
+  + 755,170  1[0] 2[0] 0[0]         total 3     ACACUUAUCACUACCGGAAUggauau  Saci_0943 (DFR86_RS14875 homolog) nt 31/315 (+)
+  + 755,171  1[0] 1[0] 1[1]         total 4     CACUUAUCACUACCGGAAUGgauaua  Saci_0943 (DFR86_RS14875 homolog) nt 32/315 (+)
+  + 755,172  1[0] 0[1] 1[0]         total 3     ACUUAUCACUACCGGAAUGGauauau  Saci_0943 (DFR86_RS14875 homolog) nt 33/315 (+)
+  + 755,173  0[0] 0[0] 1[1]         total 2     CUUAUCACUACCGGAAUGGAuauaug  Saci_0943 (DFR86_RS14875 homolog) nt 34/315 (+)
+  + 755,174  0[0] 1[0] 1[0]         total 2     UUAUCACUACCGGAAUGGAUauauga  Saci_0943 (DFR86_RS14875 homolog) nt 35/315 (+)
+  + 755,175  1[0] 0[0] 2[0]         total 3     UAUCACUACCGGAAUGGAUAuaugag  Saci_0943 (DFR86_RS14875 homolog) nt 36/315 (+)
+  + 755,180  2[0] 1[1] 2[0]         total 6     CUACCGGAAUGGAUAUAUGAggagcu  Saci_0943 (DFR86_RS14875 homolog) nt 41/315 (+)
+  + 755,181  0[0] 1[0] 0[1]         total 2     UACCGGAAUGGAUAUAUGAGgagcuu  Saci_0943 (DFR86_RS14875 homolog) nt 42/315 (+)
+  + 755,183  0[1] 0[0] 0[1]         total 2     CCGGAAUGGAUAUAUGAGGAgcuuaa  Saci_0943 (DFR86_RS14875 homolog) nt 44/315 (+)
+  + 755,184  2[2] 0[0] 1[0]         total 5     CGGAAUGGAUAUAUGAGGAGcuuaag  Saci_0943 (DFR86_RS14875 homolog) nt 45/315 (+)
+  + 755,185  3[0] 0[0] 1[0]         total 4     GGAAUGGAUAUAUGAGGAGCuuaaga  Saci_0943 (DFR86_RS14875 homolog) nt 46/315 (+)
+  + 755,186  1[1] 1[0] 2[0]         total 5     GAAUGGAUAUAUGAGGAGCUuaagag  Saci_0943 (DFR86_RS14875 homolog) nt 47/315 (+)
+  + 755,187  1[0] 1[0] 0[0]         total 2     AAUGGAUAUAUGAGGAGCUUaagagg  Saci_0943 (DFR86_RS14875 homolog) nt 48/315 (+)
+  + 755,189  1[0] 0[1] 1[0]         total 3     UGGAUAUAUGAGGAGCUUAAgaggaa  Saci_0943 (DFR86_RS14875 homolog) nt 50/315 (+)
+  + 755,190  2[0] 0[0] 0[0]         total 2     GGAUAUAUGAGGAGCUUAAGaggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 51/315 (+)
+  + 755,191  0[1] 2[0] 0[0]         total 3     GAUAUAUGAGGAGCUUAAGAggaaag  Saci_0943 (DFR86_RS14875 homolog) nt 52/315 (+)
+  + 755,193  3[0] 1[0] 1[0]         total 5     UAUAUGAGGAGCUUAAGAGGaaagcu  Saci_0943 (DFR86_RS14875 homolog) nt 54/315 (+)
+  + 755,194  0[1] 0[0] 1[0]         total 2     AUAUGAGGAGCUUAAGAGGAaagcug  Saci_0943 (DFR86_RS14875 homolog) nt 55/315 (+)
+  + 755,196  2[0] 0[0] 1[0]         total 3     AUGAGGAGCUUAAGAGGAAAgcugau  Saci_0943 (DFR86_RS14875 homolog) nt 57/315 (+)
+  + 755,197  1[2] 0[0] 1[0]         total 4     UGAGGAGCUUAAGAGGAAAGcugaug  Saci_0943 (DFR86_RS14875 homolog) nt 58/315 (+)
+  + 755,198  2[0] 0[0] 1[0]         total 3     GAGGAGCUUAAGAGGAAAGCugauga  Saci_0943 (DFR86_RS14875 homolog) nt 59/315 (+)
+  + 755,199  1[0] 0[0] 1[0]         total 2     AGGAGCUUAAGAGGAAAGCUgaugau  Saci_0943 (DFR86_RS14875 homolog) nt 60/315 (+)
+  + 755,201  0[0] 0[1] 2[0]         total 3     GAGCUUAAGAGGAAAGCUGAugauau  Saci_0943 (DFR86_RS14875 homolog) nt 62/315 (+)
+  + 755,203  1[0] 1[0] 0[1]         total 3     GCUUAAGAGGAAAGCUGAUGauaugg  Saci_0943 (DFR86_RS14875 homolog) nt 64/315 (+)
+  + 755,204  0[0] 1[0] 2[0]         total 3     CUUAAGAGGAAAGCUGAUGAuauggg  Saci_0943 (DFR86_RS14875 homolog) nt 65/315 (+)
+  + 755,205  0[0] 1[0] 1[0]         total 2     UUAAGAGGAAAGCUGAUGAUaugggu  Saci_0943 (DFR86_RS14875 homolog) nt 66/315 (+)
+  + 755,206  3[0] 0[0] 1[0]         total 4     UAAGAGGAAAGCUGAUGAUAugggug  Saci_0943 (DFR86_RS14875 homolog) nt 67/315 (+)
+  + 755,207  4[0] 0[0] 1[0]         total 5     AAGAGGAAAGCUGAUGAUAUgggugu  Saci_0943 (DFR86_RS14875 homolog) nt 68/315 (+)
+  + 755,209  0[1] 0[0] 1[0]         total 2     GAGGAAAGCUGAUGAUAUGGgugugc  Saci_0943 (DFR86_RS14875 homolog) nt 70/315 (+)
+  + 755,210  4[0] 0[0] 0[0]         total 4     AGGAAAGCUGAUGAUAUGGGugugca  Saci_0943 (DFR86_RS14875 homolog) nt 71/315 (+)
+  + 755,211  5[0] 0[0] 2[0]         total 7     GGAAAGCUGAUGAUAUGGGUgugcag  Saci_0943 (DFR86_RS14875 homolog) nt 72/315 (+)
+  + 755,212  5[0] 4[0] 3[0]         total 12    GAAAGCUGAUGAUAUGGGUGugcaga  Saci_0943 (DFR86_RS14875 homolog) nt 73/315 (+)
+  + 755,213  3[0] 2[0] 4[0]         total 9     AAAGCUGAUGAUAUGGGUGUgcagau  Saci_0943 (DFR86_RS14875 homolog) nt 74/315 (+)
+  + 755,214  0[1] 1[0] 0[0]         total 2     AAGCUGAUGAUAUGGGUGUGcagauu  Saci_0943 (DFR86_RS14875 homolog) nt 75/315 (+)
+  + 755,215  1[0] 4[0] 0[0]         total 5     AGCUGAUGAUAUGGGUGUGCagauua  Saci_0943 (DFR86_RS14875 homolog) nt 76/315 (+)
+  + 755,216  2[0] 3[1] 2[1]         total 9     GCUGAUGAUAUGGGUGUGCAgauuac  Saci_0943 (DFR86_RS14875 homolog) nt 77/315 (+)
+  + 755,217  0[0] 1[0] 3[0]         total 4     CUGAUGAUAUGGGUGUGCAGauuacu  Saci_0943 (DFR86_RS14875 homolog) nt 78/315 (+)
+  + 755,218  6[1] 1[0] 1[1]         total 10    UGAUGAUAUGGGUGUGCAGAuuacug  Saci_0943 (DFR86_RS14875 homolog) nt 79/315 (+)
+  + 755,219  1[0] 1[0] 0[0]         total 2     GAUGAUAUGGGUGUGCAGAUuacuga  Saci_0943 (DFR86_RS14875 homolog) nt 80/315 (+)
+  + 755,221  2[0] 1[0] 2[0]         total 5     UGAUAUGGGUGUGCAGAUUAcugacc  Saci_0943 (DFR86_RS14875 homolog) nt 82/315 (+)
+  + 755,222  4[1] 1[0] 4[0]         total 10    GAUAUGGGUGUGCAGAUUACugaccu  Saci_0943 (DFR86_RS14875 homolog) nt 83/315 (+)
+  + 755,223  3[0] 0[0] 3[0]         total 6     AUAUGGGUGUGCAGAUUACUgaccuu  Saci_0943 (DFR86_RS14875 homolog) nt 84/315 (+)
+  + 755,224  2[0] 0[0] 1[0]         total 3     UAUGGGUGUGCAGAUUACUGaccuug  Saci_0943 (DFR86_RS14875 homolog) nt 85/315 (+)
+  + 755,225  1[1] 2[1] 1[0]         total 6     AUGGGUGUGCAGAUUACUGAccuugu  Saci_0943 (DFR86_RS14875 homolog) nt 86/315 (+)
+  + 755,226  0[0] 2[0] 2[0]         total 4     UGGGUGUGCAGAUUACUGACcuugua  Saci_0943 (DFR86_RS14875 homolog) nt 87/315 (+)
+  + 755,227  13[0] 11[0] 3[0]       total 27    GGGUGUGCAGAUUACUGACCuuguaa  Saci_0943 (DFR86_RS14875 homolog) nt 88/315 (+)
+  + 755,228  2[0] 0[0] 3[0]         total 5     GGUGUGCAGAUUACUGACCUuguaaa  Saci_0943 (DFR86_RS14875 homolog) nt 89/315 (+)
+  + 755,229  11[0] 3[0] 2[0]        total 16    GUGUGCAGAUUACUGACCUUguaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 90/315 (+)
+  + 755,230  3[0] 5[0] 1[1]         total 10    UGUGCAGAUUACUGACCUUGuaaaau  Saci_0943 (DFR86_RS14875 homolog) nt 91/315 (+)
+  + 755,231  15[1] 5[0] 3[0]        total 24    GUGCAGAUUACUGACCUUGUaaaauu  Saci_0943 (DFR86_RS14875 homolog) nt 92/315 (+)
+  + 755,232  9[0] 3[0] 8[0]         total 20    UGCAGAUUACUGACCUUGUAaaauuc  Saci_0943 (DFR86_RS14875 homolog) nt 93/315 (+)
+  + 755,233  4[1] 2[1] 4[1]         total 13    GCAGAUUACUGACCUUGUAAaauucu  Saci_0943 (DFR86_RS14875 homolog) nt 94/315 (+)
+  + 755,234  10[2] 4[0] 7[1]        total 24    CAGAUUACUGACCUUGUAAAauucuu  Saci_0943 (DFR86_RS14875 homolog) nt 95/315 (+)
+  + 755,235  9[0] 6[4] 5[0]         total 24    AGAUUACUGACCUUGUAAAAuucuuu  Saci_0943 (DFR86_RS14875 homolog) nt 96/315 (+)
+  + 755,236  11[0] 1[0] 4[0]        total 16    GAUUACUGACCUUGUAAAAUucuuua  Saci_0943 (DFR86_RS14875 homolog) nt 97/315 (+)
+  + 755,237  6[0] 2[0] 6[0]         total 14    AUUACUGACCUUGUAAAAUUcuuuau  Saci_0943 (DFR86_RS14875 homolog) nt 98/315 (+)
+  + 755,238  15[4] 6[0] 9[0]        total 34    UUACUGACCUUGUAAAAUUCuuuaua  Saci_0943 (DFR86_RS14875 homolog) nt 99/315 (+)
+  + 755,239  17[2] 5[1] 5[0]        total 30    UACUGACCUUGUAAAAUUCUuuauaa  Saci_0943 (DFR86_RS14875 homolog) nt 100/315 (+)
+  + 755,240  5[2] 3[0] 8[1]         total 19    ACUGACCUUGUAAAAUUCUUuauaaa  Saci_0943 (DFR86_RS14875 homolog) nt 101/315 (+)
+  + 755,241  10[0] 4[0] 7[0]        total 21    CUGACCUUGUAAAAUUCUUUauaaag  Saci_0943 (DFR86_RS14875 homolog) nt 102/315 (+)
+  + 755,242  5[0] 4[0] 3[0]         total 12    UGACCUUGUAAAAUUCUUUAuaaaga  Saci_0943 (DFR86_RS14875 homolog) nt 103/315 (+)
+  + 755,243  8[0] 9[0] 6[0]         total 23    GACCUUGUAAAAUUCUUUAUaaagau  Saci_0943 (DFR86_RS14875 homolog) nt 104/315 (+)
+  + 755,244  4[1] 4[1] 2[1]         total 13    ACCUUGUAAAAUUCUUUAUAaagaug  Saci_0943 (DFR86_RS14875 homolog) nt 105/315 (+)
+  + 755,245  2[1] 2[0] 7[0]         total 12    CCUUGUAAAAUUCUUUAUAAagaugg  Saci_0943 (DFR86_RS14875 homolog) nt 106/315 (+)
+  + 755,246  7[0] 2[1] 2[1]         total 13    CUUGUAAAAUUCUUUAUAAAgauggg  Saci_0943 (DFR86_RS14875 homolog) nt 107/315 (+)
+  + 755,247  5[0] 4[0] 6[0]         total 15    UUGUAAAAUUCUUUAUAAAGaugggu  Saci_0943 (DFR86_RS14875 homolog) nt 108/315 (+)
+  + 755,248  4[1] 4[1] 6[3]         total 19    UGUAAAAUUCUUUAUAAAGAugggua  Saci_0943 (DFR86_RS14875 homolog) nt 109/315 (+)
+  + 755,249  8[0] 3[0] 7[0]         total 18    GUAAAAUUCUUUAUAAAGAUggguau  Saci_0943 (DFR86_RS14875 homolog) nt 110/315 (+)
+  + 755,250  7[1] 4[0] 3[0]         total 15    UAAAAUUCUUUAUAAAGAUGgguaua  Saci_0943 (DFR86_RS14875 homolog) nt 111/315 (+)
+  + 755,251  5[2] 4[2] 15[0]        total 28    AAAAUUCUUUAUAAAGAUGGguauag  Saci_0943 (DFR86_RS14875 homolog) nt 112/315 (+)
+  + 755,252  7[4] 3[2] 6[1]         total 23    AAAUUCUUUAUAAAGAUGGGuauaga  Saci_0943 (DFR86_RS14875 homolog) nt 113/315 (+)
+  + 755,253  10[1] 7[2] 10[2]       total 32    AAUUCUUUAUAAAGAUGGGUauagag  Saci_0943 (DFR86_RS14875 homolog) nt 114/315 (+)
+  + 755,254  29[5] 7[2] 17[0]       total 60    AUUCUUUAUAAAGAUGGGUAuagagg  Saci_0943 (DFR86_RS14875 homolog) nt 115/315 (+)
+  + 755,255  45[1] 23[1] 28[2]      total 100   UUCUUUAUAAAGAUGGGUAUagaggg  Saci_0943 (DFR86_RS14875 homolog) nt 116/315 (+)
+  + 755,256  21[1] 9[1] 19[4]       total 55    UCUUUAUAAAGAUGGGUAUAgaggga  Saci_0943 (DFR86_RS14875 homolog) nt 117/315 (+)
+  + 755,257  24[0] 18[0] 23[0]      total 65    CUUUAUAAAGAUGGGUAUAGagggau  Saci_0943 (DFR86_RS14875 homolog) nt 118/315 (+)
+  + 755,258  31[0] 20[1] 28[1]      total 81    UUUAUAAAGAUGGGUAUAGAgggauc  Saci_0943 (DFR86_RS14875 homolog) nt 119/315 (+)
+  + 755,259  8[1] 9[0] 6[0]         total 24    UUAUAAAGAUGGGUAUAGAGggaucu  Saci_0943 (DFR86_RS14875 homolog) nt 120/315 (+)
+  + 755,260  7[0] 7[0] 6[0]         total 20    UAUAAAGAUGGGUAUAGAGGgaucuu  Saci_0943 (DFR86_RS14875 homolog) nt 121/315 (+)
+  + 755,261  3[1] 2[1] 1[0]         total 8     AUAAAGAUGGGUAUAGAGGGaucuuu  Saci_0943 (DFR86_RS14875 homolog) nt 122/315 (+)
+  + 755,262  8[1] 3[0] 6[0]         total 18    UAAAGAUGGGUAUAGAGGGAucuuuu  Saci_0943 (DFR86_RS14875 homolog) nt 123/315 (+)
+  + 755,263  1[0] 2[0] 4[1]         total 8     AAAGAUGGGUAUAGAGGGAUcuuuug  Saci_0943 (DFR86_RS14875 homolog) nt 124/315 (+)
+  + 755,264  15[0] 5[1] 7[0]        total 28    AAGAUGGGUAUAGAGGGAUCuuuuga  Saci_0943 (DFR86_RS14875 homolog) nt 125/315 (+)
+  + 755,265  10[1] 1[1] 4[0]        total 17    AGAUGGGUAUAGAGGGAUCUuuugag  Saci_0943 (DFR86_RS14875 homolog) nt 126/315 (+)
+  + 755,266  8[0] 0[0] 1[0]         total 9     GAUGGGUAUAGAGGGAUCUUuugagg  Saci_0943 (DFR86_RS14875 homolog) nt 127/315 (+)
+  + 755,267  7[1] 3[0] 2[0]         total 13    AUGGGUAUAGAGGGAUCUUUugaggg  Saci_0943 (DFR86_RS14875 homolog) nt 128/315 (+)
+  + 755,268  5[0] 0[1] 4[0]         total 10    UGGGUAUAGAGGGAUCUUUUgagggu  Saci_0943 (DFR86_RS14875 homolog) nt 129/315 (+)
+  + 755,269  1[0] 3[0] 2[0]         total 6     GGGUAUAGAGGGAUCUUUUGagggua  Saci_0943 (DFR86_RS14875 homolog) nt 130/315 (+)
+  + 755,270  5[2] 4[0] 9[1]         total 21    GGUAUAGAGGGAUCUUUUGAggguaa  Saci_0943 (DFR86_RS14875 homolog) nt 131/315 (+)
+  + 755,271  6[0] 2[1] 3[1]         total 13    GUAUAGAGGGAUCUUUUGAGgguaaa  Saci_0943 (DFR86_RS14875 homolog) nt 132/315 (+)
+  + 755,272  4[0] 0[0] 3[0]         total 7     UAUAGAGGGAUCUUUUGAGGguaaac  Saci_0943 (DFR86_RS14875 homolog) nt 133/315 (+)
+  + 755,273  2[1] 3[2] 0[0]         total 8     AUAGAGGGAUCUUUUGAGGGuaaaca  Saci_0943 (DFR86_RS14875 homolog) nt 134/315 (+)
+  + 755,274  4[0] 1[0] 7[0]         total 12    UAGAGGGAUCUUUUGAGGGUaaacag  Saci_0943 (DFR86_RS14875 homolog) nt 135/315 (+)
+  + 755,275  5[0] 4[1] 5[0]         total 15    AGAGGGAUCUUUUGAGGGUAaacagg  Saci_0943 (DFR86_RS14875 homolog) nt 136/315 (+)
+  + 755,276  1[1] 2[0] 5[1]         total 10    GAGGGAUCUUUUGAGGGUAAacaggg  Saci_0943 (DFR86_RS14875 homolog) nt 137/315 (+)
+  + 755,277  7[1] 1[0] 7[0]         total 16    AGGGAUCUUUUGAGGGUAAAcagggu  Saci_0943 (DFR86_RS14875 homolog) nt 138/315 (+)
+  + 755,278  7[0] 10[0] 9[1]        total 27    GGGAUCUUUUGAGGGUAAACagggug  Saci_0943 (DFR86_RS14875 homolog) nt 139/315 (+)
+  + 755,279  7[2] 8[3] 6[1]         total 27    GGAUCUUUUGAGGGUAAACAggguga  Saci_0943 (DFR86_RS14875 homolog) nt 140/315 (+)
+  + 755,280  5[0] 6[0] 11[0]        total 22    GAUCUUUUGAGGGUAAACAGggugaa  Saci_0943 (DFR86_RS14875 homolog) nt 141/315 (+)
+  + 755,281  9[0] 11[1] 13[0]       total 34    AUCUUUUGAGGGUAAACAGGgugaag  Saci_0943 (DFR86_RS14875 homolog) nt 142/315 (+)
+  + 755,282  2[0] 0[0] 3[1]         total 6     UCUUUUGAGGGUAAACAGGGugaaga  Saci_0943 (DFR86_RS14875 homolog) nt 143/315 (+)
+  + 755,283  16[3] 4[4] 12[3]       total 42    CUUUUGAGGGUAAACAGGGUgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 144/315 (+)
+  + 755,284  11[0] 2[0] 4[0]        total 17    UUUUGAGGGUAAACAGGGUGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 145/315 (+)
+  + 755,285  6[1] 2[2] 4[1]         total 16    UUUGAGGGUAAACAGGGUGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 146/315 (+)
+  + 755,286  5[10] 2[4] 22[1]       total 44    UUGAGGGUAAACAGGGUGAAgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 147/315 (+)
+  + 755,287  18[0] 5[0] 17[0]       total 40    UGAGGGUAAACAGGGUGAAGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 148/315 (+)
+  + 755,288  9[1] 1[0] 10[0]        total 21    GAGGGUAAACAGGGUGAAGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 149/315 (+)
+  + 755,289  9[3] 7[2] 19[1]        total 41    AGGGUAAACAGGGUGAAGAAgaagag  Saci_0943 (DFR86_RS14875 homolog) nt 150/315 (+)
+  + 755,290  12[0] 5[1] 22[3]       total 43    GGGUAAACAGGGUGAAGAAGaagaga  Saci_0943 (DFR86_RS14875 homolog) nt 151/315 (+)
+  + 755,291  7[0] 2[0] 7[2]         total 18    GGUAAACAGGGUGAAGAAGAagagaa  Saci_0943 (DFR86_RS14875 homolog) nt 152/315 (+)
+  + 755,292  2[0] 5[0] 14[1]        total 22    GUAAACAGGGUGAAGAAGAAgagaag  Saci_0943 (DFR86_RS14875 homolog) nt 153/315 (+)
+  + 755,293  4[0] 1[0] 10[0]        total 15    UAAACAGGGUGAAGAAGAAGagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 154/315 (+)
+  + 755,294  5[1] 3[0] 11[0]        total 20    AAACAGGGUGAAGAAGAAGAgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 155/315 (+)
+  + 755,295  4[0] 1[0] 8[1]         total 14    AACAGGGUGAAGAAGAAGAGaagaaa  Saci_0943 (DFR86_RS14875 homolog) nt 156/315 (+)
+  + 755,296  6[2] 3[0] 8[2]         total 21    ACAGGGUGAAGAAGAAGAGAagaaag  Saci_0943 (DFR86_RS14875 homolog) nt 157/315 (+)
+  + 755,297  6[4] 3[0] 6[0]         total 19    CAGGGUGAAGAAGAAGAGAAgaaaga  Saci_0943 (DFR86_RS14875 homolog) nt 158/315 (+)
+  + 755,298  6[1] 1[1] 5[0]         total 14    AGGGUGAAGAAGAAGAGAAGaaagau  Saci_0943 (DFR86_RS14875 homolog) nt 159/315 (+)
+  + 755,299  4[1] 1[0] 4[1]         total 11    GGGUGAAGAAGAAGAGAAGAaagaug  Saci_0943 (DFR86_RS14875 homolog) nt 160/315 (+)
+  + 755,300  4[1] 2[2] 3[0]         total 12    GGUGAAGAAGAAGAGAAGAAagauga  Saci_0943 (DFR86_RS14875 homolog) nt 161/315 (+)
+  + 755,301  7[0] 1[0] 6[0]         total 14    GUGAAGAAGAAGAGAAGAAAgaugau  Saci_0943 (DFR86_RS14875 homolog) nt 162/315 (+)
+  + 755,302  1[0] 1[0] 5[1]         total 8     UGAAGAAGAAGAGAAGAAAGaugaua  Saci_0943 (DFR86_RS14875 homolog) nt 163/315 (+)
+  + 755,303  4[0] 2[0] 3[0]         total 9     GAAGAAGAAGAGAAGAAAGAugauaa  Saci_0943 (DFR86_RS14875 homolog) nt 164/315 (+)
+  + 755,304  1[0] 1[0] 4[0]         total 6     AAGAAGAAGAGAAGAAAGAUgauaag  Saci_0943 (DFR86_RS14875 homolog) nt 165/315 (+)
+  + 755,305  3[1] 0[0] 0[0]         total 4     AGAAGAAGAGAAGAAAGAUGauaagu  Saci_0943 (DFR86_RS14875 homolog) nt 166/315 (+)
+  + 755,306  0[0] 0[0] 7[0]         total 7     GAAGAAGAGAAGAAAGAUGAuaagua  Saci_0943 (DFR86_RS14875 homolog) nt 167/315 (+)
+  + 755,307  5[0] 1[0] 8[0]         total 14    AAGAAGAGAAGAAAGAUGAUaaguau  Saci_0943 (DFR86_RS14875 homolog) nt 168/315 (+)
+  + 755,308  4[1] 1[0] 3[0]         total 9     AGAAGAGAAGAAAGAUGAUAaguaug  Saci_0943 (DFR86_RS14875 homolog) nt 169/315 (+)
+  + 755,309  2[0] 1[0] 1[0]         total 4     GAAGAGAAGAAAGAUGAUAAguaugc  Saci_0943 (DFR86_RS14875 homolog) nt 170/315 (+)
+  + 755,310  5[0] 0[0] 6[0]         total 11    AAGAGAAGAAAGAUGAUAAGuaugcu  Saci_0943 (DFR86_RS14875 homolog) nt 171/315 (+)
+  + 755,311  10[2] 3[0] 7[0]        total 22    AGAGAAGAAAGAUGAUAAGUaugcua  Saci_0943 (DFR86_RS14875 homolog) nt 172/315 (+)
+  + 755,312  7[0] 3[0] 8[0]         total 18    GAGAAGAAAGAUGAUAAGUAugcuaa  Saci_0943 (DFR86_RS14875 homolog) nt 173/315 (+)
+  + 755,313  5[0] 1[0] 3[0]         total 9     AGAAGAAAGAUGAUAAGUAUgcuaaa  Saci_0943 (DFR86_RS14875 homolog) nt 174/315 (+)
+  + 755,314  2[0] 1[0] 2[0]         total 5     GAAGAAAGAUGAUAAGUAUGcuaaac  Saci_0943 (DFR86_RS14875 homolog) nt 175/315 (+)
+  + 755,315  2[0] 4[0] 1[0]         total 7     AAGAAAGAUGAUAAGUAUGCuaaacu  Saci_0943 (DFR86_RS14875 homolog) nt 176/315 (+)
+  + 755,316  13[0] 2[0] 7[1]        total 23    AGAAAGAUGAUAAGUAUGCUaaacua  Saci_0943 (DFR86_RS14875 homolog) nt 177/315 (+)
+  + 755,317  6[0] 2[2] 8[0]         total 18    GAAAGAUGAUAAGUAUGCUAaacuag  Saci_0943 (DFR86_RS14875 homolog) nt 178/315 (+)
+  + 755,318  4[0] 1[0] 4[0]         total 9     AAAGAUGAUAAGUAUGCUAAacuaga  Saci_0943 (DFR86_RS14875 homolog) nt 179/315 (+)
+  + 755,319  15[4] 0[3] 10[0]       total 32    AAGAUGAUAAGUAUGCUAAAcuagag  Saci_0943 (DFR86_RS14875 homolog) nt 180/315 (+)
+  + 755,320  37[0] 14[0] 14[0]      total 65    AGAUGAUAAGUAUGCUAAACuagagg  Saci_0943 (DFR86_RS14875 homolog) nt 181/315 (+)
+  + 755,321  10[1] 2[0] 2[1]        total 16    GAUGAUAAGUAUGCUAAACUagagga  Saci_0943 (DFR86_RS14875 homolog) nt 182/315 (+)
+  + 755,322  4[0] 3[0] 6[0]         total 13    AUGAUAAGUAUGCUAAACUAgaggaa  Saci_0943 (DFR86_RS14875 homolog) nt 183/315 (+)
+  + 755,323  7[1] 3[2] 6[0]         total 19    UGAUAAGUAUGCUAAACUAGaggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 184/315 (+)
+  + 755,324  13[1] 4[0] 11[0]       total 29    GAUAAGUAUGCUAAACUAGAggaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 185/315 (+)
+  + 755,325  6[3] 2[1] 4[1]         total 17    AUAAGUAUGCUAAACUAGAGgaaaau  Saci_0943 (DFR86_RS14875 homolog) nt 186/315 (+)
+  + 755,326  7[1] 2[1] 8[0]         total 19    UAAGUAUGCUAAACUAGAGGaaaaua  Saci_0943 (DFR86_RS14875 homolog) nt 187/315 (+)
+  + 755,327  8[3] 5[0] 11[1]        total 28    AAGUAUGCUAAACUAGAGGAaaauau  Saci_0943 (DFR86_RS14875 homolog) nt 188/315 (+)
+  + 755,328  11[2] 4[0] 9[1]        total 27    AGUAUGCUAAACUAGAGGAAaauauc  Saci_0943 (DFR86_RS14875 homolog) nt 189/315 (+)
+  + 755,329  25[4] 8[2] 13[3]       total 55    GUAUGCUAAACUAGAGGAAAauauca  Saci_0943 (DFR86_RS14875 homolog) nt 190/315 (+)
+  + 755,330  17[4] 15[0] 22[2]      total 60    UAUGCUAAACUAGAGGAAAAuaucau  Saci_0943 (DFR86_RS14875 homolog) nt 191/315 (+)
+  + 755,331  46[2] 11[1] 27[1]      total 88    AUGCUAAACUAGAGGAAAAUaucauu  Saci_0943 (DFR86_RS14875 homolog) nt 192/315 (+)
+  + 755,332  21[1] 10[0] 12[2]      total 46    UGCUAAACUAGAGGAAAAUAucauuu  Saci_0943 (DFR86_RS14875 homolog) nt 193/315 (+)
+  + 755,333  113[1] 46[0] 98[0]     total 258   GCUAAACUAGAGGAAAAUAUcauuua  Saci_0943 (DFR86_RS14875 homolog) nt 194/315 (+)
+  + 755,334  20[0] 3[0] 10[1]       total 34    CUAAACUAGAGGAAAAUAUCauuuau  Saci_0943 (DFR86_RS14875 homolog) nt 195/315 (+)
+  + 755,335  11[1] 3[0] 8[1]        total 24    UAAACUAGAGGAAAAUAUCAuuuauu  Saci_0943 (DFR86_RS14875 homolog) nt 196/315 (+)
+  + 755,336  21[1] 2[0] 11[0]       total 35    AAACUAGAGGAAAAUAUCAUuuauuu  Saci_0943 (DFR86_RS14875 homolog) nt 197/315 (+)
+  + 755,337  16[1] 6[0] 9[0]        total 32    AACUAGAGGAAAAUAUCAUUuauuua  Saci_0943 (DFR86_RS14875 homolog) nt 198/315 (+)
+  + 755,338  10[0] 3[0] 8[0]        total 21    ACUAGAGGAAAAUAUCAUUUauuuag  Saci_0943 (DFR86_RS14875 homolog) nt 199/315 (+)
+  + 755,339  7[3] 9[0] 2[1]         total 22    CUAGAGGAAAAUAUCAUUUAuuuaga  Saci_0943 (DFR86_RS14875 homolog) nt 200/315 (+)
+  + 755,340  8[0] 6[0] 4[0]         total 18    UAGAGGAAAAUAUCAUUUAUuuagaa  Saci_0943 (DFR86_RS14875 homolog) nt 201/315 (+)
+  + 755,341  13[0] 3[0] 8[0]        total 24    AGAGGAAAAUAUCAUUUAUUuagaag  Saci_0943 (DFR86_RS14875 homolog) nt 202/315 (+)
+  + 755,342  49[0] 15[1] 34[1]      total 100   GAGGAAAAUAUCAUUUAUUUagaagc  Saci_0943 (DFR86_RS14875 homolog) nt 203/315 (+)
+  + 755,343  8[3] 2[0] 7[0]         total 20    AGGAAAAUAUCAUUUAUUUAgaagcg  Saci_0943 (DFR86_RS14875 homolog) nt 204/315 (+)
+  + 755,344  5[2] 2[0] 5[0]         total 14    GGAAAAUAUCAUUUAUUUAGaagcga  Saci_0943 (DFR86_RS14875 homolog) nt 205/315 (+)
+  + 755,345  6[0] 1[1] 7[0]         total 15    GAAAAUAUCAUUUAUUUAGAagcgag  Saci_0943 (DFR86_RS14875 homolog) nt 206/315 (+)
+  + 755,346  9[2] 3[0] 3[1]         total 18    AAAAUAUCAUUUAUUUAGAAgcgaga  Saci_0943 (DFR86_RS14875 homolog) nt 207/315 (+)
+  + 755,347  4[1] 0[0] 7[0]         total 12    AAAUAUCAUUUAUUUAGAAGcgagaa  Saci_0943 (DFR86_RS14875 homolog) nt 208/315 (+)
+  + 755,348  11[1] 5[0] 6[0]        total 23    AAUAUCAUUUAUUUAGAAGCgagaau  Saci_0943 (DFR86_RS14875 homolog) nt 209/315 (+)
+  + 755,349  3[0] 2[0] 7[0]         total 12    AUAUCAUUUAUUUAGAAGCGagaaug  Saci_0943 (DFR86_RS14875 homolog) nt 210/315 (+)
+  + 755,350  5[6] 4[1] 13[4]        total 33    UAUCAUUUAUUUAGAAGCGAgaaugg  Saci_0943 (DFR86_RS14875 homolog) nt 211/315 (+)
+  + 755,351  2[2] 2[0] 6[1]         total 13    AUCAUUUAUUUAGAAGCGAGaauggc  Saci_0943 (DFR86_RS14875 homolog) nt 212/315 (+)
+  + 755,352  4[0] 1[0] 7[0]         total 12    UCAUUUAUUUAGAAGCGAGAauggca  Saci_0943 (DFR86_RS14875 homolog) nt 213/315 (+)
+  + 755,353  8[2] 7[2] 5[3]         total 27    CAUUUAUUUAGAAGCGAGAAuggcac  Saci_0943 (DFR86_RS14875 homolog) nt 214/315 (+)
+  + 755,354  7[2] 7[0] 4[0]         total 20    AUUUAUUUAGAAGCGAGAAUggcaca  Saci_0943 (DFR86_RS14875 homolog) nt 215/315 (+)
+  + 755,355  0[0] 2[1] 0[1]         total 4     UUUAUUUAGAAGCGAGAAUGgcacag  Saci_0943 (DFR86_RS14875 homolog) nt 216/315 (+)
+  + 755,356  1[0] 0[0] 1[0]         total 2     UUAUUUAGAAGCGAGAAUGGcacagc  Saci_0943 (DFR86_RS14875 homolog) nt 217/315 (+)
+  + 755,357  2[0] 1[0] 1[0]         total 4     UAUUUAGAAGCGAGAAUGGCacagcu  Saci_0943 (DFR86_RS14875 homolog) nt 218/315 (+)
+  + 755,358  3[3] 3[0] 4[0]         total 13    AUUUAGAAGCGAGAAUGGCAcagcug  Saci_0943 (DFR86_RS14875 homolog) nt 219/315 (+)
+  + 755,359  2[0] 2[0] 0[1]         total 5     UUUAGAAGCGAGAAUGGCACagcugg  Saci_0943 (DFR86_RS14875 homolog) nt 220/315 (+)
+  + 755,360  0[1] 1[1] 3[1]         total 7     UUAGAAGCGAGAAUGGCACAgcugga  Saci_0943 (DFR86_RS14875 homolog) nt 221/315 (+)
+  + 755,361  3[0] 2[0] 1[2]         total 8     UAGAAGCGAGAAUGGCACAGcuggaa  Saci_0943 (DFR86_RS14875 homolog) nt 222/315 (+)
+  + 755,362  1[1] 1[0] 3[0]         total 6     AGAAGCGAGAAUGGCACAGCuggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 223/315 (+)
+  + 755,363  8[0] 2[0] 4[0]         total 14    GAAGCGAGAAUGGCACAGCUggaaac  Saci_0943 (DFR86_RS14875 homolog) nt 224/315 (+)
+  + 755,364  2[0] 0[0] 0[0]         total 2     AAGCGAGAAUGGCACAGCUGgaaacu  Saci_0943 (DFR86_RS14875 homolog) nt 225/315 (+)
+  + 755,365  3[0] 0[1] 3[0]         total 7     AGCGAGAAUGGCACAGCUGGaaacuu  Saci_0943 (DFR86_RS14875 homolog) nt 226/315 (+)
+  + 755,366  5[0] 2[0] 3[1]         total 11    GCGAGAAUGGCACAGCUGGAaacuuu  Saci_0943 (DFR86_RS14875 homolog) nt 227/315 (+)
+  + 755,367  2[0] 1[0] 0[0]         total 3     CGAGAAUGGCACAGCUGGAAacuuua  Saci_0943 (DFR86_RS14875 homolog) nt 228/315 (+)
+  + 755,368  3[0] 0[0] 4[0]         total 7     GAGAAUGGCACAGCUGGAAAcuuuag  Saci_0943 (DFR86_RS14875 homolog) nt 229/315 (+)
+  + 755,369  4[0] 2[1] 6[0]         total 13    AGAAUGGCACAGCUGGAAACuuuagu  Saci_0943 (DFR86_RS14875 homolog) nt 230/315 (+)
+  + 755,370  5[0] 1[0] 5[1]         total 12    GAAUGGCACAGCUGGAAACUuuagug  Saci_0943 (DFR86_RS14875 homolog) nt 231/315 (+)
+  + 755,371  4[0] 0[0] 2[0]         total 6     AAUGGCACAGCUGGAAACUUuagugg  Saci_0943 (DFR86_RS14875 homolog) nt 232/315 (+)
+  + 755,372  1[0] 0[0] 1[1]         total 3     AUGGCACAGCUGGAAACUUUaguggg  Saci_0943 (DFR86_RS14875 homolog) nt 233/315 (+)
+  + 755,373  0[0] 0[0] 1[1]         total 2     UGGCACAGCUGGAAACUUUAgugggc  Saci_0943 (DFR86_RS14875 homolog) nt 234/315 (+)
+  + 755,374  1[0] 0[0] 2[0]         total 3     GGCACAGCUGGAAACUUUAGugggcg  Saci_0943 (DFR86_RS14875 homolog) nt 235/315 (+)
+  + 755,375  2[0] 1[0] 0[1]         total 4     GCACAGCUGGAAACUUUAGUgggcga  Saci_0943 (DFR86_RS14875 homolog) nt 236/315 (+)
+  + 755,376  3[0] 0[0] 1[0]         total 4     CACAGCUGGAAACUUUAGUGggcgag  Saci_0943 (DFR86_RS14875 homolog) nt 237/315 (+)
+  + 755,377  2[0] 1[0] 2[0]         total 5     ACAGCUGGAAACUUUAGUGGgcgagc  Saci_0943 (DFR86_RS14875 homolog) nt 238/315 (+)
+  + 755,378  2[3] 0[0] 0[0]         total 5     CAGCUGGAAACUUUAGUGGGcgagcu  Saci_0943 (DFR86_RS14875 homolog) nt 239/315 (+)
+  + 755,379  13[10] 3[4] 6[5]       total 41    AGCUGGAAACUUUAGUGGGCgagcug  Saci_0943 (DFR86_RS14875 homolog) nt 240/315 (+)
+  + 755,380  24[3] 1[0] 5[0]        total 33    GCUGGAAACUUUAGUGGGCGagcuga  Saci_0943 (DFR86_RS14875 homolog) nt 241/315 (+)
+  + 755,381  17[5] 3[1] 8[1]        total 35    CUGGAAACUUUAGUGGGCGAgcugau  Saci_0943 (DFR86_RS14875 homolog) nt 242/315 (+)
+  + 755,382  74[7] 13[0] 16[2]      total 112   UGGAAACUUUAGUGGGCGAGcugauc  Saci_0943 (DFR86_RS14875 homolog) nt 243/315 (+)
+  + 755,383  59[5] 14[5] 24[0]      total 107   GGAAACUUUAGUGGGCGAGCugauca  Saci_0943 (DFR86_RS14875 homolog) nt 244/315 (+)
+  + 755,384  252[5] 46[2] 44[0]     total 349   GAAACUUUAGUGGGCGAGCUgaucaa  Saci_0943 (DFR86_RS14875 homolog) nt 245/315 (+)
+  + 755,385  70[8] 8[0] 10[2]       total 98    AAACUUUAGUGGGCGAGCUGaucaaa  Saci_0943 (DFR86_RS14875 homolog) nt 246/315 (+)
+  + 755,386  71[0] 14[0] 16[0]      total 101   AACUUUAGUGGGCGAGCUGAucaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 247/315 (+)
+  + 755,387  93[1] 16[0] 13[0]      total 123   ACUUUAGUGGGCGAGCUGAUcaaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 248/315 (+)
+  + 755,388  74[3] 10[1] 6[0]       total 94    CUUUAGUGGGCGAGCUGAUCaaaaaa  Saci_0943 (DFR86_RS14875 homolog) nt 249/315 (+)
+  + 755,389  69[5] 11[2] 15[1]      total 103   UUUAGUGGGCGAGCUGAUCAaaaaau  Saci_0943 (DFR86_RS14875 homolog) nt 250/315 (+)
+  + 755,390  47[4] 14[2] 22[2]      total 91    UUAGUGGGCGAGCUGAUCAAaaaauu  Saci_0943 (DFR86_RS14875 homolog) nt 251/315 (+)
+  + 755,391  124[12] 47[2] 55[1]    total 241   UAGUGGGCGAGCUGAUCAAAaaauuu  Saci_0943 (DFR86_RS14875 homolog) nt 252/315 (+)
+  + 755,392  92[10] 29[3] 40[6]     total 180   AGUGGGCGAGCUGAUCAAAAaauuug  Saci_0943 (DFR86_RS14875 homolog) nt 253/315 (+)
+  + 755,393  100[4] 29[6] 62[5]     total 206   GUGGGCGAGCUGAUCAAAAAauuuga  Saci_0943 (DFR86_RS14875 homolog) nt 254/315 (+)
+  + 755,394  211[38] 53[21] 102[26] total 451   UGGGCGAGCUGAUCAAAAAAuuugaa  Saci_0943 (DFR86_RS14875 homolog) nt 255/315 (+)
+  + 755,395  124[8] 41[1] 42[1]     total 217   GGGCGAGCUGAUCAAAAAAUuugaag  Saci_0943 (DFR86_RS14875 homolog) nt 256/315 (+)
+  + 755,396  42[1] 13[1] 20[1]      total 78    GGCGAGCUGAUCAAAAAAUUugaaga  Saci_0943 (DFR86_RS14875 homolog) nt 257/315 (+)
+  + 755,397  15[4] 11[1] 9[1]       total 41    GCGAGCUGAUCAAAAAAUUUgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 258/315 (+)
+  + 755,398  8[2] 3[1] 4[1]         total 19    CGAGCUGAUCAAAAAAUUUGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 259/315 (+)
+  + 755,399  17[13] 12[4] 10[5]     total 61    GAGCUGAUCAAAAAAUUUGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 260/315 (+)
+  + 755,400  15[11] 11[4] 27[6]     total 74    AGCUGAUCAAAAAAUUUGAAgaagag  Saci_0943 (DFR86_RS14875 homolog) nt 261/315 (+)
+  + 755,401  22[0] 4[0] 11[0]       total 37    GCUGAUCAAAAAAUUUGAAGaagagg  Saci_0943 (DFR86_RS14875 homolog) nt 262/315 (+)
+  + 755,402  11[6] 3[1] 8[2]        total 31    CUGAUCAAAAAAUUUGAAGAagagga  Saci_0943 (DFR86_RS14875 homolog) nt 263/315 (+)
+  + 755,403  20[22] 4[7] 12[6]      total 71    UGAUCAAAAAAUUUGAAGAAgaggau  Saci_0943 (DFR86_RS14875 homolog) nt 264/315 (+)
+  + 755,404  26[0] 2[0] 8[1]        total 37    GAUCAAAAAAUUUGAAGAAGaggaug  Saci_0943 (DFR86_RS14875 homolog) nt 265/315 (+)
+  + 755,405  15[4] 4[1] 9[0]        total 33    AUCAAAAAAUUUGAAGAAGAggauga  Saci_0943 (DFR86_RS14875 homolog) nt 266/315 (+)
+  + 755,406  11[3] 5[0] 7[0]        total 26    UCAAAAAAUUUGAAGAAGAGgaugaa  Saci_0943 (DFR86_RS14875 homolog) nt 267/315 (+)
+  + 755,407  8[1] 0[1] 4[0]         total 14    CAAAAAAUUUGAAGAAGAGGaugaag  Saci_0943 (DFR86_RS14875 homolog) nt 268/315 (+)
+  + 755,408  6[7] 0[0] 1[9]         total 23    AAAAAAUUUGAAGAAGAGGAugaaga  Saci_0943 (DFR86_RS14875 homolog) nt 269/315 (+)
+  + 755,409  4[1] 2[0] 7[0]         total 14    AAAAAUUUGAAGAAGAGGAUgaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 270/315 (+)
+  + 755,410  5[2] 2[0] 2[0]         total 11    AAAAUUUGAAGAAGAGGAUGaagaag  Saci_0943 (DFR86_RS14875 homolog) nt 271/315 (+)
+  + 755,411  9[1] 2[0] 3[0]         total 15    AAAUUUGAAGAAGAGGAUGAagaaga  Saci_0943 (DFR86_RS14875 homolog) nt 272/315 (+)
+  + 755,412  6[2] 2[2] 8[2]         total 22    AAUUUGAAGAAGAGGAUGAAgaagag  Saci_0943 (DFR86_RS14875 homolog) nt 273/315 (+)
+  + 755,413  6[0] 2[0] 7[1]         total 16    AUUUGAAGAAGAGGAUGAAGaagagg  Saci_0943 (DFR86_RS14875 homolog) nt 274/315 (+)
+  + 755,414  7[0] 3[0] 6[0]         total 16    UUUGAAGAAGAGGAUGAAGAagagga  Saci_0943 (DFR86_RS14875 homolog) nt 275/315 (+)
+  + 755,415  5[3] 3[3] 5[2]         total 21    UUGAAGAAGAGGAUGAAGAAgaggaa  Saci_0943 (DFR86_RS14875 homolog) nt 276/315 (+)
+  + 755,416  2[0] 3[2] 11[0]        total 18    UGAAGAAGAGGAUGAAGAAGaggaag  Saci_0943 (DFR86_RS14875 homolog) nt 277/315 (+)
+  + 755,417  9[1] 4[0] 14[0]        total 28    GAAGAAGAGGAUGAAGAAGAggaagu  Saci_0943 (DFR86_RS14875 homolog) nt 278/315 (+)
+  + 755,418  20[0] 3[0] 12[0]       total 35    AAGAAGAGGAUGAAGAAGAGgaagug  Saci_0943 (DFR86_RS14875 homolog) nt 279/315 (+)
+  + 755,419  6[1] 3[1] 10[2]        total 23    AGAAGAGGAUGAAGAAGAGGaagugg  Saci_0943 (DFR86_RS14875 homolog) nt 280/315 (+)
+  + 755,420  8[1] 2[0] 18[3]        total 32    GAAGAGGAUGAAGAAGAGGAagugga  Saci_0943 (DFR86_RS14875 homolog) nt 281/315 (+)
+  + 755,421  12[4] 6[5] 19[5]       total 51    AAGAGGAUGAAGAAGAGGAAguggaa  Saci_0943 (DFR86_RS14875 homolog) nt 282/315 (+)
+  + 755,422  8[0] 2[0] 13[1]        total 24    AGAGGAUGAAGAAGAGGAAGuggaaa  Saci_0943 (DFR86_RS14875 homolog) nt 283/315 (+)
+  + 755,423  16[1] 3[0] 31[1]       total 52    GAGGAUGAAGAAGAGGAAGUggaaau  Saci_0943 (DFR86_RS14875 homolog) nt 284/315 (+)
+  + 755,424  6[1] 5[0] 17[0]        total 29    AGGAUGAAGAAGAGGAAGUGgaaauu  Saci_0943 (DFR86_RS14875 homolog) nt 285/315 (+)
+  + 755,425  14[4] 4[0] 15[2]       total 39    GGAUGAAGAAGAGGAAGUGGaaauua  Saci_0943 (DFR86_RS14875 homolog) nt 286/315 (+)
+  + 755,426  21[6] 9[0] 33[2]       total 71    GAUGAAGAAGAGGAAGUGGAaauuau  Saci_0943 (DFR86_RS14875 homolog) nt 287/315 (+)
+  + 755,427  52[4] 7[0] 49[2]       total 114   AUGAAGAAGAGGAAGUGGAAauuaua  Saci_0943 (DFR86_RS14875 homolog) nt 288/315 (+)
+  + 755,428  29[16] 8[3] 26[9]      total 91    UGAAGAAGAGGAAGUGGAAAuuauaa  Saci_0943 (DFR86_RS14875 homolog) nt 289/315 (+)
+  + 755,429  35[9] 11[4] 41[8]      total 108   GAAGAAGAGGAAGUGGAAAUuauaaa  Saci_0943 (DFR86_RS14875 homolog) nt 290/315 (+)
+  + 755,430  28[2] 11[0] 15[0]      total 56    AAGAAGAGGAAGUGGAAAUUauaaau  Saci_0943 (DFR86_RS14875 homolog) nt 291/315 (+)
+  + 755,431  13[2] 4[2] 11[1]       total 33    AGAAGAGGAAGUGGAAAUUAuaaaua  Saci_0943 (DFR86_RS14875 homolog) nt 292/315 (+)
+  + 755,432  23[0] 5[0] 6[0]        total 34    GAAGAGGAAGUGGAAAUUAUaaauag  Saci_0943 (DFR86_RS14875 homolog) nt 293/315 (+)
+  + 755,433  11[2] 1[2] 4[0]        total 20    AAGAGGAAGUGGAAAUUAUAaauagg  Saci_0943 (DFR86_RS14875 homolog) nt 294/315 (+)
+  + 755,434  7[0] 1[0] 2[0]         total 10    AGAGGAAGUGGAAAUUAUAAauaggg  Saci_0943 (DFR86_RS14875 homolog) nt 295/315 (+)
+  + 755,435  7[4] 2[1] 2[2]         total 18    GAGGAAGUGGAAAUUAUAAAuaggga  Saci_0943 (DFR86_RS14875 homolog) nt 296/315 (+)
+  + 755,436  2[0] 5[0] 1[0]         total 8     AGGAAGUGGAAAUUAUAAAUagggau  Saci_0943 (DFR86_RS14875 homolog) nt 297/315 (+)
+  + 755,437  2[0] 1[1] 0[0]         total 4     GGAAGUGGAAAUUAUAAAUAgggaua  Saci_0943 (DFR86_RS14875 homolog) nt 298/315 (+)
+  + 755,438  2[0] 1[0] 3[0]         total 6     GAAGUGGAAAUUAUAAAUAGggauau  Saci_0943 (DFR86_RS14875 homolog) nt 299/315 (+)
+  + 755,439  2[0] 0[0] 3[0]         total 5     AAGUGGAAAUUAUAAAUAGGgauauu  Saci_0943 (DFR86_RS14875 homolog) nt 300/315 (+)
+  + 755,440  6[0] 1[0] 3[0]         total 10    AGUGGAAAUUAUAAAUAGGGauauua  Saci_0943 (DFR86_RS14875 homolog) nt 301/315 (+)
+  + 755,441  8[1] 0[1] 1[0]         total 11    GUGGAAAUUAUAAAUAGGGAuauuaa  Saci_0943 (DFR86_RS14875 homolog) nt 302/315 (+)
+  + 755,442  7[1] 3[0] 1[0]         total 12    UGGAAAUUAUAAAUAGGGAUauuaag  Saci_0943 (DFR86_RS14875 homolog) nt 303/315 (+)
+  + 755,443  13[1] 2[0] 4[0]        total 20    GGAAAUUAUAAAUAGGGAUAuuaaga  Saci_0943 (DFR86_RS14875 homolog) nt 304/315 (+)
+  + 755,444  1[0] 0[0] 1[0]         total 2     GAAAUUAUAAAUAGGGAUAUuaagaa  Saci_0943 (DFR86_RS14875 homolog) nt 305/315 (+)
+  + 755,445  1[0] 0[0] 1[0]         total 2     AAAUUAUAAAUAGGGAUAUUaagaaa  Saci_0943 (DFR86_RS14875 homolog) nt 306/315 (+)
+  + 755,446  3[0] 0[0] 0[0]         total 3     AAUUAUAAAUAGGGAUAUUAagaaau  Saci_0943 (DFR86_RS14875 homolog) nt 307/315 (+)
+  + 755,447  1[0] 2[0] 0[0]         total 3     AUUAUAAAUAGGGAUAUUAAgaaaua  Saci_0943 (DFR86_RS14875 homolog) nt 308/315 (+)
+  + 755,448  1[0] 2[0] 2[0]         total 5     UUAUAAAUAGGGAUAUUAAGaaauaa  Saci_0943 (DFR86_RS14875 homolog) nt 309/315 (+)
+  + 755,449  0[1] 0[0] 0[1]         total 2     UAUAAAUAGGGAUAUUAAGAaauaau  Saci_0943 (DFR86_RS14875 homolog) nt 310/315 (+)
+  + 755,450  3[0] 1[1] 2[0]         total 7     AUAAAUAGGGAUAUUAAGAAauaauu  Saci_0943 (DFR86_RS14875 homolog) nt 311/315 (+)
+  + 755,451  3[0] 2[0] 2[0]         total 7     UAAAUAGGGAUAUUAAGAAAuaauua  Saci_0943 (DFR86_RS14875 homolog) nt 312/315 (+)
+  + 755,452  7[0] 3[0] 1[0]         total 11    AAAUAGGGAUAUUAAGAAAUaauuau  Saci_0943 (DFR86_RS14875 homolog) nt 313/315 (+)
+  + 755,453  7[0] 2[0] 2[0]         total 11    AAUAGGGAUAUUAAGAAAUAauuaua  Saci_0943 (DFR86_RS14875 homolog) nt 314/315 (+)
+  + 755,454  2[0] 0[0] 1[0]         total 3     AUAGGGAUAUUAAGAAAUAAuuauau  Saci_0943 (DFR86_RS14875 homolog) nt 315/315 (+)
+  + 755,455  8[0] 1[0] 5[0]         total 14    UAGGGAUAUUAAGAAAUAAUuauauu  1 nt after Saci_0943's stop
+  + 755,458  1[1] 0[0] 1[0]         total 3     GGAUAUUAAGAAAUAAUUAUauuggg  4 nt after Saci_0943's stop
+  + 755,459  1[0] 1[0] 0[0]         total 2     GAUAUUAAGAAAUAAUUAUAuugggc  5 nt after Saci_0943's stop
+  + 755,466  3[0] 0[0] 0[0]         total 3     AGAAAUAAUUAUAUUGGGCCugcgug  hairpin nt 3/46 (+); 12 nt after Saci_0943's stop
+  + 755,467  1[1] 0[0] 1[0]         total 3     GAAAUAAUUAUAUUGGGCCUgcguga  hairpin nt 4/46 (+); 13 nt after Saci_0943's stop
+  + 755,477  0[0] 2[0] 0[0]         total 2     UAUUGGGCCUGCGUGAAAUGuccucg  hairpin nt 14/46 (+); 23 nt after Saci_0943's stop
+  + 755,481  1[0] 0[0] 2[0]         total 3     GGGCCUGCGUGAAAUGUCCUcguguu  hairpin nt 18/46 (+); 27 nt after Saci_0943's stop
+  + 755,482  2[0] 0[0] 2[0]         total 4     GGCCUGCGUGAAAUGUCCUCguguuc  hairpin nt 19/46 (+); 28 nt after Saci_0943's stop
+  + 755,483  4[2] 0[0] 2[0]         total 8     GCCUGCGUGAAAUGUCCUCGuguucc  hairpin nt 20/46 (+); 29 nt after Saci_0943's stop
+  + 755,484  9[0] 2[0] 4[0]         total 15    CCUGCGUGAAAUGUCCUCGUguuccg  hairpin nt 21/46 (+); 30 nt after Saci_0943's stop
+  + 755,486  1[0] 1[0] 0[0]         total 2     UGCGUGAAAUGUCCUCGUGUuccgag  hairpin nt 23/46 (+); 32 nt after Saci_0943's stop
+  + 755,487  2[0] 0[0] 0[0]         total 2     GCGUGAAAUGUCCUCGUGUUccgagg  hairpin nt 24/46 (+); 33 nt after Saci_0943's stop
+  + 755,488  1[0] 0[0] 1[0]         total 2     CGUGAAAUGUCCUCGUGUUCcgaggg  hairpin nt 25/46 (+); 34 nt after Saci_0943's stop
+  + 755,489  5[0] 0[0] 0[0]         total 5     GUGAAAUGUCCUCGUGUUCCgagggc  hairpin nt 26/46 (+); 35 nt after Saci_0943's stop
+  + 755,490  1[0] 1[0] 0[0]         total 2     UGAAAUGUCCUCGUGUUCCGagggcu  hairpin nt 27/46 (+); 36 nt after Saci_0943's stop
+  + 755,492  0[0] 0[0] 2[0]         total 2     AAAUGUCCUCGUGUUCCGAGggcuua  hairpin nt 29/46 (+); 38 nt after Saci_0943's stop
+  + 755,496  1[0] 0[0] 2[0]         total 3     GUCCUCGUGUUCCGAGGGCUuaugag  hairpin nt 33/46 (+); 42 nt after Saci_0943's stop
+  + 755,497  3[0] 0[0] 0[0]         total 3     UCCUCGUGUUCCGAGGGCUUaugagc  hairpin nt 34/46 (+); 43 nt after Saci_0943's stop
+  + 755,498  2[0] 0[0] 1[0]         total 3     CCUCGUGUUCCGAGGGCUUAugagcg  hairpin nt 35/46 (+); 44 nt after Saci_0943's stop
+  + 755,503  1[0] 0[0] 1[0]         total 2     UGUUCCGAGGGCUUAUGAGCgcagga  hairpin nt 40/46 (+); 49 nt after Saci_0943's stop
+  + 755,505  2[0] 0[0] 0[0]         total 2     UUCCGAGGGCUUAUGAGCGCaggagg  hairpin nt 42/46 (+); 51 nt after Saci_0943's stop
+  + 755,506  1[1] 0[0] 0[0]         total 2     UCCGAGGGCUUAUGAGCGCAggaggg  hairpin nt 43/46 (+); 52 nt after Saci_0943's stop
+  + 755,509  3[1] 3[5] 2[0]         total 14    GAGGGCUUAUGAGCGCAGGAgggucc  hairpin nt 46/46 (+); 55 nt after Saci_0943's stop
+  + 755,510  11[3] 12[0] 6[1]       total 33    AGGGCUUAUGAGCGCAGGAGgguccu  56 nt after Saci_0943's stop
+  + 755,511  36[4] 37[1] 24[0]      total 102   GGGCUUAUGAGCGCAGGAGGguccua  57 nt after Saci_0943's stop
+  + 755,512  33[3] 31[1] 28[2]      total 98    GGCUUAUGAGCGCAGGAGGGuccuaa  58 nt after Saci_0943's stop
+  + 755,513  30[6] 28[0] 17[2]      total 83    GCUUAUGAGCGCAGGAGGGUccuaau  59 nt after Saci_0943's stop
+  + 755,514  51[4] 28[0] 27[1]      total 111   CUUAUGAGCGCAGGAGGGUCcuaauu  60 nt after Saci_0943's stop
+  + 755,515  273[9] 130[6] 121[2]   total 541   UUAUGAGCGCAGGAGGGUCCuaauuu  61 nt after Saci_0943's stop
+  + 755,516  533[15] 227[8] 221[9]  total 1013  UAUGAGCGCAGGAGGGUCCUaauuuu  62 nt after Saci_0943's stop
+  + 755,517  301[8] 146[6] 149[9]   total 619   AUGAGCGCAGGAGGGUCCUAauuuua  63 nt after Saci_0943's stop
+  + 755,518  132[8] 45[3] 73[4]     total 265   UGAGCGCAGGAGGGUCCUAAuuuuag  64 nt after Saci_0943's stop
+  + 755,519  416[9] 155[5] 202[4]   total 791   GAGCGCAGGAGGGUCCUAAUuuuagg  U-run nt 1/4 (+); 65 nt after Saci_0943's stop
+  + 755,520  495[10] 186[6] 251[5]  total 953   AGCGCAGGAGGGUCCUAAUUuuagga  U-run nt 2/4 (+); 66 nt after Saci_0943's stop
+  + 755,521  359[10] 111[8] 124[2]  total 614   GCGCAGGAGGGUCCUAAUUUuaggaa  U-run nt 3/4 (+); 67 nt after Saci_0943's stop
+  + 755,522  277[8] 73[4] 103[3]    total 468   CGCAGGAGGGUCCUAAUUUUaggaaa  U-run nt 4/4 (+); 68 nt after Saci_0943's stop
+  + 755,523  37[8] 12[3] 24[2]      total 86    GCAGGAGGGUCCUAAUUUUAggaaaa  69 nt after Saci_0943's stop
+  + 755,524  19[2] 6[2] 19[1]       total 49    CAGGAGGGUCCUAAUUUUAGgaaaaa  70 nt after Saci_0943's stop
+  + 755,525  33[3] 11[1] 30[0]      total 78    AGGAGGGUCCUAAUUUUAGGaaaaau  71 nt after Saci_0943's stop
+  + 755,526  37[4] 15[4] 38[6]      total 104   GGAGGGUCCUAAUUUUAGGAaaaauu  72 nt after Saci_0943's stop
+  + 755,527  26[4] 7[3] 16[4]       total 60    GAGGGUCCUAAUUUUAGGAAaaauuu  73 nt after Saci_0943's stop
+  + 755,528  22[6] 7[2] 7[2]        total 46    AGGGUCCUAAUUUUAGGAAAaauuug  74 nt after Saci_0943's stop
+  + 755,529  31[5] 7[2] 6[0]        total 51    GGGUCCUAAUUUUAGGAAAAauuuga  75 nt after Saci_0943's stop
+  + 755,530  16[9] 6[4] 5[1]        total 41    GGUCCUAAUUUUAGGAAAAAuuugau  76 nt after Saci_0943's stop
+  + 755,531  26[3] 7[0] 9[1]        total 46    GUCCUAAUUUUAGGAAAAAUuugauu  77 nt after Saci_0943's stop
+  + 755,532  29[3] 4[0] 5[0]        total 41    UCCUAAUUUUAGGAAAAAUUugauua  78 nt after Saci_0943's stop
+  + 755,533  5[0] 3[0] 7[0]         total 15    CCUAAUUUUAGGAAAAAUUUgauuau  79 nt after Saci_0943's stop
+  + 755,534  3[0] 2[0] 0[0]         total 5     CUAAUUUUAGGAAAAAUUUGauuauu  80 nt after Saci_0943's stop
+  + 755,535  5[1] 1[0] 0[1]         total 8     UAAUUUUAGGAAAAAUUUGAuuauua  81 nt after Saci_0943's stop
+  + 755,536  6[1] 1[0] 0[0]         total 8     AAUUUUAGGAAAAAUUUGAUuauuau  82 nt after Saci_0943's stop
+  + 755,537  4[0] 2[0] 3[0]         total 9     AUUUUAGGAAAAAUUUGAUUauuaua  83 nt after Saci_0943's stop
+  + 755,538  4[0] 0[0] 2[1]         total 7     UUUUAGGAAAAAUUUGAUUAuuauaa  84 nt after Saci_0943's stop
+  + 755,539  2[0] 0[0] 0[1]         total 3     UUUAGGAAAAAUUUGAUUAUuauaau  85 nt after Saci_0943's stop
+  + 755,540  4[0] 0[0] 0[0]         total 4     UUAGGAAAAAUUUGAUUAUUauaaua  86 nt after Saci_0943's stop
+  + 755,541  1[0] 1[0] 0[0]         total 2     UAGGAAAAAUUUGAUUAUUAuaauaa  87 nt after Saci_0943's stop
+  + 755,542  4[0] 1[0] 0[0]         total 5     AGGAAAAAUUUGAUUAUUAUaauaau  88 nt after Saci_0943's stop
+  + 755,543  2[0] 0[0] 3[1]         total 6     GGAAAAAUUUGAUUAUUAUAauaaug  89 nt after Saci_0943's stop
+  + 755,544  0[0] 0[0] 2[0]         total 2     GAAAAAUUUGAUUAUUAUAAuaauga  90 nt after Saci_0943's stop
+  + 755,545  2[0] 0[0] 2[0]         total 4     AAAAAUUUGAUUAUUAUAAUaaugau  91 nt after Saci_0943's stop
+  + 755,547  0[0] 1[0] 1[0]         total 2     AAAUUUGAUUAUUAUAAUAAugaugu  93 nt after Saci_0943's stop
+  + 755,550  1[0] 0[0] 1[1]         total 3     UUUGAUUAUUAUAAUAAUGAuguuac  96 nt after Saci_0943's stop
+  + 755,551  3[0] 1[0] 1[0]         total 5     UUGAUUAUUAUAAUAAUGAUguuaca  97 nt after Saci_0943's stop
+  + 755,552  3[0] 0[0] 2[0]         total 5     UGAUUAUUAUAAUAAUGAUGuuacag  98 nt after Saci_0943's stop
+  + 755,554  1[0] 0[0] 1[0]         total 2     AUUAUUAUAAUAAUGAUGUUacaggg  100 nt after Saci_0943's stop
+  + 755,555  3[0] 0[0] 1[0]         total 4     UUAUUAUAAUAAUGAUGUUAcaggga  101 nt after Saci_0943's stop
+  + 755,556  1[0] 1[0] 1[0]         total 3     UAUUAUAAUAAUGAUGUUACagggac  102 nt after Saci_0943's stop
+  + 755,557  1[0] 1[0] 3[0]         total 5     AUUAUAAUAAUGAUGUUACAgggacg  103 nt after Saci_0943's stop
+  + 755,558  3[0] 2[0] 4[0]         total 9     UUAUAAUAAUGAUGUUACAGggacga  104 nt after Saci_0943's stop
+  + 755,560  2[0] 1[0] 0[0]         total 3     AUAAUAAUGAUGUUACAGGGacgaac  106 nt after Saci_0943's stop
+  + 755,561  0[0] 2[0] 0[0]         total 2     UAAUAAUGAUGUUACAGGGAcgaacu  107 nt after Saci_0943's stop
+  + 755,562  1[1] 1[0] 1[0]         total 4     AAUAAUGAUGUUACAGGGACgaacug  108 nt after Saci_0943's stop
+  + 755,563  1[0] 0[0] 2[0]         total 3     AUAAUGAUGUUACAGGGACGaacuga  109 nt after Saci_0943's stop
+  + 755,564  1[1] 1[0] 1[0]         total 4     UAAUGAUGUUACAGGGACGAacugaa  110 nt after Saci_0943's stop
+  + 755,565  1[0] 1[0] 0[0]         total 2     AAUGAUGUUACAGGGACGAAcugaaa  111 nt after Saci_0943's stop
+  + 755,566  4[0] 1[0] 3[0]         total 8     AUGAUGUUACAGGGACGAACugaaaa  112 nt after Saci_0943's stop
+  + 755,567  1[0] 0[0] 1[0]         total 2     UGAUGUUACAGGGACGAACUgaaaaa  113 nt after Saci_0943's stop
+  + 755,568  3[0] 0[0] 1[0]         total 4     GAUGUUACAGGGACGAACUGaaaaac  114 nt after Saci_0943's stop
+  + 755,569  5[0] 0[0] 4[0]         total 9     AUGUUACAGGGACGAACUGAaaaacu  115 nt after Saci_0943's stop
+  + 755,570  4[0] 2[1] 0[0]         total 7     UGUUACAGGGACGAACUGAAaaacua  116 nt after Saci_0943's stop
+  + 755,571  2[0] 1[0] 1[0]         total 4     GUUACAGGGACGAACUGAAAaacuau  117 nt after Saci_0943's stop
+  + 755,572  6[1] 1[1] 2[2]         total 13    UUACAGGGACGAACUGAAAAacuaua  118 nt after Saci_0943's stop
+  + 755,573  15[0] 5[1] 3[0]        total 24    UACAGGGACGAACUGAAAAAcuauau  119 nt after Saci_0943's stop
+  + 755,574  17[1] 15[0] 11[1]      total 45    ACAGGGACGAACUGAAAAACuauauu  120 nt after Saci_0943's stop
+  + 755,575  18[0] 6[0] 4[0]        total 28    CAGGGACGAACUGAAAAACUauauua  121 nt after Saci_0943's stop
+  + 755,576  3[0] 1[0] 1[0]         total 5     AGGGACGAACUGAAAAACUAuauuau  122 nt after Saci_0943's stop
+  + 755,577  4[0] 2[0] 1[1]         total 8     GGGACGAACUGAAAAACUAUauuaug  123 nt after Saci_0943's stop
+  + 755,578  4[0] 1[0] 2[0]         total 7     GGACGAACUGAAAAACUAUAuuauga  124 nt after Saci_0943's stop
+  + 755,579  6[0] 1[0] 0[0]         total 7     GACGAACUGAAAAACUAUAUuaugau  125 nt after Saci_0943's stop
+  + 755,580  9[0] 4[0] 1[0]         total 14    ACGAACUGAAAAACUAUAUUaugaug  126 nt after Saci_0943's stop
+  + 755,581  2[1] 1[0] 2[0]         total 6     CGAACUGAAAAACUAUAUUAugauga  127 nt after Saci_0943's stop
+  + 755,582  7[0] 2[0] 1[0]         total 10    GAACUGAAAAACUAUAUUAUgaugac  128 nt after Saci_0943's stop
+  + 755,583  7[0] 3[0] 3[0]         total 13    AACUGAAAAACUAUAUUAUGaugacu  129 nt after Saci_0943's stop
+  + 755,584  2[0] 0[0] 0[0]         total 2     ACUGAAAAACUAUAUUAUGAugacuu  130 nt after Saci_0943's stop
+  + 755,585  3[2] 2[0] 2[0]         total 9     CUGAAAAACUAUAUUAUGAUgacuug  131 nt after Saci_0943's stop
+  + 755,586  5[1] 1[0] 1[1]         total 9     UGAAAAACUAUAUUAUGAUGacuuga  132 nt after Saci_0943's stop
+  + 755,587  2[4] 1[0] 2[2]         total 11    GAAAAACUAUAUUAUGAUGAcuugau  133 nt after Saci_0943's stop
+  + 755,588  19[3] 2[0] 5[0]        total 29    AAAAACUAUAUUAUGAUGACuugauu  134 nt after Saci_0943's stop
+  + 755,589  20[3] 5[3] 12[0]       total 43    AAAACUAUAUUAUGAUGACUugauuc  135 nt after Saci_0943's stop
+  + 755,590  67[5] 24[0] 41[3]      total 140   AAACUAUAUUAUGAUGACUUgauucc  136 nt after Saci_0943's stop
+  + 755,591  82[2] 31[0] 46[1]      total 162   AACUAUAUUAUGAUGACUUGauuccu  137 nt after Saci_0943's stop
+  + 755,592  11[2] 8[0] 6[1]        total 28    ACUAUAUUAUGAUGACUUGAuuccuc  138 nt after Saci_0943's stop
+  + 755,593  9[1] 2[0] 8[0]         total 20    CUAUAUUAUGAUGACUUGAUuccucg  139 nt after Saci_0943's stop
+  + 755,594  16[1] 5[1] 10[1]       total 34    UAUAUUAUGAUGACUUGAUUccucgu  140 nt after Saci_0943's stop
+  + 755,595  23[0] 8[0] 5[0]        total 36    AUAUUAUGAUGACUUGAUUCcucgua  141 nt after Saci_0943's stop
+  + 755,596  12[2] 11[4] 3[2]       total 34    UAUUAUGAUGACUUGAUUCCucguac  142 nt after Saci_0943's stop
+  + 755,597  37[2] 7[1] 6[0]        total 53    AUUAUGAUGACUUGAUUCCUcguacu  143 nt after Saci_0943's stop
+  + 755,598  56[6] 19[1] 15[0]      total 97    UUAUGAUGACUUGAUUCCUCguacug  144 nt after Saci_0943's stop
+  + 755,599  46[1] 20[1] 23[4]      total 95    UAUGAUGACUUGAUUCCUCGuacuga  145 nt after Saci_0943's stop
+  + 755,600  42[2] 10[0] 19[2]      total 75    AUGAUGACUUGAUUCCUCGUacugaa  146 nt after Saci_0943's stop
+  + 755,601  27[1] 13[1] 9[0]       total 51    UGAUGACUUGAUUCCUCGUAcugaau  147 nt after Saci_0943's stop
+  + 755,602  34[2] 20[4] 15[0]      total 75    GAUGACUUGAUUCCUCGUACugaauu  148 nt after Saci_0943's stop
+  + 755,603  139[9] 45[5] 66[2]     total 266   AUGACUUGAUUCCUCGUACUgaauua  149 nt after Saci_0943's stop
+  + 755,604  75[3] 33[3] 34[4]      total 152   UGACUUGAUUCCUCGUACUGaauuac  150 nt after Saci_0943's stop
+  + 755,605  94[17] 58[17] 132[19]  total 337   GACUUGAUUCCUCGUACUGAauuaca  151 nt after Saci_0943's stop
+  + 755,606  194[14] 103[13] 207[12] total 543   ACUUGAUUCCUCGUACUGAAuuacau  152 nt after Saci_0943's stop
+  + 755,607  367[11] 211[11] 393[18] total 1011  CUUGAUUCCUCGUACUGAAUuacaua  Saci_0944 (Lrp/AsnC) nt 228/228 (-); 153 nt after Saci_0943's stop
+  + 755,608  489[23] 268[23] 631[49] total 1483  UUGAUUCCUCGUACUGAAUUacauaa  Saci_0944 (Lrp/AsnC) nt 227/228 (-); 154 nt after Saci_0943's stop
+  + 755,609  368[32] 192[6] 488[22] total 1108  UGAUUCCUCGUACUGAAUUAcauaac  Saci_0944 (Lrp/AsnC) nt 226/228 (-); 155 nt after Saci_0943's stop
+  + 755,610  794[26] 501[14] 1342[30] total 2707  GAUUCCUCGUACUGAAUUACauaacg  Saci_0944 (Lrp/AsnC) nt 225/228 (-); 156 nt after Saci_0943's stop
+  + 755,611  223[17] 170[12] 175[16] total 613   AUUCCUCGUACUGAAUUACAuaacga  Saci_0944 (Lrp/AsnC) nt 224/228 (-); 157 nt after Saci_0943's stop
+  + 755,612  83[6] 31[1] 58[1]      total 180   UUCCUCGUACUGAAUUACAUaacgau  Saci_0944 (Lrp/AsnC) nt 223/228 (-); 158 nt after Saci_0943's stop
+  + 755,613  20[2] 9[4] 13[2]       total 50    UCCUCGUACUGAAUUACAUAacgauu  Saci_0944 (Lrp/AsnC) nt 222/228 (-); 159 nt after Saci_0943's stop
+  + 755,614  17[2] 7[2] 17[3]       total 48    CCUCGUACUGAAUUACAUAAcgauua  Saci_0944 (Lrp/AsnC) nt 221/228 (-); 160 nt after Saci_0943's stop
+  + 755,615  24[4] 10[2] 15[1]      total 56    CUCGUACUGAAUUACAUAACgauuaa  Saci_0944 (Lrp/AsnC) nt 220/228 (-); 161 nt after Saci_0943's stop
+  + 755,616  48[1] 45[0] 64[2]      total 160   UCGUACUGAAUUACAUAACGauuaaa  Saci_0944 (Lrp/AsnC) nt 219/228 (-); 162 nt after Saci_0943's stop
+  + 755,617  5[3] 5[2] 17[1]        total 33    CGUACUGAAUUACAUAACGAuuaaag  Saci_0944 (Lrp/AsnC) nt 218/228 (-); 163 nt after Saci_0943's stop
+  + 755,618  14[2] 4[0] 7[0]        total 27    GUACUGAAUUACAUAACGAUuaaagu  Saci_0944 (Lrp/AsnC) nt 217/228 (-); 164 nt after Saci_0943's stop
+  + 755,619  16[1] 4[0] 11[0]       total 32    UACUGAAUUACAUAACGAUUaaaguu  Saci_0944 (Lrp/AsnC) nt 216/228 (-); 165 nt after Saci_0943's stop
+  + 755,620  12[1] 3[1] 20[4]       total 41    ACUGAAUUACAUAACGAUUAaaguua  Saci_0944 (Lrp/AsnC) nt 215/228 (-); 166 nt after Saci_0943's stop
+  + 755,621  12[0] 5[0] 17[1]       total 35    CUGAAUUACAUAACGAUUAAaguuac  Saci_0944 (Lrp/AsnC) nt 214/228 (-); 167 nt after Saci_0943's stop
+  + 755,622  5[2] 5[0] 14[1]        total 27    UGAAUUACAUAACGAUUAAAguuacg  Saci_0944 (Lrp/AsnC) nt 213/228 (-); 168 nt after Saci_0943's stop
+  + 755,623  2[0] 2[0] 2[0]         total 6     GAAUUACAUAACGAUUAAAGuuacgg  Saci_0944 (Lrp/AsnC) nt 212/228 (-); 169 nt after Saci_0943's stop
+  + 755,624  1[1] 3[0] 1[0]         total 6     AAUUACAUAACGAUUAAAGUuacggu  Saci_0944 (Lrp/AsnC) nt 211/228 (-); 170 nt after Saci_0943's stop
+  + 755,625  6[0] 2[0] 2[0]         total 10    AUUACAUAACGAUUAAAGUUacgguu  Saci_0944 (Lrp/AsnC) nt 210/228 (-); 171 nt after Saci_0943's stop
+  + 755,626  2[0] 0[0] 1[0]         total 3     UUACAUAACGAUUAAAGUUAcgguuc  Saci_0944 (Lrp/AsnC) nt 209/228 (-); 172 nt after Saci_0943's stop
+  + 755,627  2[0] 1[0] 1[0]         total 4     UACAUAACGAUUAAAGUUACgguucu  Saci_0944 (Lrp/AsnC) nt 208/228 (-); 173 nt after Saci_0943's stop
+  + 755,628  1[0] 1[1] 3[0]         total 6     ACAUAACGAUUAAAGUUACGguucuc  Saci_0944 (Lrp/AsnC) nt 207/228 (-); 174 nt after Saci_0943's stop
+  + 755,630  1[0] 0[0] 1[0]         total 2     AUAACGAUUAAAGUUACGGUucucaa  Saci_0944 (Lrp/AsnC) nt 205/228 (-); 176 nt after Saci_0943's stop
+  + 755,631  0[0] 1[0] 1[1]         total 3     UAACGAUUAAAGUUACGGUUcucaaa  Saci_0944 (Lrp/AsnC) nt 204/228 (-); 177 nt after Saci_0943's stop
+  + 755,632  2[0] 0[0] 0[0]         total 2     AACGAUUAAAGUUACGGUUCucaaaa  Saci_0944 (Lrp/AsnC) nt 203/228 (-); 178 nt after Saci_0943's stop
+  + 755,633  4[0] 4[2] 6[0]         total 16    ACGAUUAAAGUUACGGUUCUcaaaau  Saci_0944 (Lrp/AsnC) nt 202/228 (-); 179 nt after Saci_0943's stop
+  + 755,634  1[0] 0[0] 2[1]         total 4     CGAUUAAAGUUACGGUUCUCaaaaua  Saci_0944 (Lrp/AsnC) nt 201/228 (-); 180 nt after Saci_0943's stop
+  + 755,635  2[0] 0[0] 2[0]         total 4     GAUUAAAGUUACGGUUCUCAaaauag  Saci_0944 (Lrp/AsnC) nt 200/228 (-); 181 nt after Saci_0943's stop
+  + 755,636  2[0] 0[0] 0[0]         total 2     AUUAAAGUUACGGUUCUCAAaauaga  Saci_0944 (Lrp/AsnC) nt 199/228 (-); 182 nt after Saci_0943's stop
+  + 755,637  2[0] 2[0] 1[0]         total 5     UUAAAGUUACGGUUCUCAAAauagag  Saci_0944 (Lrp/AsnC) nt 198/228 (-); 183 nt after Saci_0943's stop
+  + 755,638  3[0] 1[0] 2[0]         total 6     UAAAGUUACGGUUCUCAAAAuagagg  Saci_0944 (Lrp/AsnC) nt 197/228 (-); 184 nt after Saci_0943's stop
+  + 755,639  2[0] 3[0] 2[0]         total 7     AAAGUUACGGUUCUCAAAAUagaggu  Saci_0944 (Lrp/AsnC) nt 196/228 (-); 185 nt after Saci_0943's stop
+  + 755,640  1[1] 0[0] 2[0]         total 4     AAGUUACGGUUCUCAAAAUAgaggua  Saci_0944 (Lrp/AsnC) nt 195/228 (-); 186 nt after Saci_0943's stop
+  + 755,641  2[0] 1[0] 3[0]         total 6     AGUUACGGUUCUCAAAAUAGagguau  Saci_0944 (Lrp/AsnC) nt 194/228 (-); 187 nt after Saci_0943's stop
+  + 755,642  0[0] 2[0] 3[1]         total 6     GUUACGGUUCUCAAAAUAGAgguauu  Saci_0944 (Lrp/AsnC) nt 193/228 (-); 188 nt after Saci_0943's stop
+  + 755,644  1[0] 0[1] 1[0]         total 3     UACGGUUCUCAAAAUAGAGGuauucc  Saci_0944 (Lrp/AsnC) nt 191/228 (-); 190 nt after Saci_0943's stop
+  + 755,646  1[0] 0[0] 2[1]         total 4     CGGUUCUCAAAAUAGAGGUAuuccuu  Saci_0944 (Lrp/AsnC) nt 189/228 (-); 192 nt after Saci_0943's stop
+  + 755,647  0[0] 0[0] 2[0]         total 2     GGUUCUCAAAAUAGAGGUAUuccuuc  Saci_0944 (Lrp/AsnC) nt 188/228 (-); 193 nt after Saci_0943's stop
+  + 755,649  0[0] 0[0] 1[1]         total 2     UUCUCAAAAUAGAGGUAUUCcuucuu  Saci_0944 (Lrp/AsnC) nt 186/228 (-); 195 nt after Saci_0943's stop
+  + 755,650  3[0] 1[0] 0[0]         total 4     UCUCAAAAUAGAGGUAUUCCuucuua  Saci_0944 (Lrp/AsnC) nt 185/228 (-); 196 nt after Saci_0943's stop
+  + 755,651  5[2] 2[1] 5[0]         total 15    CUCAAAAUAGAGGUAUUCCUucuuac  Saci_0944 (Lrp/AsnC) nt 184/228 (-); 197 nt after Saci_0943's stop
+  + 755,652  1[0] 1[0] 1[0]         total 3     UCAAAAUAGAGGUAUUCCUUcuuacc  Saci_0944 (Lrp/AsnC) nt 183/228 (-); 198 nt after Saci_0943's stop
+  + 755,654  4[0] 0[0] 3[0]         total 7     AAAAUAGAGGUAUUCCUUCUuaccug  Saci_0944 (Lrp/AsnC) nt 181/228 (-); 200 nt after Saci_0943's stop
+  + 755,657  2[0] 0[0] 2[1]         total 5     AUAGAGGUAUUCCUUCUUACcugaaa  Saci_0944 (Lrp/AsnC) nt 178/228 (-); 203 nt after Saci_0943's stop
+  + 755,658  1[0] 3[0] 3[0]         total 7     UAGAGGUAUUCCUUCUUACCugaaau  Saci_0944 (Lrp/AsnC) nt 177/228 (-); 204 nt after Saci_0943's stop
+  + 755,659  6[0] 2[0] 4[0]         total 12    AGAGGUAUUCCUUCUUACCUgaaaua  Saci_0944 (Lrp/AsnC) nt 176/228 (-); 205 nt after Saci_0943's stop
+  + 755,660  3[0] 1[0] 1[0]         total 5     GAGGUAUUCCUUCUUACCUGaaauau  Saci_0944 (Lrp/AsnC) nt 175/228 (-); 206 nt after Saci_0943's stop
+  + 755,661  1[0] 1[0] 0[0]         total 2     AGGUAUUCCUUCUUACCUGAaauauu  Saci_0944 (Lrp/AsnC) nt 174/228 (-); 207 nt after Saci_0943's stop
+  + 755,662  1[0] 0[0] 1[0]         total 2     GGUAUUCCUUCUUACCUGAAauauua  Saci_0944 (Lrp/AsnC) nt 173/228 (-); 208 nt after Saci_0943's stop
+  + 755,663  2[0] 0[0] 2[0]         total 4     GUAUUCCUUCUUACCUGAAAuauuac  Saci_0944 (Lrp/AsnC) nt 172/228 (-); 209 nt after Saci_0943's stop
+  + 755,664  1[0] 1[0] 1[0]         total 3     UAUUCCUUCUUACCUGAAAUauuacu  Saci_0944 (Lrp/AsnC) nt 171/228 (-); 210 nt after Saci_0943's stop
+  + 755,665  1[0] 0[0] 2[0]         total 3     AUUCCUUCUUACCUGAAAUAuuacuu  Saci_0944 (Lrp/AsnC) nt 170/228 (-); 211 nt after Saci_0943's stop
+  + 755,666  1[0] 0[0] 1[1]         total 3     UUCCUUCUUACCUGAAAUAUuacuuu  Saci_0944 (Lrp/AsnC) nt 169/228 (-); 212 nt after Saci_0943's stop
+  + 755,667  4[1] 3[1] 6[0]         total 15    UCCUUCUUACCUGAAAUAUUacuuua  Saci_0944 (Lrp/AsnC) nt 168/228 (-); 213 nt after Saci_0943's stop
+  + 755,669  5[0] 1[2] 1[0]         total 9     CUUCUUACCUGAAAUAUUACuuuauu  Saci_0944 (Lrp/AsnC) nt 166/228 (-); 215 nt after Saci_0943's stop
+  + 755,670  2[0] 3[0] 2[0]         total 7     UUCUUACCUGAAAUAUUACUuuauuu  Saci_0944 (Lrp/AsnC) nt 165/228 (-); 216 nt after Saci_0943's stop
+  + 755,671  5[1] 0[0] 2[1]         total 9     UCUUACCUGAAAUAUUACUUuauuua  Saci_0944 (Lrp/AsnC) nt 164/228 (-); 217 nt after Saci_0943's stop
+  + 755,672  1[0] 1[0] 0[0]         total 2     CUUACCUGAAAUAUUACUUUauuuaa  Saci_0944 (Lrp/AsnC) nt 163/228 (-); 218 nt after Saci_0943's stop
+  + 755,673  1[0] 2[0] 1[0]         total 4     UUACCUGAAAUAUUACUUUAuuuaau  Saci_0944 (Lrp/AsnC) nt 162/228 (-); 219 nt after Saci_0943's stop
+  + 755,674  0[0] 0[0] 2[0]         total 2     UACCUGAAAUAUUACUUUAUuuaauu  Saci_0944 (Lrp/AsnC) nt 161/228 (-); 220 nt after Saci_0943's stop
+  + 755,675  2[0] 1[0] 2[0]         total 5     ACCUGAAAUAUUACUUUAUUuaauuc  Saci_0944 (Lrp/AsnC) nt 160/228 (-); 221 nt after Saci_0943's stop
+  + 755,676  13[0] 7[0] 10[0]       total 30    CCUGAAAUAUUACUUUAUUUaauuca  Saci_0944 (Lrp/AsnC) nt 159/228 (-); 222 nt after Saci_0943's stop
+  + 755,677  0[0] 0[1] 1[0]         total 2     CUGAAAUAUUACUUUAUUUAauucau  Saci_0944 (Lrp/AsnC) nt 158/228 (-); 223 nt after Saci_0943's stop
+  + 755,678  1[2] 1[0] 1[0]         total 5     UGAAAUAUUACUUUAUUUAAuucauc  Saci_0944 (Lrp/AsnC) nt 157/228 (-); 224 nt after Saci_0943's stop
+  + 755,679  3[0] 1[0] 3[1]         total 8     GAAAUAUUACUUUAUUUAAUucaucu  Saci_0944 (Lrp/AsnC) nt 156/228 (-); 225 nt after Saci_0943's stop
+  + 755,680  1[1] 2[0] 1[0]         total 5     AAAUAUUACUUUAUUUAAUUcaucua  Saci_0944 (Lrp/AsnC) nt 155/228 (-); 226 nt after Saci_0943's stop
+  + 755,681  2[0] 1[0] 2[0]         total 5     AAUAUUACUUUAUUUAAUUCaucuag  Saci_0944 (Lrp/AsnC) nt 154/228 (-); 227 nt after Saci_0943's stop
+  + 755,682  2[0] 0[0] 0[1]         total 3     AUAUUACUUUAUUUAAUUCAucuaga  Saci_0944 (Lrp/AsnC) nt 153/228 (-); 228 nt after Saci_0943's stop
+  + 755,683  2[0] 1[0] 0[0]         total 3     UAUUACUUUAUUUAAUUCAUcuagau  Saci_0944 (Lrp/AsnC) nt 152/228 (-); 229 nt after Saci_0943's stop
+  + 755,684  2[0] 1[0] 1[0]         total 4     AUUACUUUAUUUAAUUCAUCuagauu  Saci_0944 (Lrp/AsnC) nt 151/228 (-); 230 nt after Saci_0943's stop
+  + 755,685  3[0] 0[0] 1[0]         total 4     UUACUUUAUUUAAUUCAUCUagauua  Saci_0944 (Lrp/AsnC) nt 150/228 (-); 231 nt after Saci_0943's stop
+  + 755,686  1[0] 0[0] 2[1]         total 4     UACUUUAUUUAAUUCAUCUAgauuau  Saci_0944 (Lrp/AsnC) nt 149/228 (-); 232 nt after Saci_0943's stop
+  + 755,687  3[0] 1[0] 0[0]         total 4     ACUUUAUUUAAUUCAUCUAGauuauc  Saci_0944 (Lrp/AsnC) nt 148/228 (-); 233 nt after Saci_0943's stop
+  + 755,688  2[0] 0[0] 1[0]         total 3     CUUUAUUUAAUUCAUCUAGAuuaucu  Saci_0944 (Lrp/AsnC) nt 147/228 (-); 234 nt after Saci_0943's stop
+  + 755,689  1[0] 1[0] 4[0]         total 6     UUUAUUUAAUUCAUCUAGAUuaucug  Saci_0944 (Lrp/AsnC) nt 146/228 (-); 235 nt after Saci_0943's stop
+  + 755,690  0[0] 2[0] 2[0]         total 4     UUAUUUAAUUCAUCUAGAUUaucugc  Saci_0944 (Lrp/AsnC) nt 145/228 (-); 236 nt after Saci_0943's stop
+  + 755,691  5[0] 0[0] 2[0]         total 7     UAUUUAAUUCAUCUAGAUUAucugcu  Saci_0944 (Lrp/AsnC) nt 144/228 (-); 237 nt after Saci_0943's stop
+  + 755,692  4[0] 6[1] 2[0]         total 13    AUUUAAUUCAUCUAGAUUAUcugcua  Saci_0944 (Lrp/AsnC) nt 143/228 (-); 238 nt after Saci_0943's stop
+  + 755,693  2[0] 0[0] 1[0]         total 3     UUUAAUUCAUCUAGAUUAUCugcuac  Saci_0944 (Lrp/AsnC) nt 142/228 (-); 239 nt after Saci_0943's stop
+  + 755,694  1[0] 0[0] 3[0]         total 4     UUAAUUCAUCUAGAUUAUCUgcuacg  Saci_0944 (Lrp/AsnC) nt 141/228 (-); 240 nt after Saci_0943's stop
+  + 755,697  3[0] 0[0] 0[0]         total 3     AUUCAUCUAGAUUAUCUGCUacgauu  Saci_0944 (Lrp/AsnC) nt 138/228 (-); 243 nt after Saci_0943's stop
+  + 755,699  1[0] 1[0] 0[0]         total 2     UCAUCUAGAUUAUCUGCUACgauuuc  Saci_0944 (Lrp/AsnC) nt 136/228 (-); 245 nt after Saci_0943's stop
+  + 755,701  1[0] 0[0] 1[0]         total 2     AUCUAGAUUAUCUGCUACGAuuucag  Saci_0944 (Lrp/AsnC) nt 134/228 (-); 247 nt after Saci_0943's stop
+  + 755,703  2[0] 0[0] 1[0]         total 3     CUAGAUUAUCUGCUACGAUUucagca  Saci_0944 (Lrp/AsnC) nt 132/228 (-); 249 nt after Saci_0943's stop
+  + 755,712  2[0] 0[0] 1[0]         total 3     CUGCUACGAUUUCAGCAACUacauca  Saci_0944 (Lrp/AsnC) nt 123/228 (-); 258 nt after Saci_0943's stop
+  + 755,715  2[0] 1[0] 1[0]         total 4     CUACGAUUUCAGCAACUACAucauac  Saci_0944 (Lrp/AsnC) nt 120/228 (-); 261 nt after Saci_0943's stop
+  + 755,718  0[0] 0[0] 1[1]         total 2     CGAUUUCAGCAACUACAUCAuacucu  Saci_0944 (Lrp/AsnC) nt 117/228 (-); 264 nt after Saci_0943's stop
+  + 755,723  1[0] 0[0] 2[0]         total 3     UCAGCAACUACAUCAUACUCuccaua  Saci_0944 (Lrp/AsnC) nt 112/228 (-); 269 nt after Saci_0943's stop
+  + 755,726  1[0] 0[0] 0[1]         total 2     GCAACUACAUCAUACUCUCCauauac  Saci_0944 (Lrp/AsnC) nt 109/228 (-); 272 nt after Saci_0943's stop
+  + 755,727  2[0] 0[0] 0[0]         total 2     CAACUACAUCAUACUCUCCAuauacc  Saci_0944 (Lrp/AsnC) nt 108/228 (-); 273 nt after Saci_0943's stop
+  + 755,730  0[0] 0[0] 2[0]         total 2     CUACAUCAUACUCUCCAUAUaccggg  Saci_0944 (Lrp/AsnC) nt 105/228 (-); 276 nt after Saci_0943's stop
+  + 755,733  0[1] 0[0] 2[0]         total 3     CAUCAUACUCUCCAUAUACCggguuc  Saci_0944 (Lrp/AsnC) nt 102/228 (-); 279 nt after Saci_0943's stop
+  + 755,742  0[0] 0[0] 2[0]         total 2     CUCCAUAUACCGGGUUCGCUucuuuu  Saci_0944 (Lrp/AsnC) nt 93/228 (-); 288 nt after Saci_0943's stop
+  + 755,745  0[0] 1[0] 1[1]         total 3     CAUAUACCGGGUUCGCUUCUuuuacu  Saci_0944 (Lrp/AsnC) nt 90/228 (-); 291 nt after Saci_0943's stop
+  + 755,746  1[0] 0[0] 1[0]         total 2     AUAUACCGGGUUCGCUUCUUuuacuc  Saci_0944 (Lrp/AsnC) nt 89/228 (-); 292 nt after Saci_0943's stop
+  + 755,751  0[0] 1[0] 1[0]         total 2     CCGGGUUCGCUUCUUUUACUccguuu  Saci_0944 (Lrp/AsnC) nt 84/228 (-); 297 nt after Saci_0943's stop
+  + 755,753  1[0] 0[0] 1[0]         total 2     GGGUUCGCUUCUUUUACUCCguuuau  Saci_0944 (Lrp/AsnC) nt 82/228 (-); 299 nt after Saci_0943's stop
+  + 755,756  1[0] 0[0] 1[0]         total 2     UUCGCUUCUUUUACUCCGUUuauuuu  Saci_0944 (Lrp/AsnC) nt 79/228 (-); 302 nt after Saci_0943's stop
+  + 755,757  0[0] 0[0] 2[1]         total 3     UCGCUUCUUUUACUCCGUUUauuuuu  Saci_0944 (Lrp/AsnC) nt 78/228 (-); 303 nt after Saci_0943's stop
+  + 755,759  0[0] 0[0] 4[0]         total 4     GCUUCUUUUACUCCGUUUAUuuuucu  Saci_0944 (Lrp/AsnC) nt 76/228 (-); 305 nt after Saci_0943's stop
+  + 755,760  2[0] 1[0] 0[0]         total 3     CUUCUUUUACUCCGUUUAUUuuucuu  Saci_0944 (Lrp/AsnC) nt 75/228 (-); 306 nt after Saci_0943's stop
+  + 755,761  1[0] 1[0] 2[0]         total 4     UUCUUUUACUCCGUUUAUUUuucuua  Saci_0944 (Lrp/AsnC) nt 74/228 (-); 307 nt after Saci_0943's stop
+  + 755,763  2[0] 1[0] 2[1]         total 6     CUUUUACUCCGUUUAUUUUUcuuagu  Saci_0944 (Lrp/AsnC) nt 72/228 (-); 309 nt after Saci_0943's stop
+  + 755,764  2[1] 1[0] 0[0]         total 4     UUUUACUCCGUUUAUUUUUCuuaguu  Saci_0944 (Lrp/AsnC) nt 71/228 (-); 310 nt after Saci_0943's stop
+  + 755,765  4[0] 2[0] 4[0]         total 10    UUUACUCCGUUUAUUUUUCUuaguuc  Saci_0944 (Lrp/AsnC) nt 70/228 (-); 311 nt after Saci_0943's stop
+  + 755,766  2[0] 0[0] 1[0]         total 3     UUACUCCGUUUAUUUUUCUUaguuca  Saci_0944 (Lrp/AsnC) nt 69/228 (-); 312 nt after Saci_0943's stop
+  + 755,767  1[0] 0[0] 1[0]         total 2     UACUCCGUUUAUUUUUCUUAguucau  Saci_0944 (Lrp/AsnC) nt 68/228 (-); 313 nt after Saci_0943's stop
+  + 755,768  0[0] 0[0] 2[0]         total 2     ACUCCGUUUAUUUUUCUUAGuucauu  Saci_0944 (Lrp/AsnC) nt 67/228 (-); 314 nt after Saci_0943's stop
+  + 755,770  1[0] 0[0] 1[1]         total 3     UCCGUUUAUUUUUCUUAGUUcauuag  Saci_0944 (Lrp/AsnC) nt 65/228 (-); 316 nt after Saci_0943's stop
+  + 755,774  0[0] 2[0] 0[0]         total 2     UUUAUUUUUCUUAGUUCAUUagagac  Saci_0944 (Lrp/AsnC) nt 61/228 (-); 320 nt after Saci_0943's stop
+  + 755,775  0[0] 1[0] 3[0]         total 4     UUAUUUUUCUUAGUUCAUUAgagaca  Saci_0944 (Lrp/AsnC) nt 60/228 (-); 321 nt after Saci_0943's stop
+  + 755,780  1[0] 0[0] 1[0]         total 2     UUUCUUAGUUCAUUAGAGACauccac  Saci_0944 (Lrp/AsnC) nt 55/228 (-); 326 nt after Saci_0943's stop
+  + 755,781  0[0] 0[0] 3[1]         total 4     UUCUUAGUUCAUUAGAGACAuccacu  Saci_0944 (Lrp/AsnC) nt 54/228 (-); 327 nt after Saci_0943's stop
+  + 755,782  0[0] 1[0] 1[0]         total 2     UCUUAGUUCAUUAGAGACAUccacuu  Saci_0944 (Lrp/AsnC) nt 53/228 (-); 328 nt after Saci_0943's stop
+  + 755,783  0[0] 1[0] 1[1]         total 3     CUUAGUUCAUUAGAGACAUCcacuuc  Saci_0944 (Lrp/AsnC) nt 52/228 (-); 329 nt after Saci_0943's stop
+  + 755,794  1[0] 0[0] 1[0]         total 2     AGAGACAUCCACUUCUUUUCcaacag  Saci_0944 (Lrp/AsnC) nt 41/228 (-); 340 nt after Saci_0943's stop
+  + 755,795  0[0] 1[0] 1[0]         total 2     GAGACAUCCACUUCUUUUCCaacagc  Saci_0944 (Lrp/AsnC) nt 40/228 (-); 341 nt after Saci_0943's stop
+  + 755,797  0[0] 2[0] 0[0]         total 2     GACAUCCACUUCUUUUCCAAcagcgg  Saci_0944 (Lrp/AsnC) nt 38/228 (-); 343 nt after Saci_0943's stop
+  + 755,798  0[0] 0[0] 1[1]         total 2     ACAUCCACUUCUUUUCCAACagcggu  Saci_0944 (Lrp/AsnC) nt 37/228 (-); 344 nt after Saci_0943's stop
+  + 755,799  1[0] 2[0] 3[0]         total 6     CAUCCACUUCUUUUCCAACAgcgguu  Saci_0944 (Lrp/AsnC) nt 36/228 (-); 345 nt after Saci_0943's stop
+  + 755,800  0[0] 0[0] 3[0]         total 3     AUCCACUUCUUUUCCAACAGcgguua  Saci_0944 (Lrp/AsnC) nt 35/228 (-); 346 nt after Saci_0943's stop
+  + 755,801  0[0] 2[0] 1[1]         total 4     UCCACUUCUUUUCCAACAGCgguuac  Saci_0944 (Lrp/AsnC) nt 34/228 (-); 347 nt after Saci_0943's stop
+  + 755,802  0[0] 1[0] 1[0]         total 2     CCACUUCUUUUCCAACAGCGguuacg  Saci_0944 (Lrp/AsnC) nt 33/228 (-); 348 nt after Saci_0943's stop
+  + 755,803  0[0] 0[0] 2[0]         total 2     CACUUCUUUUCCAACAGCGGuuacga  Saci_0944 (Lrp/AsnC) nt 32/228 (-); 349 nt after Saci_0943's stop
+  + 755,804  2[0] 0[0] 2[0]         total 4     ACUUCUUUUCCAACAGCGGUuacgag  Saci_0944 (Lrp/AsnC) nt 31/228 (-); 350 nt after Saci_0943's stop
+  + 755,806  0[0] 0[0] 2[1]         total 3     UUCUUUUCCAACAGCGGUUAcgagaa  Saci_0944 (Lrp/AsnC) nt 29/228 (-); 352 nt after Saci_0943's stop
+  + 755,812  1[0] 1[0] 0[0]         total 2     UCCAACAGCGGUUACGAGAAgaacau  Saci_0944 (Lrp/AsnC) nt 23/228 (-); 358 nt after Saci_0943's stop
+  + 755,813  1[0] 0[0] 1[0]         total 2     CCAACAGCGGUUACGAGAAGaacaua  Saci_0944 (Lrp/AsnC) nt 22/228 (-); 359 nt after Saci_0943's stop
+  + 755,814  0[0] 0[0] 2[0]         total 2     CAACAGCGGUUACGAGAAGAacauac  Saci_0944 (Lrp/AsnC) nt 21/228 (-); 360 nt after Saci_0943's stop
+  + 755,817  0[0] 1[0] 2[0]         total 3     CAGCGGUUACGAGAAGAACAuacgcc  Saci_0944 (Lrp/AsnC) nt 18/228 (-); 363 nt after Saci_0943's stop
+  + 755,831  3[0] 0[0] 0[0]         total 3     AGAACAUACGCCUUUACUGGcauagu  Saci_0944 (Lrp/AsnC) nt 4/228 (-); 377 nt after Saci_0943's stop
+  + 755,834  0[0] 2[0] 0[0]         total 2     ACAUACGCCUUUACUGGCAUaguaua  Saci_0944 (Lrp/AsnC) nt 1/228 (-); 380 nt after Saci_0943's stop
+  + 755,835  0[1] 1[0] 1[0]         total 3     CAUACGCCUUUACUGGCAUAguauaa  381 nt after Saci_0943's stop
+  + 755,837  1[0] 1[0] 0[0]         total 2     UACGCCUUUACUGGCAUAGUauaauu  383 nt after Saci_0943's stop
+  + 755,840  0[0] 0[0] 1[1]         total 2     GCCUUUACUGGCAUAGUAUAauuuua  386 nt after Saci_0943's stop
+  + 755,841  0[0] 0[0] 1[1]         total 2     CCUUUACUGGCAUAGUAUAAuuuuau  387 nt after Saci_0943's stop
+  + 755,849  1[0] 0[0] 1[0]         total 2     GGCAUAGUAUAAUUUUAUAUcauaag  395 nt after Saci_0943's stop
+  + 755,856  0[0] 0[0] 2[0]         total 2     UAUAAUUUUAUAUCAUAAGAauauaa  -
+  + 755,858  0[0] 0[0] 3[0]         total 3     UAAUUUUAUAUCAUAAGAAUauaaaa  -
+  + 755,877  1[0] 1[0] 2[0]         total 4     UAUAAAAUCUUUUUUAUUUCaagaga  Saci_0945 (ABC permease) nt 1176/1182 (-)
+  + 755,879  1[0] 2[0] 0[0]         total 3     UAAAAUCUUUUUUAUUUCAAgagaag  Saci_0945 (ABC permease) nt 1174/1182 (-)
+  + 755,880  1[0] 1[0] 1[0]         total 3     AAAAUCUUUUUUAUUUCAAGagaagu  Saci_0945 (ABC permease) nt 1173/1182 (-)
+  + 755,884  0[0] 1[0] 1[0]         total 2     UCUUUUUUAUUUCAAGAGAAgucucu  Saci_0945 (ABC permease) nt 1169/1182 (-)
+  + 755,886  1[0] 1[0] 2[0]         total 4     UUUUUUAUUUCAAGAGAAGUcucucu  Saci_0945 (ABC permease) nt 1167/1182 (-)
+  + 755,889  0[0] 0[0] 2[0]         total 2     UUUAUUUCAAGAGAAGUCUCucugaa  Saci_0945 (ABC permease) nt 1164/1182 (-)
+  + 755,890  2[0] 0[0] 1[0]         total 3     UUAUUUCAAGAGAAGUCUCUcugaau  Saci_0945 (ABC permease) nt 1163/1182 (-)
+  - 754,801  0[0] 2[0] 1[0]         total 3     CUUUAAAGAUAAUUACAGUGuuuucu  14 nt after Saci_0942's stop
+  - 754,802  0[0] 1[0] 1[0]         total 2     ACUUUAAAGAUAAUUACAGUguuuuc  13 nt after Saci_0942's stop
+  - 754,804  3[0] 0[0] 1[1]         total 5     AAACUUUAAAGAUAAUUACAguguuu  11 nt after Saci_0942's stop
+  - 754,805  8[2] 7[1] 16[0]        total 34    CAAACUUUAAAGAUAAUUACaguguu  10 nt after Saci_0942's stop
+  - 754,808  1[0] 1[0] 1[0]         total 3     AGUCAAACUUUAAAGAUAAUuacagu  7 nt after Saci_0942's stop
+  - 754,812  0[0] 0[0] 2[0]         total 2     AAAAAGUCAAACUUUAAAGAuaauua  3 nt after Saci_0942's stop
+  - 754,813  5[0] 1[0] 1[0]         total 7     GAAAAAGUCAAACUUUAAAGauaauu  2 nt after Saci_0942's stop
+  - 754,819  1[0] 0[0] 1[0]         total 2     AGGGUAGAAAAAGUCAAACUuuaaag  Saci_0942 (aCcr1) nt 173/177 (-)
+  - 754,820  1[0] 1[0] 5[0]         total 7     CAGGGUAGAAAAAGUCAAACuuuaaa  Saci_0942 (aCcr1) nt 172/177 (-)
+  - 754,821  2[0] 0[0] 0[0]         total 2     CCAGGGUAGAAAAAGUCAAAcuuuaa  Saci_0942 (aCcr1) nt 171/177 (-)
+  - 754,824  0[0] 1[0] 2[0]         total 3     UUGCCAGGGUAGAAAAAGUCaaacuu  Saci_0942 (aCcr1) nt 168/177 (-)
+  - 754,825  5[1] 0[0] 1[0]         total 7     GUUGCCAGGGUAGAAAAAGUcaaacu  Saci_0942 (aCcr1) nt 167/177 (-)
+  - 754,827  3[0] 2[0] 3[1]         total 9     CGGUUGCCAGGGUAGAAAAAgucaaa  Saci_0942 (aCcr1) nt 165/177 (-)
+  - 754,828  2[0] 0[0] 2[0]         total 4     CCGGUUGCCAGGGUAGAAAAagucaa  Saci_0942 (aCcr1) nt 164/177 (-)
+  - 754,829  0[0] 0[0] 2[1]         total 3     GCCGGUUGCCAGGGUAGAAAaaguca  Saci_0942 (aCcr1) nt 163/177 (-)
+  - 754,830  0[0] 0[0] 3[0]         total 3     UGCCGGUUGCCAGGGUAGAAaaaguc  Saci_0942 (aCcr1) nt 162/177 (-)
+  - 754,831  1[0] 0[0] 1[0]         total 2     GUGCCGGUUGCCAGGGUAGAaaaagu  Saci_0942 (aCcr1) nt 161/177 (-)
+  - 754,832  1[0] 0[0] 1[0]         total 2     AGUGCCGGUUGCCAGGGUAGaaaaag  Saci_0942 (aCcr1) nt 160/177 (-)
+  - 754,833  1[1] 0[0] 0[0]         total 2     CAGUGCCGGUUGCCAGGGUAgaaaaa  Saci_0942 (aCcr1) nt 159/177 (-)
+  - 754,835  2[0] 0[0] 0[0]         total 2     GACAGUGCCGGUUGCCAGGGuagaaa  Saci_0942 (aCcr1) nt 157/177 (-)
+  - 754,836  2[0] 0[0] 1[0]         total 3     AGACAGUGCCGGUUGCCAGGguagaa  Saci_0942 (aCcr1) nt 156/177 (-)
+  - 754,838  1[0] 1[0] 1[0]         total 3     GGAGACAGUGCCGGUUGCCAggguag  Saci_0942 (aCcr1) nt 154/177 (-)
+  - 754,844  2[0] 0[0] 0[0]         total 2     AAGCAAGGAGACAGUGCCGGuugcca  Saci_0942 (aCcr1) nt 148/177 (-)
+  - 754,850  0[1] 1[0] 0[0]         total 2     UGAGAUAAGCAAGGAGACAGugccgg  Saci_0942 (aCcr1) nt 142/177 (-)
+  - 754,851  1[0] 3[0] 1[0]         total 5     AUGAGAUAAGCAAGGAGACAgugccg  Saci_0942 (aCcr1) nt 141/177 (-)
+  - 754,853  0[0] 0[1] 1[0]         total 2     GGAUGAGAUAAGCAAGGAGAcagugc  Saci_0942 (aCcr1) nt 139/177 (-)
+  - 754,855  1[0] 0[0] 0[1]         total 2     AGGGAUGAGAUAAGCAAGGAgacagu  Saci_0942 (aCcr1) nt 137/177 (-)
+  - 754,856  2[0] 0[0] 0[0]         total 2     UAGGGAUGAGAUAAGCAAGGagacag  Saci_0942 (aCcr1) nt 136/177 (-)
+  - 754,860  0[0] 1[0] 1[0]         total 2     UAGUUAGGGAUGAGAUAAGCaaggag  Saci_0942 (aCcr1) nt 132/177 (-)
+  - 754,862  0[0] 1[0] 3[0]         total 4     ACUAGUUAGGGAUGAGAUAAgcaagg  Saci_0942 (aCcr1) nt 130/177 (-)
+  - 754,864  1[0] 0[0] 1[0]         total 2     AAACUAGUUAGGGAUGAGAUaagcaa  Saci_0942 (aCcr1) nt 128/177 (-)
+  - 754,867  2[0] 0[0] 0[1]         total 3     GAAAAACUAGUUAGGGAUGAgauaag  Saci_0942 (aCcr1) nt 125/177 (-)
+  - 754,870  3[0] 0[0] 0[0]         total 3     AUUGAAAAACUAGUUAGGGAugagau  Saci_0942 (aCcr1) nt 122/177 (-)
+  - 754,871  1[0] 1[0] 0[0]         total 2     AAUUGAAAAACUAGUUAGGGaugaga  Saci_0942 (aCcr1) nt 121/177 (-)
+  - 754,872  0[0] 0[0] 2[0]         total 2     CAAUUGAAAAACUAGUUAGGgaugag  Saci_0942 (aCcr1) nt 120/177 (-)
+  - 754,878  1[0] 0[0] 1[0]         total 2     GGAAAGCAAUUGAAAAACUAguuagg  Saci_0942 (aCcr1) nt 114/177 (-)
+  - 754,880  3[0] 1[0] 3[1]         total 8     AAGGAAAGCAAUUGAAAAACuaguua  Saci_0942 (aCcr1) nt 112/177 (-)
+  - 754,881  1[0] 1[0] 0[0]         total 2     UAAGGAAAGCAAUUGAAAAAcuaguu  Saci_0942 (aCcr1) nt 111/177 (-)
+  - 754,883  0[0] 1[0] 2[0]         total 3     AAUAAGGAAAGCAAUUGAAAaacuag  Saci_0942 (aCcr1) nt 109/177 (-)
+  - 754,884  1[0] 0[0] 0[1]         total 2     CAAUAAGGAAAGCAAUUGAAaaacua  Saci_0942 (aCcr1) nt 108/177 (-)
+  - 754,890  2[0] 1[0] 1[0]         total 4     CAGAAGCAAUAAGGAAAGCAauugaa  Saci_0942 (aCcr1) nt 102/177 (-)
+  - 754,894  2[0] 0[0] 2[0]         total 4     AGAUCAGAAGCAAUAAGGAAagcaau  Saci_0942 (aCcr1) nt 98/177 (-)
+  - 754,897  2[0] 3[0] 0[0]         total 5     AACAGAUCAGAAGCAAUAAGgaaagc  Saci_0942 (aCcr1) nt 95/177 (-)
+  - 754,912  2[0] 2[0] 0[0]         total 4     AUAAAAACAGGUUUAAACAGaucaga  Saci_0942 (aCcr1) nt 80/177 (-)
+  - 754,913  1[0] 1[0] 0[0]         total 2     AAUAAAAACAGGUUUAAACAgaucag  Saci_0942 (aCcr1) nt 79/177 (-)
+  - 754,915  0[0] 2[0] 0[0]         total 2     GCAAUAAAAACAGGUUUAAAcagauc  Saci_0942 (aCcr1) nt 77/177 (-)
+  - 754,924  1[0] 0[0] 1[0]         total 2     GACAGAUAUGCAAUAAAAACagguuu  Saci_0942 (aCcr1) nt 68/177 (-)
+  - 754,926  0[0] 1[0] 1[0]         total 2     UGGACAGAUAUGCAAUAAAAacaggu  Saci_0942 (aCcr1) nt 66/177 (-)
+  - 754,930  2[0] 0[0] 0[0]         total 2     UUGUUGGACAGAUAUGCAAUaaaaac  Saci_0942 (aCcr1) nt 62/177 (-)
+  - 754,937  2[0] 0[0] 0[0]         total 2     GUUAGAAUUGUUGGACAGAUaugcaa  Saci_0942 (aCcr1) nt 55/177 (-)
+  - 754,942  2[1] 0[0] 0[0]         total 3     GAUUUGUUAGAAUUGUUGGAcagaua  Saci_0942 (aCcr1) nt 50/177 (-)
+  - 755,122  0[0] 0[0] 3[0]         total 3     AAUAUGUAUUCUCCUCAUGAuaaaaa  -
+  - 755,245  0[0] 0[0] 1[1]         total 2     GAUCCCUCUAUACCCAUCUUuauaaa  Saci_0943 (DFR86_RS14875 homolog) nt 106/315 (+); 362 nt after Saci_0944's stop
+  - 755,283  0[0] 0[0] 2[0]         total 2     CUUUCUUCUCUUCUUCUUCAcccugu  Saci_0943 (DFR86_RS14875 homolog) nt 144/315 (+); 324 nt after Saci_0944's stop
+  - 755,429  0[0] 0[0] 1[1]         total 2     CUUAAUAUCCCUAUUUAUAAuuucca  Saci_0943 (DFR86_RS14875 homolog) nt 290/315 (+); 178 nt after Saci_0944's stop
+  - 755,491  2[0] 0[0] 0[0]         total 2     CUCCUGCGCUCAUAAGCCCUcggaac  hairpin nt 28/46 (+); 116 nt after Saci_0944's stop; 380 nt after Saci_0945's stop
+  - 755,507  2[1] 1[0] 1[0]         total 5     UCCUAAAAUUAGGACCCUCCugcgcu  hairpin nt 44/46 (+); 100 nt after Saci_0944's stop; 364 nt after Saci_0945's stop
+  - 755,510  2[0] 0[0] 1[0]         total 3     UUUUCCUAAAAUUAGGACCCuccugc  97 nt after Saci_0944's stop; 361 nt after Saci_0945's stop
+  - 755,511  2[0] 0[0] 0[0]         total 2     UUUUUCCUAAAAUUAGGACCcuccug  96 nt after Saci_0944's stop; 360 nt after Saci_0945's stop
+  - 755,520  0[0] 2[0] 0[0]         total 2     AUAAUCAAAUUUUUCCUAAAauuagg  U-run nt 2/4 (+); 87 nt after Saci_0944's stop; 351 nt after Saci_0945's stop
+  - 755,521  0[2] 0[1] 1[1]         total 5     AAUAAUCAAAUUUUUCCUAAaauuag  U-run nt 3/4 (+); 86 nt after Saci_0944's stop; 350 nt after Saci_0945's stop
+  - 755,522  6[0] 1[0] 3[0]         total 10    UAAUAAUCAAAUUUUUCCUAaaauua  U-run nt 4/4 (+); 85 nt after Saci_0944's stop; 349 nt after Saci_0945's stop
+  - 755,523  9[1] 2[0] 6[0]         total 18    AUAAUAAUCAAAUUUUUCCUaaaauu  84 nt after Saci_0944's stop; 348 nt after Saci_0945's stop
+  - 755,524  6[0] 1[0] 1[1]         total 9     UAUAAUAAUCAAAUUUUUCCuaaaau  83 nt after Saci_0944's stop; 347 nt after Saci_0945's stop
+  - 755,530  1[0] 1[0] 0[0]         total 2     CAUUAUUAUAAUAAUCAAAUuuuucc  77 nt after Saci_0944's stop; 341 nt after Saci_0945's stop
+  - 755,531  2[0] 1[0] 1[0]         total 4     UCAUUAUUAUAAUAAUCAAAuuuuuc  76 nt after Saci_0944's stop; 340 nt after Saci_0945's stop
+  - 755,535  1[0] 2[0] 2[0]         total 5     AACAUCAUUAUUAUAAUAAUcaaauu  72 nt after Saci_0944's stop; 336 nt after Saci_0945's stop
+  - 755,536  1[0] 0[0] 1[0]         total 2     UAACAUCAUUAUUAUAAUAAucaaau  71 nt after Saci_0944's stop; 335 nt after Saci_0945's stop
+  - 755,538  4[0] 0[0] 1[1]         total 6     UGUAACAUCAUUAUUAUAAUaaucaa  69 nt after Saci_0944's stop; 333 nt after Saci_0945's stop
+  - 755,539  3[0] 0[0] 0[0]         total 3     CUGUAACAUCAUUAUUAUAAuaauca  68 nt after Saci_0944's stop; 332 nt after Saci_0945's stop
+  - 755,540  6[0] 5[0] 10[0]        total 21    CCUGUAACAUCAUUAUUAUAauaauc  67 nt after Saci_0944's stop; 331 nt after Saci_0945's stop
+  - 755,541  8[1] 3[0] 9[0]         total 21    CCCUGUAACAUCAUUAUUAUaauaau  66 nt after Saci_0944's stop; 330 nt after Saci_0945's stop
+  - 755,542  6[0] 3[0] 7[0]         total 16    UCCCUGUAACAUCAUUAUUAuaauaa  65 nt after Saci_0944's stop; 329 nt after Saci_0945's stop
+  - 755,543  13[0] 4[1] 6[0]        total 24    GUCCCUGUAACAUCAUUAUUauaaua  64 nt after Saci_0944's stop; 328 nt after Saci_0945's stop
+  - 755,544  5[1] 0[0] 1[0]         total 7     CGUCCCUGUAACAUCAUUAUuauaau  63 nt after Saci_0944's stop; 327 nt after Saci_0945's stop
+  - 755,545  2[0] 0[0] 1[0]         total 3     UCGUCCCUGUAACAUCAUUAuuauaa  62 nt after Saci_0944's stop; 326 nt after Saci_0945's stop
+  - 755,546  5[1] 0[0] 1[1]         total 8     UUCGUCCCUGUAACAUCAUUauuaua  61 nt after Saci_0944's stop; 325 nt after Saci_0945's stop
+  - 755,547  1[0] 0[0] 0[1]         total 2     GUUCGUCCCUGUAACAUCAUuauuau  60 nt after Saci_0944's stop; 324 nt after Saci_0945's stop
+  - 755,548  1[1] 0[0] 0[0]         total 2     AGUUCGUCCCUGUAACAUCAuuauua  59 nt after Saci_0944's stop; 323 nt after Saci_0945's stop
+  - 755,549  1[0] 0[0] 4[0]         total 5     CAGUUCGUCCCUGUAACAUCauuauu  58 nt after Saci_0944's stop; 322 nt after Saci_0945's stop
+  - 755,551  2[0] 1[0] 3[2]         total 8     UUCAGUUCGUCCCUGUAACAucauua  56 nt after Saci_0944's stop; 320 nt after Saci_0945's stop
+  - 755,552  5[1] 2[0] 1[1]         total 10    UUUCAGUUCGUCCCUGUAACaucauu  55 nt after Saci_0944's stop; 319 nt after Saci_0945's stop
+  - 755,553  2[1] 0[1] 2[0]         total 6     UUUUCAGUUCGUCCCUGUAAcaucau  54 nt after Saci_0944's stop; 318 nt after Saci_0945's stop
+  - 755,554  12[1] 4[0] 6[0]        total 23    UUUUUCAGUUCGUCCCUGUAacauca  53 nt after Saci_0944's stop; 317 nt after Saci_0945's stop
+  - 755,555  39[0] 6[0] 10[1]       total 56    GUUUUUCAGUUCGUCCCUGUaacauc  52 nt after Saci_0944's stop; 316 nt after Saci_0945's stop
+  - 755,556  24[1] 5[0] 8[1]        total 39    AGUUUUUCAGUUCGUCCCUGuaacau  51 nt after Saci_0944's stop; 315 nt after Saci_0945's stop
+  - 755,557  21[0] 6[0] 11[0]       total 38    UAGUUUUUCAGUUCGUCCCUguaaca  50 nt after Saci_0944's stop; 314 nt after Saci_0945's stop
+  - 755,558  4[2] 1[1] 3[0]         total 11    AUAGUUUUUCAGUUCGUCCCuguaac  49 nt after Saci_0944's stop; 313 nt after Saci_0945's stop
+  - 755,559  8[1] 0[0] 4[0]         total 13    UAUAGUUUUUCAGUUCGUCCcuguaa  48 nt after Saci_0944's stop; 312 nt after Saci_0945's stop
+  - 755,560  23[3] 4[1] 4[2]        total 37    AUAUAGUUUUUCAGUUCGUCccugua  47 nt after Saci_0944's stop; 311 nt after Saci_0945's stop
+  - 755,561  3[2] 0[0] 2[0]         total 7     AAUAUAGUUUUUCAGUUCGUcccugu  46 nt after Saci_0944's stop; 310 nt after Saci_0945's stop
+  - 755,562  1[0] 1[0] 0[0]         total 2     UAAUAUAGUUUUUCAGUUCGucccug  45 nt after Saci_0944's stop; 309 nt after Saci_0945's stop
+  - 755,563  2[0] 1[0] 1[0]         total 4     AUAAUAUAGUUUUUCAGUUCgucccu  44 nt after Saci_0944's stop; 308 nt after Saci_0945's stop
+  - 755,564  7[0] 0[0] 3[0]         total 10    CAUAAUAUAGUUUUUCAGUUcguccc  43 nt after Saci_0944's stop; 307 nt after Saci_0945's stop
+  - 755,565  3[0] 0[0] 0[0]         total 3     UCAUAAUAUAGUUUUUCAGUucgucc  42 nt after Saci_0944's stop; 306 nt after Saci_0945's stop
+  - 755,566  3[0] 1[0] 2[1]         total 7     AUCAUAAUAUAGUUUUUCAGuucguc  41 nt after Saci_0944's stop; 305 nt after Saci_0945's stop
+  - 755,567  10[1] 1[0] 4[0]        total 16    CAUCAUAAUAUAGUUUUUCAguucgu  40 nt after Saci_0944's stop; 304 nt after Saci_0945's stop
+  - 755,568  28[0] 4[0] 7[0]        total 39    UCAUCAUAAUAUAGUUUUUCaguucg  39 nt after Saci_0944's stop; 303 nt after Saci_0945's stop
+  - 755,569  35[2] 7[1] 11[1]       total 57    GUCAUCAUAAUAUAGUUUUUcaguuc  38 nt after Saci_0944's stop; 302 nt after Saci_0945's stop
+  - 755,570  8[1] 0[0] 1[2]         total 12    AGUCAUCAUAAUAUAGUUUUucaguu  37 nt after Saci_0944's stop; 301 nt after Saci_0945's stop
+  - 755,571  6[0] 0[0] 0[0]         total 6     AAGUCAUCAUAAUAUAGUUUuucagu  36 nt after Saci_0944's stop; 300 nt after Saci_0945's stop
+  - 755,572  4[0] 0[0] 2[1]         total 7     CAAGUCAUCAUAAUAUAGUUuuucag  35 nt after Saci_0944's stop; 299 nt after Saci_0945's stop
+  - 755,573  9[1] 0[0] 4[1]         total 15    UCAAGUCAUCAUAAUAUAGUuuuuca  34 nt after Saci_0944's stop; 298 nt after Saci_0945's stop
+  - 755,574  2[0] 0[0] 1[0]         total 3     AUCAAGUCAUCAUAAUAUAGuuuuuc  33 nt after Saci_0944's stop; 297 nt after Saci_0945's stop
+  - 755,576  4[0] 0[0] 1[0]         total 5     GAAUCAAGUCAUCAUAAUAUaguuuu  31 nt after Saci_0944's stop; 295 nt after Saci_0945's stop
+  - 755,577  3[0] 0[0] 3[0]         total 6     GGAAUCAAGUCAUCAUAAUAuaguuu  30 nt after Saci_0944's stop; 294 nt after Saci_0945's stop
+  - 755,578  1[0] 1[0] 0[0]         total 2     AGGAAUCAAGUCAUCAUAAUauaguu  29 nt after Saci_0944's stop; 293 nt after Saci_0945's stop
+  - 755,579  1[0] 1[0] 1[0]         total 3     GAGGAAUCAAGUCAUCAUAAuauagu  28 nt after Saci_0944's stop; 292 nt after Saci_0945's stop
+  - 755,580  5[1] 1[0] 2[0]         total 9     CGAGGAAUCAAGUCAUCAUAauauag  27 nt after Saci_0944's stop; 291 nt after Saci_0945's stop
+  - 755,583  4[0] 0[0] 1[0]         total 5     GUACGAGGAAUCAAGUCAUCauaaua  24 nt after Saci_0944's stop; 288 nt after Saci_0945's stop
+  - 755,589  8[0] 1[0] 1[0]         total 10    AAUUCAGUACGAGGAAUCAAgucauc  18 nt after Saci_0944's stop; 282 nt after Saci_0945's stop
+  - 755,590  0[0] 1[0] 1[0]         total 2     UAAUUCAGUACGAGGAAUCAagucau  17 nt after Saci_0944's stop; 281 nt after Saci_0945's stop
+  - 755,591  2[0] 0[0] 2[0]         total 4     GUAAUUCAGUACGAGGAAUCaaguca  16 nt after Saci_0944's stop; 280 nt after Saci_0945's stop
+  - 755,592  0[0] 3[0] 0[0]         total 3     UGUAAUUCAGUACGAGGAAUcaaguc  15 nt after Saci_0944's stop; 279 nt after Saci_0945's stop
+  - 755,593  5[1] 2[0] 1[1]         total 10    AUGUAAUUCAGUACGAGGAAucaagu  14 nt after Saci_0944's stop; 278 nt after Saci_0945's stop
+  - 755,594  2[0] 1[0] 1[1]         total 5     UAUGUAAUUCAGUACGAGGAaucaag  13 nt after Saci_0944's stop; 277 nt after Saci_0945's stop
+  - 755,596  1[0] 1[0] 0[0]         total 2     GUUAUGUAAUUCAGUACGAGgaauca  11 nt after Saci_0944's stop; 275 nt after Saci_0945's stop
+  - 755,599  2[0] 0[0] 0[1]         total 3     AUCGUUAUGUAAUUCAGUACgaggaa  8 nt after Saci_0944's stop; 272 nt after Saci_0945's stop
+  - 755,600  1[1] 0[0] 1[0]         total 3     AAUCGUUAUGUAAUUCAGUAcgagga  7 nt after Saci_0944's stop; 271 nt after Saci_0945's stop
+  - 755,601  0[0] 1[0] 1[0]         total 2     UAAUCGUUAUGUAAUUCAGUacgagg  6 nt after Saci_0944's stop; 270 nt after Saci_0945's stop
+  - 755,602  0[1] 0[0] 4[0]         total 5     UUAAUCGUUAUGUAAUUCAGuacgag  5 nt after Saci_0944's stop; 269 nt after Saci_0945's stop
+  - 755,606  0[0] 1[0] 0[1]         total 2     AACUUUAAUCGUUAUGUAAUucagua  1 nt after Saci_0944's stop; 265 nt after Saci_0945's stop
+  - 755,611  5[0] 0[0] 0[0]         total 5     ACCGUAACUUUAAUCGUUAUguaauu  Saci_0944 (Lrp/AsnC) nt 224/228 (-); 260 nt after Saci_0945's stop
+  - 755,613  1[0] 1[0] 1[0]         total 3     GAACCGUAACUUUAAUCGUUauguaa  Saci_0944 (Lrp/AsnC) nt 222/228 (-); 258 nt after Saci_0945's stop
+  - 755,614  3[0] 1[0] 1[0]         total 5     AGAACCGUAACUUUAAUCGUuaugua  Saci_0944 (Lrp/AsnC) nt 221/228 (-); 257 nt after Saci_0945's stop
+  - 755,615  0[0] 1[0] 1[0]         total 2     GAGAACCGUAACUUUAAUCGuuaugu  Saci_0944 (Lrp/AsnC) nt 220/228 (-); 256 nt after Saci_0945's stop
+  - 755,616  3[0] 4[0] 2[0]         total 9     UGAGAACCGUAACUUUAAUCguuaug  Saci_0944 (Lrp/AsnC) nt 219/228 (-); 255 nt after Saci_0945's stop
+  - 755,617  3[0] 3[0] 4[0]         total 10    UUGAGAACCGUAACUUUAAUcguuau  Saci_0944 (Lrp/AsnC) nt 218/228 (-); 254 nt after Saci_0945's stop
+  - 755,618  2[0] 1[0] 3[0]         total 6     UUUGAGAACCGUAACUUUAAucguua  Saci_0944 (Lrp/AsnC) nt 217/228 (-); 253 nt after Saci_0945's stop
+  - 755,619  0[0] 2[0] 1[0]         total 3     UUUUGAGAACCGUAACUUUAaucguu  Saci_0944 (Lrp/AsnC) nt 216/228 (-); 252 nt after Saci_0945's stop
+  - 755,620  1[1] 0[0] 2[0]         total 4     AUUUUGAGAACCGUAACUUUaaucgu  Saci_0944 (Lrp/AsnC) nt 215/228 (-); 251 nt after Saci_0945's stop
+  - 755,621  4[1] 0[0] 2[0]         total 7     UAUUUUGAGAACCGUAACUUuaaucg  Saci_0944 (Lrp/AsnC) nt 214/228 (-); 250 nt after Saci_0945's stop
+  - 755,622  9[1] 4[0] 7[0]         total 21    CUAUUUUGAGAACCGUAACUuuaauc  Saci_0944 (Lrp/AsnC) nt 213/228 (-); 249 nt after Saci_0945's stop
+  - 755,623  3[3] 1[0] 6[4]         total 17    UCUAUUUUGAGAACCGUAACuuuaau  Saci_0944 (Lrp/AsnC) nt 212/228 (-); 248 nt after Saci_0945's stop
+  - 755,625  3[0] 1[1] 1[0]         total 6     CCUCUAUUUUGAGAACCGUAacuuua  Saci_0944 (Lrp/AsnC) nt 210/228 (-); 246 nt after Saci_0945's stop
+  - 755,626  2[0] 1[0] 2[1]         total 6     ACCUCUAUUUUGAGAACCGUaacuuu  Saci_0944 (Lrp/AsnC) nt 209/228 (-); 245 nt after Saci_0945's stop
+  - 755,628  4[0] 0[0] 1[0]         total 5     AUACCUCUAUUUUGAGAACCguaacu  Saci_0944 (Lrp/AsnC) nt 207/228 (-); 243 nt after Saci_0945's stop
+  - 755,629  1[0] 1[0] 5[1]         total 8     AAUACCUCUAUUUUGAGAACcguaac  Saci_0944 (Lrp/AsnC) nt 206/228 (-); 242 nt after Saci_0945's stop
+  - 755,630  0[1] 1[0] 2[1]         total 5     GAAUACCUCUAUUUUGAGAAccguaa  Saci_0944 (Lrp/AsnC) nt 205/228 (-); 241 nt after Saci_0945's stop
+  - 755,631  1[0] 2[0] 0[0]         total 3     GGAAUACCUCUAUUUUGAGAaccgua  Saci_0944 (Lrp/AsnC) nt 204/228 (-); 240 nt after Saci_0945's stop
+  - 755,633  0[0] 0[0] 1[1]         total 2     AAGGAAUACCUCUAUUUUGAgaaccg  Saci_0944 (Lrp/AsnC) nt 202/228 (-); 238 nt after Saci_0945's stop
+  - 755,634  0[0] 1[0] 3[0]         total 4     GAAGGAAUACCUCUAUUUUGagaacc  Saci_0944 (Lrp/AsnC) nt 201/228 (-); 237 nt after Saci_0945's stop
+  - 755,635  2[0] 1[0] 2[0]         total 5     AGAAGGAAUACCUCUAUUUUgagaac  Saci_0944 (Lrp/AsnC) nt 200/228 (-); 236 nt after Saci_0945's stop
+  - 755,636  1[1] 0[0] 0[0]         total 2     AAGAAGGAAUACCUCUAUUUugagaa  Saci_0944 (Lrp/AsnC) nt 199/228 (-); 235 nt after Saci_0945's stop
+  - 755,637  2[0] 0[0] 0[0]         total 2     UAAGAAGGAAUACCUCUAUUuugaga  Saci_0944 (Lrp/AsnC) nt 198/228 (-); 234 nt after Saci_0945's stop
+  - 755,638  1[0] 1[0] 3[0]         total 5     GUAAGAAGGAAUACCUCUAUuuugag  Saci_0944 (Lrp/AsnC) nt 197/228 (-); 233 nt after Saci_0945's stop
+  - 755,640  1[0] 0[0] 1[0]         total 2     AGGUAAGAAGGAAUACCUCUauuuug  Saci_0944 (Lrp/AsnC) nt 195/228 (-); 231 nt after Saci_0945's stop
+  - 755,641  2[0] 0[0] 0[0]         total 2     CAGGUAAGAAGGAAUACCUCuauuuu  Saci_0944 (Lrp/AsnC) nt 194/228 (-); 230 nt after Saci_0945's stop
+  - 755,642  2[1] 0[0] 1[0]         total 4     UCAGGUAAGAAGGAAUACCUcuauuu  Saci_0944 (Lrp/AsnC) nt 193/228 (-); 229 nt after Saci_0945's stop
+  - 755,646  1[0] 1[0] 0[0]         total 2     UAUUUCAGGUAAGAAGGAAUaccucu  Saci_0944 (Lrp/AsnC) nt 189/228 (-); 225 nt after Saci_0945's stop
+  - 755,649  0[0] 0[0] 2[0]         total 2     UAAUAUUUCAGGUAAGAAGGaauacc  Saci_0944 (Lrp/AsnC) nt 186/228 (-); 222 nt after Saci_0945's stop
+  - 755,650  0[0] 0[0] 2[0]         total 2     GUAAUAUUUCAGGUAAGAAGgaauac  Saci_0944 (Lrp/AsnC) nt 185/228 (-); 221 nt after Saci_0945's stop
+  - 755,651  2[1] 0[0] 1[0]         total 4     AGUAAUAUUUCAGGUAAGAAggaaua  Saci_0944 (Lrp/AsnC) nt 184/228 (-); 220 nt after Saci_0945's stop
+  - 755,653  0[0] 1[0] 1[0]         total 2     AAAGUAAUAUUUCAGGUAAGaaggaa  Saci_0944 (Lrp/AsnC) nt 182/228 (-); 218 nt after Saci_0945's stop
+  - 755,654  3[0] 1[0] 0[0]         total 4     UAAAGUAAUAUUUCAGGUAAgaagga  Saci_0944 (Lrp/AsnC) nt 181/228 (-); 217 nt after Saci_0945's stop
+  - 755,665  0[0] 1[0] 1[0]         total 2     GAUGAAUUAAAUAAAGUAAUauuuca  Saci_0944 (Lrp/AsnC) nt 170/228 (-); 206 nt after Saci_0945's stop
+  - 755,666  2[0] 0[0] 0[1]         total 3     AGAUGAAUUAAAUAAAGUAAuauuuc  Saci_0944 (Lrp/AsnC) nt 169/228 (-); 205 nt after Saci_0945's stop
+  - 755,667  1[0] 1[0] 0[0]         total 2     UAGAUGAAUUAAAUAAAGUAauauuu  Saci_0944 (Lrp/AsnC) nt 168/228 (-); 204 nt after Saci_0945's stop
+  - 755,668  2[0] 2[0] 1[0]         total 5     CUAGAUGAAUUAAAUAAAGUaauauu  Saci_0944 (Lrp/AsnC) nt 167/228 (-); 203 nt after Saci_0945's stop
+  - 755,669  2[0] 0[0] 1[0]         total 3     UCUAGAUGAAUUAAAUAAAGuaauau  Saci_0944 (Lrp/AsnC) nt 166/228 (-); 202 nt after Saci_0945's stop
+  - 755,670  0[0] 3[0] 0[0]         total 3     AUCUAGAUGAAUUAAAUAAAguaaua  Saci_0944 (Lrp/AsnC) nt 165/228 (-); 201 nt after Saci_0945's stop
+  - 755,672  1[0] 0[0] 1[2]         total 4     UAAUCUAGAUGAAUUAAAUAaaguaa  Saci_0944 (Lrp/AsnC) nt 163/228 (-); 199 nt after Saci_0945's stop
+  - 755,673  2[0] 1[0] 1[0]         total 4     AUAAUCUAGAUGAAUUAAAUaaagua  Saci_0944 (Lrp/AsnC) nt 162/228 (-); 198 nt after Saci_0945's stop
+  - 755,674  2[0] 0[0] 3[0]         total 5     GAUAAUCUAGAUGAAUUAAAuaaagu  Saci_0944 (Lrp/AsnC) nt 161/228 (-); 197 nt after Saci_0945's stop
+  - 755,675  0[0] 0[0] 2[0]         total 2     AGAUAAUCUAGAUGAAUUAAauaaag  Saci_0944 (Lrp/AsnC) nt 160/228 (-); 196 nt after Saci_0945's stop
+  - 755,678  1[0] 1[0] 1[0]         total 3     AGCAGAUAAUCUAGAUGAAUuaaaua  Saci_0944 (Lrp/AsnC) nt 157/228 (-); 193 nt after Saci_0945's stop
+  - 755,679  1[2] 0[1] 2[1]         total 7     UAGCAGAUAAUCUAGAUGAAuuaaau  Saci_0944 (Lrp/AsnC) nt 156/228 (-); 192 nt after Saci_0945's stop
+  - 755,683  0[0] 0[0] 2[0]         total 2     AUCGUAGCAGAUAAUCUAGAugaauu  Saci_0944 (Lrp/AsnC) nt 152/228 (-); 188 nt after Saci_0945's stop
+  - 755,684  1[0] 1[0] 0[0]         total 2     AAUCGUAGCAGAUAAUCUAGaugaau  Saci_0944 (Lrp/AsnC) nt 151/228 (-); 187 nt after Saci_0945's stop
+  - 755,686  2[0] 0[0] 1[0]         total 3     GAAAUCGUAGCAGAUAAUCUagauga  Saci_0944 (Lrp/AsnC) nt 149/228 (-); 185 nt after Saci_0945's stop
+  - 755,688  2[0] 2[0] 1[0]         total 5     CUGAAAUCGUAGCAGAUAAUcuagau  Saci_0944 (Lrp/AsnC) nt 147/228 (-); 183 nt after Saci_0945's stop
+  - 755,689  1[0] 1[0] 0[0]         total 2     GCUGAAAUCGUAGCAGAUAAucuaga  Saci_0944 (Lrp/AsnC) nt 146/228 (-); 182 nt after Saci_0945's stop
+  - 755,691  1[0] 0[1] 3[0]         total 5     UUGCUGAAAUCGUAGCAGAUaaucua  Saci_0944 (Lrp/AsnC) nt 144/228 (-); 180 nt after Saci_0945's stop
+  - 755,692  1[0] 1[0] 1[0]         total 3     GUUGCUGAAAUCGUAGCAGAuaaucu  Saci_0944 (Lrp/AsnC) nt 143/228 (-); 179 nt after Saci_0945's stop
+  - 755,693  1[0] 0[0] 0[1]         total 2     AGUUGCUGAAAUCGUAGCAGauaauc  Saci_0944 (Lrp/AsnC) nt 142/228 (-); 178 nt after Saci_0945's stop
+  - 755,694  4[2] 1[0] 1[2]         total 10    UAGUUGCUGAAAUCGUAGCAgauaau  Saci_0944 (Lrp/AsnC) nt 141/228 (-); 177 nt after Saci_0945's stop
+  - 755,695  2[0] 1[1] 1[1]         total 6     GUAGUUGCUGAAAUCGUAGCagauaa  Saci_0944 (Lrp/AsnC) nt 140/228 (-); 176 nt after Saci_0945's stop
+  - 755,699  3[0] 1[0] 0[0]         total 4     UGAUGUAGUUGCUGAAAUCGuagcag  Saci_0944 (Lrp/AsnC) nt 136/228 (-); 172 nt after Saci_0945's stop
+  - 755,701  0[0] 0[0] 3[0]         total 3     UAUGAUGUAGUUGCUGAAAUcguagc  Saci_0944 (Lrp/AsnC) nt 134/228 (-); 170 nt after Saci_0945's stop
+  - 755,705  0[0] 0[0] 2[1]         total 3     AGAGUAUGAUGUAGUUGCUGaaaucg  Saci_0944 (Lrp/AsnC) nt 130/228 (-); 166 nt after Saci_0945's stop
+  - 755,714  2[0] 0[0] 2[0]         total 4     GGUAUAUGGAGAGUAUGAUGuaguug  Saci_0944 (Lrp/AsnC) nt 121/228 (-); 157 nt after Saci_0945's stop
+  - 755,716  0[0] 0[0] 1[1]         total 2     CCGGUAUAUGGAGAGUAUGAuguagu  Saci_0944 (Lrp/AsnC) nt 119/228 (-); 155 nt after Saci_0945's stop
+  - 755,718  1[0] 0[0] 1[0]         total 2     ACCCGGUAUAUGGAGAGUAUgaugua  Saci_0944 (Lrp/AsnC) nt 117/228 (-); 153 nt after Saci_0945's stop
+  - 755,720  1[0] 1[0] 2[1]         total 5     GAACCCGGUAUAUGGAGAGUaugaug  Saci_0944 (Lrp/AsnC) nt 115/228 (-); 151 nt after Saci_0945's stop
+  - 755,729  0[0] 0[0] 2[0]         total 2     AAAAGAAGCGAACCCGGUAUauggag  Saci_0944 (Lrp/AsnC) nt 106/228 (-); 142 nt after Saci_0945's stop
+  - 755,767  2[0] 0[0] 0[0]         total 2     GUGGAUGUCUCUAAUGAACUaagaaa  Saci_0944 (Lrp/AsnC) nt 68/228 (-); 104 nt after Saci_0945's stop
+  - 755,798  2[0] 0[0] 0[0]         total 2     UGUUCUUCUCGUAACCGCUGuuggaa  Saci_0944 (Lrp/AsnC) nt 37/228 (-); 73 nt after Saci_0945's stop
+  - 755,883  1[0] 0[0] 1[0]         total 2     CUUUCGAUUCAGAGAGACUUcucuug  Saci_0945 (ABC permease) nt 1170/1182 (-)
+
+Fragment coverage (proper pairs, all libraries), mean per 20-nt bin; + is Saci_0943's strand:
+  754,800-754,819  +    28.0   -  1726.2   -
+  754,820-754,839  +    26.6   -  1756.8   Saci_0942 (aCcr1) nt 162/177 (-)
+  754,840-754,859  +    20.9   -  1768.6   Saci_0942 (aCcr1) nt 142/177 (-)
+  754,860-754,879  +    17.5   -  1749.5   Saci_0942 (aCcr1) nt 122/177 (-)
+  754,880-754,899  +    13.6   -  1718.8   Saci_0942 (aCcr1) nt 102/177 (-)
+  754,900-754,919  +     8.2   -  1647.6   Saci_0942 (aCcr1) nt 82/177 (-)
+  754,920-754,939  +     8.0   -  1433.2   Saci_0942 (aCcr1) nt 62/177 (-)
+  754,940-754,959  +     6.0   -  1296.0   Saci_0942 (aCcr1) nt 42/177 (-)
+  754,960-754,979  +     6.0   -  1188.0   Saci_0942 (aCcr1) nt 22/177 (-)
+  754,980-754,999  +     4.7   -  1014.5   Saci_0942 (aCcr1) nt 2/177 (-)
+  755,000-755,019  +     3.1   -   221.8   -
+  755,020-755,039  +     3.0   -    14.9   -
+  755,040-755,059  +     3.3   -    11.0   -
+  755,060-755,079  +     3.7   -     8.0   -
+  755,080-755,099  +     2.1   -     4.1   -
+  755,100-755,119  +     2.9   -     4.5   -
+  755,120-755,139  +  3745.8   -    12.7   -
+  755,140-755,159  +  5715.1   -    14.5   Saci_0943 (DFR86_RS14875 homolog) nt 11/315 (+)
+  755,160-755,179  +  5986.1   -    14.3   Saci_0943 (DFR86_RS14875 homolog) nt 31/315 (+)
+  755,180-755,199  +  6115.6   -    14.1   Saci_0943 (DFR86_RS14875 homolog) nt 51/315 (+)
+  755,200-755,219  +  6263.0   -    13.2   Saci_0943 (DFR86_RS14875 homolog) nt 71/315 (+)
+  755,220-755,239  +  6338.6   -    13.0   Saci_0943 (DFR86_RS14875 homolog) nt 91/315 (+)
+  755,240-755,259  +  6116.8   -    14.5   Saci_0943 (DFR86_RS14875 homolog) nt 111/315 (+)
+  755,260-755,279  +  6011.2   -    11.4   Saci_0943 (DFR86_RS14875 homolog) nt 131/315 (+)
+  755,280-755,299  +  6202.0   -    11.1   Saci_0943 (DFR86_RS14875 homolog) nt 151/315 (+)
+  755,300-755,319  +  6509.9   -    13.8   Saci_0943 (DFR86_RS14875 homolog) nt 171/315 (+)
+  755,320-755,339  +  6766.0   -    13.3   Saci_0943 (DFR86_RS14875 homolog) nt 191/315 (+)
+  755,340-755,359  +  7042.4   -    11.7   Saci_0943 (DFR86_RS14875 homolog) nt 211/315 (+)
+  755,360-755,379  +  7583.5   -    10.3   Saci_0943 (DFR86_RS14875 homolog) nt 231/315 (+)
+  755,380-755,399  +  7523.1   -     6.8   Saci_0943 (DFR86_RS14875 homolog) nt 251/315 (+)
+  755,400-755,419  +  6723.9   -     5.0   Saci_0943 (DFR86_RS14875 homolog) nt 271/315 (+)
+  755,420-755,439  +  6557.6   -     4.8   Saci_0943 (DFR86_RS14875 homolog) nt 291/315 (+)
+  755,440-755,459  +  6475.6   -     5.0   Saci_0943 (DFR86_RS14875 homolog) nt 311/315 (+)
+  755,460-755,479  +  7331.1   -     4.5   hairpin nt 7/46 (+); 16 nt after Saci_0943's stop
+  755,480-755,499  +  7526.4   -     5.8   hairpin nt 27/46 (+); 36 nt after Saci_0943's stop
+  755,500-755,519  +  7361.0   -    11.7   56 nt after Saci_0943's stop
+  755,520-755,539  +  3342.9   -    58.0   76 nt after Saci_0943's stop
+  755,540-755,559  +  4204.8   -   202.4   96 nt after Saci_0943's stop
+  755,560-755,579  +  4531.9   -   489.9   116 nt after Saci_0943's stop
+  755,580-755,599  +  4301.2   -   604.0   136 nt after Saci_0943's stop
+  755,600-755,619  +  2146.9   -   648.7   Saci_0944 (Lrp/AsnC) nt 225/228 (-); 156 nt after Saci_0943's stop
+  755,620-755,639  +   441.8   -   737.5   Saci_0944 (Lrp/AsnC) nt 205/228 (-); 176 nt after Saci_0943's stop
+  755,640-755,659  +   367.3   -   778.0   Saci_0944 (Lrp/AsnC) nt 185/228 (-); 196 nt after Saci_0943's stop
+  755,660-755,679  +   291.9   -   794.9   Saci_0944 (Lrp/AsnC) nt 165/228 (-); 216 nt after Saci_0943's stop
+  755,680-755,699  +   193.0   -   827.0   Saci_0944 (Lrp/AsnC) nt 145/228 (-); 236 nt after Saci_0943's stop
+  755,700-755,719  +   162.7   -   840.8   Saci_0944 (Lrp/AsnC) nt 125/228 (-); 256 nt after Saci_0943's stop
+  755,720-755,739  +   151.3   -   813.1   Saci_0944 (Lrp/AsnC) nt 105/228 (-); 276 nt after Saci_0943's stop
+  755,740-755,759  +   142.4   -   768.4   Saci_0944 (Lrp/AsnC) nt 85/228 (-); 296 nt after Saci_0943's stop
+  755,760-755,779  +   108.7   -   702.5   Saci_0944 (Lrp/AsnC) nt 65/228 (-); 316 nt after Saci_0943's stop
+  755,780-755,799  +    88.8   -   639.6   Saci_0944 (Lrp/AsnC) nt 45/228 (-); 336 nt after Saci_0943's stop
+  755,800-755,819  +    64.9   -   581.2   Saci_0944 (Lrp/AsnC) nt 25/228 (-); 356 nt after Saci_0943's stop
+  755,820-755,839  +    54.6   -   389.4   Saci_0944 (Lrp/AsnC) nt 5/228 (-); 376 nt after Saci_0943's stop
+  755,840-755,859  +    45.2   -    10.3   396 nt after Saci_0943's stop
+  755,860-755,879  +    40.9   -    15.8   -
+  755,880-755,899  +    26.6   -    18.6   Saci_0945 (ABC permease) nt 1163/1182 (-)
+  755,900-755,919  +     1.1   -     1.0   Saci_0945 (ABC permease) nt 1143/1182 (-)
+
+Fragments against the hairpin (paired span 755,464-755,509):
+  + ends within 150 nt before the hairpin: 5253
+  + enters the hairpin from the gene and ends inside it: 55
+  + spans the whole hairpin: 7269
+  - spans the whole hairpin's reverse complement: 3

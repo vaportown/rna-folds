@@ -1,0 +1,15 @@
+troseus: 2 run(s); atpE reads + 74, - 392305 (100% on one strand): reverse-stranded (antisense reads)
+   atpB, last 150 nt    1843294-1843443 (150 nt)  mean    224.7  =  0.18 of atpE
+   atpB end to y01      1843444-1843528 ( 85 nt)  mean    118.8  =  0.09 of atpE
+   y01 helix 2 span     1843529-1843588 ( 60 nt)  mean    259.8  =  0.20 of atpE
+   y01 to start codon   1843589-1843613 ( 25 nt)  mean    319.6  =  0.25 of atpE
+   atpE, first 100 nt   1843614-1843713 (100 nt)  mean    658.6  =  0.51 of atpE
+   atpE, rest           1843714-1843919 (206 nt)  mean   1584.7  =  1.24 of atpE
+   150 nt after atpE    1843920-1844069 (150 nt)  mean     67.5  =  0.05 of atpE
+   10-nt bins from the start codon (share of atpE's mean):
+     -200:0.18  -190:0.16  -180:0.14<atpB end  -170:0.09  -160:0.05  -150:0.06  -140:0.09  -130:0.10  -120:0.10  -110:0.11
+     -100:0.12  -90:0.15<y01  -80:0.19  -70:0.19  -60:0.19  -50:0.19  -40:0.24  -30:0.25  -20:0.23<SD  -10:0.26
+     +0:0.27<ATG  +10:0.26  +20:0.40  +30:0.44  +40:0.51  +50:0.67  +60:0.67  +70:0.61  +80:0.64  +90:0.66
+     +100:0.58  +110:0.51  +120:0.41  +130:0.35  +140:0.38  +150:0.47  +160:0.54  +170:0.73  +180:0.81  +190:0.92
+   RNA 5' ends in 1843293-1843813: 0 reads; largest piles (count, share of coverage, offset from ATG):
+     

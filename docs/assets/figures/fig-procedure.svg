@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="734" viewBox="0 0 400 734" role="img" aria-labelledby="t d">
+<title id="t">The freeze-then-test procedure</title>
+<desc id="d">A: homologs from the screen are folded by CaCoFold and the structure, the genomes used and the verdict rule are committed to git. B: the same gene's leaders are collected from many more genomes; only genomes the prediction never saw are kept and identical hits dropped; a model built without the structure finds and aligns them; R-scape scores the frozen pairs; the frozen rule gives supported, not supported or untested. C: protein-coding windows go through the same freeze and test as controls.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="ah" d="M 0 0 L 10 5 L 0 10 z"/></marker></defs>
+<style>text{font-family:'Latin Modern Roman', 'Computer Modern Serif', 'CMU Serif', Georgia, 'Times New Roman', serif}
+.f-none{fill:none}.s-none{stroke:none}.lab{font-size:11px;font-style:italic}.leg,.legm{font-size:10.5px}
+
+.box{stroke-width:1}.frz{stroke-width:2}.ar{stroke-width:1.3;fill:none;marker-end:url(#ah)}
+.h{font-size:14px;font-weight:bold}.b{font-size:12.5px}.s{font-size:11.5px}.acc{font-size:12.5px;font-weight:bold}
+.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#1b1b1b}.f-red{fill:#c40000}.f-grey{fill:#77727f}.f-paper{fill:#ffffff}.f-sig{fill:#86d593}.f-hel{fill:#d6f6d0}.s-ink,.brk,.ar{stroke:#1b1b1b}.s-grey{stroke:#77727f}.legm,.t2,.s,.dimt{fill:#5f5b66}.dim{stroke:#5f5b66}.g{fill:#ddd8ce;stroke:#1b1b1b}.dna{stroke:#9a968f}.hp{stroke:#1d6b3a}.ta,.acc{fill:#1d6b3a}.box{fill:#f3f1ec;stroke:#9a968f}.frz{fill:#f3f1ec;stroke:#1d6b3a}
+@media (prefers-color-scheme: dark){.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#e9e6e1}.f-red{fill:#ff7b6c}.f-grey{fill:#a29eab}.f-paper{fill:none}.f-sig{fill:#2f7d46}.f-hel{fill:#22472a}.s-ink,.brk,.ar{stroke:#e9e6e1}.s-grey{stroke:#a29eab}.legm,.t2,.s,.dimt{fill:#aaa5b0}.dim{stroke:#aaa5b0}.g{fill:#3b3a40;stroke:#e9e6e1}.dna{stroke:#77736d}.hp{stroke:#6fd08f}.ta,.acc{fill:#6fd08f}.box{fill:#26252a;stroke:#77736d}.frz{fill:#26252a;stroke:#6fd08f}}</style>
+<text class="h" x="20" y="22">A  Freeze</text>
+<rect class="box" x="20" y="32" width="360" height="46" rx="4"/>
+<text class="b" x="32" y="51">Homologs from the screen’s genomes</text>
+<text class="s" x="32" y="67">(a few dozen: 29 to 49 per leader, 32 for the hairpin)</text>
+<path class="ar" d="M 200 80 L 200 93"/>
+<rect class="box" x="20" y="96" width="360" height="46" rx="4"/>
+<text class="b" x="32" y="115">CaCoFold folds their alignment</text>
+<text class="s" x="32" y="131">R-scape’s fold, with power: how many pairs could covary</text>
+<path class="ar" d="M 200 144 L 200 157"/>
+<rect class="frz" x="20" y="160" width="360" height="62" rx="4"/>
+<text class="acc" x="32" y="179">Committed to git before any new search:</text>
+<text class="b" x="32" y="195">the alignment, its pairs as genome positions,</text>
+<text class="b" x="32" y="211">the genomes it saw, and the verdict rule</text>
+<text class="h" x="20" y="250">B  Test on genomes the prediction never saw</text>
+<rect class="box" x="20" y="258" width="360" height="46" rx="4"/>
+<text class="b" x="32" y="277">Collect the same gene’s leaders (or the intergenic</text>
+<text class="b" x="32" y="293">regions) from many more genomes of the lineage</text>
+<path class="ar" d="M 200 306 L 200 319"/>
+<rect class="box" x="20" y="322" width="360" height="46" rx="4"/>
+<text class="b" x="32" y="341">Keep only genomes not in the frozen list;</text>
+<text class="b" x="32" y="357">drop hits identical to a frozen sequence</text>
+<path class="ar" d="M 200 370 L 200 383"/>
+<rect class="box" x="20" y="386" width="360" height="62" rx="4"/>
+<text class="b" x="32" y="405">Find and align with a model built without</text>
+<text class="b" x="32" y="421">the structure (cmbuild --noss)</text>
+<text class="s" x="32" y="437">so the frozen pairs cannot shape the alignment</text>
+<path class="ar" d="M 200 450 L 200 463"/>
+<rect class="box" x="20" y="466" width="360" height="46" rx="4"/>
+<text class="b" x="32" y="485">R-scape scores only the frozen pairs</text>
+<text class="s" x="32" y="501">a pair covaries if E &lt; 0.05</text>
+<path class="ar" d="M 200 514 L 200 527"/>
+<rect class="frz" x="20" y="530" width="360" height="94" rx="4"/>
+<text class="acc" x="32" y="549">Verdict, by the frozen rule:</text>
+<text class="b" x="32" y="565">supported: ≥ 2 frozen pairs covary,</text>
+<text class="b" x="32" y="581">     stacked in one frozen helix</text>
+<text class="b" x="32" y="597">not supported: ≥ 3 expected to covary, ≤ 1 does</text>
+<text class="b" x="32" y="613">untested: anything else</text>
+<text class="h" x="20" y="652">C  Controls</text>
+<rect class="box" x="20" y="660" width="360" height="62" rx="4"/>
+<text class="b" x="32" y="679">Windows of protein-coding genes go through</text>
+<text class="b" x="32" y="695">the same freeze and test, and should fail</text>
+<text class="s" x="32" y="711">27 windows in all: 1 met the frozen rule</text>
+</svg>

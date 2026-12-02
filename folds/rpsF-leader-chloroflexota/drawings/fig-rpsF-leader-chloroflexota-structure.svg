@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="538" height="476" viewBox="1.50 9.16 358.37 317.35" role="img" aria-labelledby="t d">
+<title id="t">Structure of the rpsF leader in Chloroflexota</title>
+<desc id="d">Drawn on rpsF's strand by R2R from R-scape on 110 sequences from genomes the prediction never saw: an extra hairpin (helix 4), then the invariant helix P1 enclosing helix 3 and a bulge. Dark green marks pairs that covary significantly; light green helices that covary as a whole.</desc>
+<style>text{font-family:'Latin Modern Roman', 'Computer Modern Serif', 'CMU Serif', Georgia, 'Times New Roman', serif}
+.f-none{fill:none}.s-none{stroke:none}.lab{font-size:11px;font-style:italic}.leg,.legm{font-size:10.5px}
+.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#1b1b1b}.f-red{fill:#c40000}.f-grey{fill:#77727f}.f-paper{fill:#ffffff}.f-sig{fill:#86d593}.f-hel{fill:#d6f6d0}.s-ink,.brk,.ar{stroke:#1b1b1b}.s-grey{stroke:#77727f}.legm,.t2,.s,.dimt{fill:#5f5b66}.dim{stroke:#5f5b66}.g{fill:#ddd8ce;stroke:#1b1b1b}.dna{stroke:#9a968f}.hp{stroke:#1d6b3a}.ta,.acc{fill:#1d6b3a}.box{fill:#f3f1ec;stroke:#9a968f}.frz{fill:#f3f1ec;stroke:#1d6b3a}
+@media (prefers-color-scheme: dark){.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#e9e6e1}.f-red{fill:#ff7b6c}.f-grey{fill:#a29eab}.f-paper{fill:none}.f-sig{fill:#2f7d46}.f-hel{fill:#22472a}.s-ink,.brk,.ar{stroke:#e9e6e1}.s-grey{stroke:#a29eab}.legm,.t2,.s,.dimt{fill:#aaa5b0}.dim{stroke:#aaa5b0}.g{fill:#3b3a40;stroke:#e9e6e1}.dna{stroke:#77736d}.hp{stroke:#6fd08f}.ta,.acc{fill:#6fd08f}.box{fill:#26252a;stroke:#77736d}.frz{fill:#26252a;stroke:#6fd08f}}</style>
+<path class="f-hel s-none" d="M 203.113 114.827 L 203.113,114.827L 227.023,114.827L 227.023,122.187L 203.113,122.187Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 118.507 L 217.012 118.507"/>
+<path class="f-hel s-none" d="M 203.113 107.267 L 203.113,107.267L 227.023,107.267L 227.023,114.627L 203.113,114.627Z"/>
+<path class="f-sig s-none" d="M 206.031 108.254 L 206.031,108.254L 224.106,108.254L 224.106,113.639L 206.031,113.639Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 110.947 L 217.012 110.947"/>
+<path class="f-hel s-none" d="M 203.113 99.7065 L 203.113,99.7065L 227.023,99.7065L 227.023,107.067L 203.113,107.067Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 103.387 L 217.012 103.387"/>
+<path class="f-hel s-none" d="M 203.113 92.1465 L 203.113,92.1465L 227.023,92.1465L 227.023,99.5065L 203.113,99.5065Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 95.8265 L 217.012 95.8265"/>
+<path class="f-hel s-none" d="M 203.113 84.5865 L 203.113,84.5865L 227.023,84.5865L 227.023,91.9465L 203.113,91.9465Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 88.2665 L 217.012 88.2665"/>
+<path class="f-hel s-none" d="M 203.113 77.0265 L 203.113,77.0265L 227.023,77.0265L 227.023,84.3865L 203.113,84.3865Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 80.7065 L 217.012 80.7065"/>
+<path class="f-hel s-none" d="M 203.113 69.4665 L 203.113,69.4665L 227.023,69.4665L 227.023,76.8265L 203.113,76.8265Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 73.1465 L 217.012 73.1465"/>
+<path class="f-hel s-none" d="M 203.113 61.9065 L 203.113,61.9065L 227.023,61.9065L 227.023,69.2665L 203.113,69.2665Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 65.5865 L 217.012 65.5865"/>
+<path class="f-hel s-none" d="M 203.113 54.3465 L 203.113,54.3465L 227.023,54.3465L 227.023,61.7065L 203.113,61.7065Z"/>
+<path class="f-sig s-none" d="M 206.031 55.334 L 206.031,55.334L 224.106,55.334L 224.106,60.719L 206.031,60.719Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 213.124 58.0265 L 217.012 58.0265"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 231.88 133.374 L 231.88 137.262"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 239.44 133.374 L 239.44 137.262"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 247 133.374 L 247 137.262"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 254.56 133.374 L 254.56 137.262"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 262.12 133.374 L 262.12 137.262"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 269.68 133.374 L 269.68 137.262"/>
+<path class="f-hel s-none" d="M 280.92 123.813 L 280.92,123.813L 280.92,146.823L 273.56,146.823L 273.56,123.813Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 277.24 133.374 L 277.24 137.262"/>
+<path class="f-hel s-none" d="M 288.48 123.813 L 288.48,123.813L 288.48,146.823L 281.12,146.823L 281.12,123.813Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 284.8 133.374 L 284.8 137.262"/>
+<path class="f-hel s-none" d="M 296.04 123.813 L 296.04,123.813L 296.04,146.823L 288.68,146.823L 288.68,123.813Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 292.36 133.374 L 292.36 137.262"/>
+<path class="f-hel s-none" d="M 303.6 123.813 L 303.6,123.813L 303.6,146.823L 296.24,146.823L 296.24,123.813Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 299.92 133.374 L 299.92 137.262"/>
+<path class="f-hel s-none" d="M 311.16 123.813 L 311.16,123.813L 311.16,146.823L 303.8,146.823L 303.8,123.813Z"/>
+<path class="f-sig s-none" d="M 310.397 126.505 L 310.397,126.505L 310.397,144.13L 304.562,144.13L 304.562,126.505Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 307.48 133.374 L 307.48 137.262"/>
+<path class="f-hel s-none" d="M 318.72 123.813 L 318.72,123.813L 318.72,146.823L 311.36,146.823L 311.36,123.813Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 315.04 133.374 L 315.04 137.262"/>
+<path class="f-hel s-none" d="M 326.28 123.813 L 326.28,123.813L 326.28,146.823L 318.92,146.823L 318.92,123.813Z"/>
+<path class="f-sig s-none" d="M 325.517 126.505 L 325.517,126.505L 325.517,144.13L 319.682,144.13L 319.682,126.505Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 322.6 133.374 L 322.6 137.262"/>
+<path class="f-hel s-none" d="M 333.84 123.813 L 333.84,123.813L 333.84,146.823L 326.48,146.823L 326.48,123.813Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 330.16 133.374 L 330.16 137.262"/>
+<path class="f-hel s-none" d="M 341.4 123.813 L 341.4,123.813L 341.4,146.823L 334.04,146.823L 334.04,123.813Z"/>
+<path class="f-sig s-none" d="M 340.637 126.505 L 340.637,126.505L 340.637,144.13L 334.802,144.13L 334.802,126.505Z"/>
+<path class="f-none s-ink" stroke-width="1.44" d="M 337.72 133.374 L 337.72 137.262"/>
+<path class="f-paper s-ink" stroke-width="0.72" d="M 24.72 123.852 A 2.5575,2.5575 0 0,1 19.605,123.852A 2.5575,2.5575 0 0,1 24.72,123.852Z"/>
+<text class="f-ink" x="27.015" y="126.545" font-size="7.5">R</text>
+<text class="f-ink" x="34.575" y="126.545" font-size="7.5">U</text>
+<text class="f-ink" x="41.925" y="126.545" font-size="7.5">G</text>
+<path class="f-red s-ink" stroke-width="0.72" d="M 54.96 123.852 A 2.5575,2.5575 0 0,1 49.845,123.852A 2.5575,2.5575 0 0,1 54.96,123.852Z"/>
+<text class="f-red" x="57.255" y="126.545" font-size="7.5">U</text>
+<text class="f-red" x="65.0212" y="126.545" font-size="7.5">A</text>
+<path class="f-red s-ink" stroke-width="0.72" d="M 77.64 123.852 A 2.5575,2.5575 0 0,1 72.525,123.852A 2.5575,2.5575 0 0,1 77.64,123.852Z"/>
+<text class="f-grey" x="80.1412" y="126.545" font-size="7.5">A</text>
+<path class="f-red s-ink" stroke-width="0.72" d="M 92.76 123.852 A 2.5575,2.5575 0 0,1 87.645,123.852A 2.5575,2.5575 0 0,1 92.76,123.852Z"/>
+<text class="f-ink" x="95.055" y="126.545" font-size="7.5">U</text>
+<text class="f-grey" x="102.615" y="126.545" font-size="7.5">R</text>
+<path class="f-red s-ink" stroke-width="0.72" d="M 115.44 123.852 A 2.5575,2.5575 0 0,1 110.325,123.852A 2.5575,2.5575 0 0,1 115.44,123.852Z"/>
+<path class="f-red s-ink" stroke-width="0.72" d="M 123 123.852 A 2.5575,2.5575 0 0,1 117.885,123.852A 2.5575,2.5575 0 0,1 123,123.852Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 130.56 123.852 A 2.5575,2.5575 0 0,1 125.445,123.852A 2.5575,2.5575 0 0,1 130.56,123.852Z"/>
+<text class="f-grey" x="132.855" y="126.545" font-size="7.5">R</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 145.68 123.852 A 2.5575,2.5575 0 0,1 140.565,123.852A 2.5575,2.5575 0 0,1 145.68,123.852Z"/>
+<text class="f-grey" x="148.181" y="126.545" font-size="7.5">Y</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 160.8 123.852 A 2.5575,2.5575 0 0,1 155.685,123.852A 2.5575,2.5575 0 0,1 160.8,123.852Z"/>
+<text class="f-grey" x="162.885" y="126.545" font-size="7.5">G</text>
+<text class="f-grey" x="170.861" y="126.545" font-size="7.5">Y</text>
+<text class="f-ink" x="178.421" y="126.545" font-size="7.5">Y</text>
+<text class="f-grey" x="185.775" y="126.545" font-size="7.5">U</text>
+<text class="f-grey" x="193.125" y="126.545" font-size="7.5">G</text>
+<text class="f-grey" x="200.895" y="126.545" font-size="7.5">C</text>
+<text class="f-ink" x="206.241" y="121.199" font-size="7.5">R</text>
+<text class="f-grey" x="206.447" y="113.639" font-size="7.5">A</text>
+<text class="f-ink" x="206.241" y="106.079" font-size="7.5">C</text>
+<text class="f-ink" x="206.031" y="98.519" font-size="7.5">G</text>
+<text class="f-grey" x="206.447" y="90.959" font-size="7.5">A</text>
+<text class="f-red" x="206.031" y="83.399" font-size="7.5">G</text>
+<text class="f-grey" x="206.031" y="75.839" font-size="7.5">G</text>
+<text class="f-grey" x="206.031" y="68.279" font-size="7.5">G</text>
+<path class="f-red s-ink" stroke-width="0.72" d="M 211.506 58.0265 A 2.5575,2.5575 0 0,1 206.391,58.0265A 2.5575,2.5575 0 0,1 211.506,58.0265Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 204.982 54.2054 A 2.5575,2.5575 0 0,1 199.867,54.2054A 2.5575,2.5575 0 0,1 204.982,54.2054Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 200.473 48.1376 A 2.5575,2.5575 0 0,1 195.358,48.1376A 2.5575,2.5575 0 0,1 200.473,48.1376Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 198.696 40.7894 A 2.5575,2.5575 0 0,1 193.581,40.7894A 2.5575,2.5575 0 0,1 198.696,40.7894Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 199.934 33.3315 A 2.5575,2.5575 0 0,1 194.819,33.3315A 2.5575,2.5575 0 0,1 199.934,33.3315Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 203.99 26.9516 A 2.5575,2.5575 0 0,1 198.875,26.9516A 2.5575,2.5575 0 0,1 203.99,26.9516Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 210.218 22.6661 A 2.5575,2.5575 0 0,1 205.103,22.6661A 2.5575,2.5575 0 0,1 210.218,22.6661Z"/>
+<path class="f-paper s-ink" stroke-width="0.72" d="M 217.626 21.1575 A 2.5575,2.5575 0 0,1 212.511,21.1575A 2.5575,2.5575 0 0,1 217.626,21.1575Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 225.034 22.6661 A 2.5575,2.5575 0 0,1 219.919,22.6661A 2.5575,2.5575 0 0,1 225.034,22.6661Z"/>
+<path class="f-red s-ink" stroke-width="0.72" d="M 231.262 26.9516 A 2.5575,2.5575 0 0,1 226.147,26.9516A 2.5575,2.5575 0 0,1 231.262,26.9516Z"/>
+<path class="f-red s-ink" stroke-width="0.72" d="M 235.318 33.3315 A 2.5575,2.5575 0 0,1 230.203,33.3315A 2.5575,2.5575 0 0,1 235.318,33.3315Z"/>
+<text class="f-grey" x="231.497" y="43.4819" font-size="7.5">Y</text>
+<text class="f-grey" x="229.513" y="50.8301" font-size="7.5">R</text>
+<path class="f-red s-ink" stroke-width="0.72" d="M 230.269 54.2054 A 2.5575,2.5575 0 0,1 225.154,54.2054A 2.5575,2.5575 0 0,1 230.269,54.2054Z"/>
+<path class="f-red s-ink" stroke-width="0.72" d="M 223.746 58.0265 A 2.5575,2.5575 0 0,1 218.631,58.0265A 2.5575,2.5575 0 0,1 223.746,58.0265Z"/>
+<text class="f-grey" x="218.481" y="68.279" font-size="7.5">C</text>
+<text class="f-grey" x="218.481" y="75.839" font-size="7.5">C</text>
+<text class="f-red" x="218.481" y="83.399" font-size="7.5">C</text>
+<text class="f-grey" x="218.481" y="90.959" font-size="7.5">U</text>
+<text class="f-ink" x="218.481" y="98.519" font-size="7.5">C</text>
+<text class="f-ink" x="218.271" y="106.079" font-size="7.5">G</text>
+<text class="f-grey" x="218.481" y="113.639" font-size="7.5">U</text>
+<text class="f-red" x="218.481" y="121.199" font-size="7.5">U</text>
+<text class="f-red" x="229.172" y="131.89" font-size="7.5">C</text>
+<text class="f-red" x="236.732" y="131.89" font-size="7.5">U</text>
+<text class="f-red" x="244.292" y="131.89" font-size="7.5">U</text>
+<text class="f-red" x="251.852" y="131.89" font-size="7.5">U</text>
+<text class="f-red" x="259.412" y="131.89" font-size="7.5">C</text>
+<text class="f-red" x="266.972" y="131.89" font-size="7.5">U</text>
+<text class="f-red" x="274.322" y="131.89" font-size="7.5">G</text>
+<text class="f-red" x="282.298" y="131.89" font-size="7.5">Y</text>
+<text class="f-grey" x="289.652" y="131.89" font-size="7.5">U</text>
+<text class="f-red" x="297.212" y="131.89" font-size="7.5">C</text>
+<text class="f-ink" x="304.772" y="131.89" font-size="7.5">R</text>
+<text class="f-grey" x="312.332" y="131.89" font-size="7.5">C</text>
+<text class="f-ink" x="319.892" y="131.89" font-size="7.5">R</text>
+<text class="f-ink" x="327.242" y="131.89" font-size="7.5">G</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 340.277 129.198 A 2.5575,2.5575 0 0,1 335.162,129.198A 2.5575,2.5575 0 0,1 340.277,129.198Z"/>
+<text class="f-grey" x="341.764" y="128.489" font-size="7.5">R</text>
+<text class="f-grey" x="349.076" y="131.07" font-size="7.5">Y</text>
+<text class="f-grey" x="351.866" y="138.01" font-size="7.5">R</text>
+<text class="f-grey" x="348.87" y="144.951" font-size="7.5">R</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 347.029 144.839 A 2.5575,2.5575 0 0,1 341.914,144.839A 2.5575,2.5575 0 0,1 347.029,144.839Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 340.277 141.438 A 2.5575,2.5575 0 0,1 335.162,141.438A 2.5575,2.5575 0 0,1 340.277,141.438Z"/>
+<text class="f-grey" x="327.452" y="144.13" font-size="7.5">C</text>
+<text class="f-ink" x="320.098" y="144.13" font-size="7.5">Y</text>
+<text class="f-grey" x="312.122" y="144.13" font-size="7.5">G</text>
+<text class="f-grey" x="304.978" y="144.13" font-size="7.5">Y</text>
+<text class="f-ink" x="297.002" y="144.13" font-size="7.5">G</text>
+<text class="f-ink" x="289.442" y="144.13" font-size="7.5">G</text>
+<text class="f-grey" x="281.882" y="144.13" font-size="7.5">G</text>
+<text class="f-ink" x="274.532" y="144.13" font-size="7.5">C</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 285.913 145.882 A 2.5575,2.5575 0 0,1 280.798,145.882A 2.5575,2.5575 0 0,1 285.913,145.882Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 288.25 153.072 A 2.5575,2.5575 0 0,1 283.135,153.072A 2.5575,2.5575 0 0,1 288.25,153.072Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 285.913 160.262 A 2.5575,2.5575 0 0,1 280.798,160.262A 2.5575,2.5575 0 0,1 285.913,160.262Z"/>
+<text class="f-grey" x="274.738" y="167.398" font-size="7.5">Y</text>
+<text class="f-ink" x="266.972" y="167.398" font-size="7.5">C</text>
+<text class="f-ink" x="260.856" y="162.954" font-size="7.5">C</text>
+<text class="f-grey" x="258.726" y="155.764" font-size="7.5">A</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 266.121 145.882 A 2.5575,2.5575 0 0,1 261.006,145.882A 2.5575,2.5575 0 0,1 266.121,145.882Z"/>
+<text class="f-grey" x="267.178" y="144.13" font-size="7.5">A</text>
+<text class="f-ink" x="259.202" y="144.13" font-size="7.5">G</text>
+<text class="f-grey" x="252.058" y="144.13" font-size="7.5">A</text>
+<text class="f-grey" x="244.498" y="144.13" font-size="7.5">A</text>
+<text class="f-grey" x="236.938" y="144.13" font-size="7.5">A</text>
+<text class="f-ink" x="228.962" y="144.13" font-size="7.5">G</text>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 229.091 146.784 A 2.5575,2.5575 0 0,1 223.976,146.784A 2.5575,2.5575 0 0,1 229.091,146.784Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 229.091 154.344 A 2.5575,2.5575 0 0,1 223.976,154.344A 2.5575,2.5575 0 0,1 229.091,154.344Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 229.091 161.904 A 2.5575,2.5575 0 0,1 223.976,161.904A 2.5575,2.5575 0 0,1 229.091,161.904Z"/>
+<path class="f-ink s-ink" stroke-width="0.72" d="M 229.091 169.464 A 2.5575,2.5575 0 0,1 223.976,169.464A 2.5575,2.5575 0 0,1 229.091,169.464Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 229.091 177.024 A 2.5575,2.5575 0 0,1 223.976,177.024A 2.5575,2.5575 0 0,1 229.091,177.024Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 229.091 184.584 A 2.5575,2.5575 0 0,1 223.976,184.584A 2.5575,2.5575 0 0,1 229.091,184.584Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 229.091 192.144 A 2.5575,2.5575 0 0,1 223.976,192.144A 2.5575,2.5575 0 0,1 229.091,192.144Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 229.091 199.704 A 2.5575,2.5575 0 0,1 223.976,199.704A 2.5575,2.5575 0 0,1 229.091,199.704Z"/>
+<path class="f-grey s-ink" stroke-width="0.72" d="M 229.091 207.264 A 2.5575,2.5575 0 0,1 223.976,207.264A 2.5575,2.5575 0 0,1 229.091,207.264Z"/>
+<path class="f-paper s-ink" stroke-width="0.72" d="M 229.091 214.824 A 2.5575,2.5575 0 0,1 223.976,214.824A 2.5575,2.5575 0 0,1 229.091,214.824Z"/>
+<path class="f-paper s-ink" stroke-width="0.72" d="M 229.091 222.384 A 2.5575,2.5575 0 0,1 223.976,222.384A 2.5575,2.5575 0 0,1 229.091,222.384Z"/>
+<path class="f-paper s-ink" stroke-width="0.72" d="M 229.091 229.944 A 2.5575,2.5575 0 0,1 223.976,229.944A 2.5575,2.5575 0 0,1 229.091,229.944Z"/>
+<path class="f-paper s-ink" stroke-width="0.72" d="M 229.091 237.504 A 2.5575,2.5575 0 0,1 223.976,237.504A 2.5575,2.5575 0 0,1 229.091,237.504Z"/>
+<path class="f-none s-ink" stroke-width="0.72" d="M 14.6025 123.852 L 18.3825 123.852"/>
+<text class="f-ink" x="7.5" y="126.545" font-size="7.5">5&apos;</text>
+<text class="lab" x="232.0" y="92.0" text-anchor="start">helix 4</text>
+<text class="lab" x="250.0" y="123.0" text-anchor="middle">P1</text>
+<text class="lab" x="312.0" y="163.0" text-anchor="middle">helix 3</text>
+<text class="lab" x="262.0" y="177.0" text-anchor="middle">bulge</text>
+<text class="leg" x="5.5" y="259.5">Letters: nucleotide in at least</text>
+<text class="f-red" x="155.5" y="259.5" font-size="10.5" font-weight="bold">A</text>
+<text class="leg" x="164.5" y="259.5">97%</text>
+<text class="f-ink" x="195.5" y="259.5" font-size="10.5" font-weight="bold">A</text>
+<text class="leg" x="204.5" y="259.5">90%</text>
+<text class="f-grey" x="235.5" y="259.5" font-size="10.5" font-weight="bold">A</text>
+<text class="leg" x="244.5" y="259.5">75%</text>
+<text class="legm" x="275.5" y="259.5">of sequences</text>
+<text class="leg" x="5.5" y="274.5">Circles: base varies; position present in</text>
+<circle class="f-red s-ink" stroke-width="0.72" cx="204.5" cy="271.0" r="3"/>
+<text class="leg" x="210.5" y="274.5">97%</text>
+<circle class="f-ink s-ink" stroke-width="0.72" cx="242.5" cy="271.0" r="3"/>
+<text class="leg" x="248.5" y="274.5">90%</text>
+<circle class="f-grey s-ink" stroke-width="0.72" cx="280.5" cy="271.0" r="3"/>
+<text class="leg" x="286.5" y="274.5">75%</text>
+<circle class="f-paper s-ink" stroke-width="0.72" cx="318.5" cy="271.0" r="3"/>
+<text class="leg" x="324.5" y="274.5">50%</text>
+<rect class="f-hel" x="5.5" y="282.0" width="20" height="10"/>
+<rect class="f-sig" x="8.5" y="284.0" width="14" height="6"/>
+<text class="leg" x="31.5" y="290.5">dark: this pair covaries (R-scape E &lt; 0.05)</text>
+<rect class="f-hel" x="5.5" y="297.0" width="20" height="10"/>
+<text class="leg" x="31.5" y="305.5">light: helix covaries as a whole</text>
+<text class="legm" x="5.5" y="320.5">R = A or G; Y = C or U</text>
+</svg>

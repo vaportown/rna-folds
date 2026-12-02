@@ -1,0 +1,12 @@
+acaps: 2 run(s); atpE reads + 876, - 455648 (100% on one strand): reverse-stranded (antisense reads)
+   atpB, last 150 nt    333863-334012 (150 nt)  mean    618.8  =  0.42 of atpE
+   intergenic region    334013-334150 (138 nt)  mean    859.9  =  0.59 of atpE
+   atpE, first 100 nt   334151-334250 (100 nt)  mean    668.1  =  0.46 of atpE
+   atpE, rest           334251-334462 (212 nt)  mean   1834.2  =  1.26 of atpE
+   150 nt after atpE    334463-334612 (150 nt)  mean    310.9  =  0.21 of atpE
+   10-nt bins from the start codon (share of atpE's mean):
+     -200:0.44  -190:0.23  -180:0.23  -170:0.20  -160:0.19  -150:0.26  -140:0.29<atpB end  -130:0.31  -120:0.33  -110:0.32
+     -100:0.35  -90:0.42  -80:0.72  -70:0.80  -60:0.79  -50:0.80  -40:0.86  -30:0.82  -20:0.80  -10:0.56
+     +0:0.41<ATG  +10:0.31  +20:0.32  +30:0.35  +40:0.38  +50:0.40  +60:0.43  +70:0.64  +80:0.66  +90:0.66
+     +100:0.60  +110:0.58  +120:0.65  +130:0.63  +140:0.47  +150:0.41  +160:0.54  +170:0.56  +180:0.54  +190:0.50
+   RNA 5' ends: not in these files (need window_map v2 for a reverse-stranded library)

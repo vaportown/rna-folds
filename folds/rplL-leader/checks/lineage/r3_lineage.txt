@@ -1,0 +1,69 @@
+genomes with a leader 1040, with a hit 886 (hits in genomes without a searched leader: 0)
+
+all genomes: 1040 genomes, 886 with a hit
+  Verrucomicrobiia         Opitutales                885/938   94%
+  Verrucomicrobiia         Methylacidiphilales         0/38     0%
+  Kiritimatiellia          Kiritimatiellales           0/32     0%
+  Verrucomicrobiia         Chthoniobacterales          0/3      0%
+  Verrucomicrobiia         JABWAM01                    0/3      0%
+  Verrucomicrobiia         Verrucomicrobiales          0/3      0%
+  Verrucomicrobiia         CAIQCK01                    0/2      0%
+  Verrucomicrobiia         CAZIPW01                    1/2     50%
+  Verrucomicrobiia         JADLBR01                    0/2      0%
+  Verrucomicrobiia         JAWXBN01                    0/2      0%
+  Verrucomicrobiia         Palsa-1439                  0/2      0%
+  Kiritimatiellia          CAIQIC01                    0/1      0%
+  Kiritimatiellia          CAYTQP01                    0/1      0%
+  Kiritimatiellia          JAAZAB01                    0/1      0%
+  Kiritimatiellia          JAHIZV01                    0/1      0%
+  Kiritimatiellia          JAKQHR01                    0/1      0%
+  Kiritimatiellia          JAQICX01                    0/1      0%
+  Kiritimatiellia          PWTM01                      0/1      0%
+  Kiritimatiellia          RFP12                       0/1      0%
+  Kiritimatiellia          RZYC01                      0/1      0%
+  Kiritimatiellia          SLAD01                      0/1      0%
+  Kiritimatiellia          UBA8416                     0/1      0%
+  Kiritimatiellia          WLWN01                      0/1      0%
+  Verrucomicrobiia         Limisphaerales              0/1      0%
+  families of Opitutales:
+    Opitutaceae                   410/422   97%
+    UBA953                        112/114   98%
+    Coraliomargaritaceae           83/83   100%
+    Seribacteraceae                60/62    97%
+    Intestinicryptomonadaceae      39/39   100%
+    Oceanipulchritudinaceae        30/33    91%
+    JAIRKQ01                       18/23    78%
+    UBA9783                        10/19    53%
+    LL51                           13/16    81%
+    UBA2995                        12/15    80%
+    JAIRLM01                        6/14    43%
+    Cerasicoccaceae                12/13    92%
+    Puniceicoccaceae               11/11   100%
+    T3Sed10-336                     9/9    100%
+    UBA2987                         5/9     56%
+    JABSRG01                        7/7    100%
+    JAFGAQ01                        7/7    100%
+    JABDGR01                        7/7    100%
+    JABJCN01                        4/4    100%
+    PNEW01                          4/4    100%
+    JAIRLG01                        4/4    100%
+    JBHJGM01                        3/3    100%
+    JAKPNF01                        2/2    100%
+    CAXXNP01                        2/2    100%
+    UBA12508                        1/1    100%
+    UBA1977                         1/1    100%
+    UBA3534                         1/1    100%
+    JAJFLR01                        1/1    100%
+    JAVBMG01                        1/1    100%
+    CAJWYM01                        1/1    100%
+    CAYWEO01                        1/1    100%
+    CAZCJJ01                        1/1    100%
+    CAZEFS01                        1/1    100%
+    CAZQIE01                        1/1    100%
+    CAZYUX01                        1/1    100%
+    CG1-02-43-26                    1/1    100%
+    DYQA01                          1/1    100%
+    GWC2-42-7-A                     1/1    100%
+    JANYDI01                        0/1      0%
+    JANYEO01                        1/1    100%
+  genera of Opitutales: 167 of 176 have a hit; genera with leaders but no hit (leaders): Moanibacter (3), JAISOW01 (2), UBA3869 (2), CAZDSI01 (1), CAZFZH01 (1), CBDCEW01 (1), JAFGCZ01 (1), JAIRXK01 (1), JANYDI01 (1)

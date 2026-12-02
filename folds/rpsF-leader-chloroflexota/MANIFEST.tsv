@@ -1,0 +1,65 @@
+# folds/rpsF-leader-chloroflexota: private id y07 q01011 (y07_q01011_2192104_2192236_f)
+# private repository commit 649d5e5; frozen files unchanged since commit 7d4e3e6
+# how: byte-identical = copied unchanged; scrubbed = copied with the edits in 'note'; regenerated = written for this release from the named source
+# source: private:<path> = file in the private repository at that commit; private-data:<path> = file in its untracked data directory; rerun/<path> = R-scape run for this release; release:<path> = file made for this release, at that path in this repository
+path	sha256	source	how	note
+curated/y07_heldout.R2R.sto	f5b4d1f0994305585ecdfdacb91a06a89505e84b02c2fb45fe24a05a396ff034	private:results/y07/final/y07_heldout.R2R.sto	byte-identical	
+curated/y07_heldout.R2R.sto.pdf	05cfb40d3b8990fd9ef94c7864f9f6859aa1eb5f4b7697ff93bec39ceb22dc01	private:results/y07/final/y07_heldout.R2R.sto.pdf	byte-identical	
+curated/y07_heldout.R2R.sto.svg	fa9e998de7cff62020df21ec8ee286c7b8d723402fb54ecb395277a69dbcf6ee	private:results/y07/final/y07_heldout.R2R.sto.svg	byte-identical	
+curated/y07_heldout.cov	b0829491e64c0e9c12f035cbf2792ad737e18526730e3005ac0e83c1e8fd9cf2	private:results/y07/final/y07_heldout.cov	byte-identical	
+curated/y07_heldout.helixcov	a41e8fdc06812b965082a0448595c6ad38c5d19adb2c31ef8121c0722c223896	private:results/y07/final/y07_heldout.helixcov	byte-identical	
+curated/y07_heldout.power	773f76eb3d2623442d573b80290e730b2434be7f9f02febe8a218fa78f6f3696	private:results/y07/final/y07_heldout.power	byte-identical	
+curated/y07_heldout.rscape.out	6e6b7d4a524223183655d1f434fd0b2fa7e584c07530d45bc5ba4307f9c97838	private:results/y07/final/y07_heldout.rscape.out	byte-identical	
+curated/y07_heldout.sorted.cov	2d67b3d6c78d4909e71a198f23b7b7c28f29b835f77d3600dee98c2b6a87cc0f	private:results/y07/final/y07_heldout.sorted.cov	byte-identical	
+curated/y07_heldout.sto	b8f5f01980eacc7e77a2b307b8de22f8f17a5ff29c14172cd090401f3c6fae67	private:results/y07/final/y07_heldout.sto	byte-identical	
+curated/y07_heldout.surv	9cf22ecbdd580c3f4ca0e7b1b522809c1130365b836f78d3337ab2bffc7bfd5a	private:results/y07/final/y07_heldout.surv	byte-identical	
+drawings/fig-rpsF-leader-chloroflexota-context.svg	3d19307a5300f55eca1020eccbff3a82e0709cfca932533d65cea3c17ffeeb8d	release:docs/assets/figures/fig-rpsF-leader-chloroflexota-context.svg	byte-identical	drawn for this release by make_figures.py from the saved alignments
+drawings/fig-rpsF-leader-chloroflexota-structure.svg	e3eb179af79c488679c2a4c0eb9b7c1b900331ad31387879b751a1d3904d1dfa	release:docs/assets/figures/fig-rpsF-leader-chloroflexota-structure.svg	byte-identical	drawn for this release by make_figures.py from the saved alignments
+frozen/y07_q01011_2192104_2192236_f.cacofold.sto	bedaf96ce50847db5f5ba73ebb6390a73ccd92011cd095f00b4798c439ceb988	private:prereg/y07_q01011_2192104_2192236_f.cacofold.sto	byte-identical	frozen prediction, unchanged since commit 7d4e3e6
+frozen/y07_q01011_2192104_2192236_f.pairs.tsv	e5daad16e475ae63e2883b50b724ea24ca2aa3f7ef4309dc5a8a5fbab8dcd0bc	private:prereg/y07_q01011_2192104_2192236_f.pairs.tsv	byte-identical	frozen prediction, unchanged since commit 7d4e3e6
+frozen/y07_q01011_2192104_2192236_f.seen.txt	bb879fb5ca4970e4cfff1deb3e49d16e64c81c913a4d0e048b1b25b0572c1f62	private:prereg/y07_q01011_2192104_2192236_f.seen.txt	byte-identical	frozen prediction, unchanged since commit 7d4e3e6
+genomes/heldout_hit_genomes.txt	8be59036335aa559ef50ea385a7f16eb7025084110f9748b44f18fbfb7ce9dcd	heldout-test/test.sto	regenerated	assemblies with a held-out hit, from the alignment's row names (110)
+heldout-test/column_rule.txt	19d18a54950983fafdd585b9fbf8c873a5ed58974ecf7002460903997c54a914	private:results/registered/posthoc_columns.txt	regenerated	this lead's rows, unchanged
+heldout-test/registered_result.tsv	629dba584524c4bb72b7d7afb2ad06b8f6ae2b9bd5841d96861bbd3b40e8de1c	private:results/registered/heldout_leads.tsv	regenerated	this lead's rows, unchanged
+heldout-test/saved/y07.heldout.R2R.sto	f97be15b2f315cc0120d5a15e80922f6faeb011cf55f6a744dd2dab6d87abc85	private:results/y07/rscape_heldout/y07.heldout.R2R.sto	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.R2R.sto.pdf	089522dc0c626505cd0dde312505273ac10cf5acd870c8835c7e030af4e71118	private:results/y07/rscape_heldout/y07.heldout.R2R.sto.pdf	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.R2R.sto.svg	c575cb3a1412e65fa925f4124611b00b94539bd43cba406c731accf6ac0d8c3d	private:results/y07/rscape_heldout/y07.heldout.R2R.sto.svg	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.cov	97cbbeea2753c9b31940d26022c9e125871fbccf4fa1cdb3192846c5e0eb8eb3	private:results/y07/rscape_heldout/y07.heldout.cov	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.helixcov	fac6f506829fb282b1ccb39c7818d1137d0f99a74432d2d48b0174a21e219b8d	private:results/y07/rscape_heldout/y07.heldout.helixcov	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.out	9ebe4df5a9ce06ecbb52b18e5fa3b671165135603169e2dad22696e169035849	private:results/y07/rscape_heldout/y07.heldout.out	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.power	0c809a8fc17911d33b5ddef7b0f05c9d3627fd51dfbacd8c1933c5779b642639	private:results/y07/rscape_heldout/y07.heldout.power	byte-identical	R-scape output saved at the time of the test
+heldout-test/saved/y07.heldout.sorted.cov	ee3e3dd62ca2457d367a3456619b5cc3fbddc5b212bc89ad78bd547851fc789f	private:results/y07/rscape_heldout/y07.heldout.sorted.cov	byte-identical	R-scape output saved at the time of the test
+heldout-test/subset_80.rscape.out	ff29a151940e4d8244aadfdbe84e37f9781cab76cb3974aac9d19c8df78a91fd	rerun/y07_subset_80.rscape.out	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/subset_80.sto	060c24c7f614c60238927b7b4b11146517cb07ea83f61d55deee5d36c4f39776	rerun/y07_subset_80.sto	byte-identical	held-out hits with those within 80% identity of a frozen row removed
+heldout-test/subset_85.rscape.out	d7b590922e21987b8626fe7bd6940521076ab80eafa360a4b298643455488830	rerun/y07_subset_85.rscape.out	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/subset_85.sto	bf49d64533bb06d64757b99b9b9f1cc6238bb4ed341f8a4b2fe2725cf9f3d630	rerun/y07_subset_85.sto	byte-identical	held-out hits with those within 85% identity of a frozen row removed
+heldout-test/subset_90.rscape.out	9da7aad64fa79429d310ba7a8a2c27a63676ffc895125ed0805a7c44e4e07599	rerun/y07_subset_90.rscape.out	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/subset_90.sto	21e1226096e378c4747ef3ab95aad9a79f5c9248235deb0c20f24baefb8e82c6	rerun/y07_subset_90.sto	byte-identical	held-out hits with those within 90% identity of a frozen row removed
+heldout-test/test.cov	97cbbeea2753c9b31940d26022c9e125871fbccf4fa1cdb3192846c5e0eb8eb3	rerun/o_y07/r.cov	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/test.helixcov	fac6f506829fb282b1ccb39c7818d1137d0f99a74432d2d48b0174a21e219b8d	rerun/o_y07/r.helixcov	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/test.power	0c809a8fc17911d33b5ddef7b0f05c9d3627fd51dfbacd8c1933c5779b642639	rerun/o_y07/r.power	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/test.rscape.out	0535a28911ee0ccbff86cf9eadb81f9d0cf41c681560c0a255c6a2b3cf8a3644	rerun/y07_test.rscape.out	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/test.sorted.cov	ee3e3dd62ca2457d367a3456619b5cc3fbddc5b212bc89ad78bd547851fc789f	rerun/o_y07/r.sorted.cov	byte-identical	R-scape 2.0.4.a rerun on this alignment with the registered command (R-scape --nofigures --lancaster -s); same counts as the registered test
+heldout-test/test.sto	9dd3816f341e45b8d563ad148e40eb24c03b4922eb49201e9f2ce5ed70953139	private:results/y07/heldout_test.sto	byte-identical	held-out alignment of the registered test
+model/frozen.noss.cm	493ee4b8f473385633bf788fe6f5ac959f620a700b088452111d6e08c7d6ff12	private-data:data/work/heldout/y07_q01011_2192104_2192236_f/rpsF_caldilineales_dense/frozen.noss.cm	scrubbed	structure-blind search model of the registered test; NOT calibrated (no E-values; use bit scores or --hmmonly); COM lines: absolute paths of the cmbuild/cmcalibrate binaries and inputs replaced by their file names; nothing else changed
+model/rpsF-leader-chloroflexota.frozen.cm	d46c36a61cbeebf01d1eedf2a5afc04418c54cae3c6380ca3b6c75461d6a7461	private-data:data/work/litcheck/y07_vs_canon/y07.cm	scrubbed	model built with structure from the frozen alignment (29 sequences); calibrated (cmcalibrate E-value parameters present); COM lines: absolute paths of the cmbuild/cmcalibrate binaries and inputs replaced by their file names; nothing else changed
+three-alignments/mafft.cacofold.R2R.sto.pdf	086c12aa94692371e5aabea6ee790b484c22d378c613d93d3b6b1a1ff01744a0	private:results/y07/three_alignments/mafft.cacofold.R2R.sto.pdf	byte-identical	
+three-alignments/mafft.cacofold.R2R.sto.svg	c65ed2ccce05e77bc19397d29f2be60d4cce2d039c5041692e288ccbcea67b44	private:results/y07/three_alignments/mafft.cacofold.R2R.sto.svg	byte-identical	
+three-alignments/mafft.cacofold.power	8f85a24b4d97eadbc558cc5708d0fcae6fe94c753cd09b4fb31eef3d51059843	private:results/y07/three_alignments/mafft.cacofold.power	byte-identical	
+three-alignments/mafft.cacofold.sto	93e38d75467fe564dcfcccd66d4c26eb89d8458390bebb2c7d7b55242e7a3bf6	private:results/y07/three_alignments/mafft.cacofold.sto	byte-identical	
+three-alignments/mafft.fold.out	77db7dd3e12f4ece660ccb88b44735c1701d103936276070d09ca6a572cbf364	private:results/y07/three_alignments/mafft.fold.out	byte-identical	
+three-alignments/mafft.power	3bdf6b6b75383b9741cb15eb8f5de4e40beb48939bc1d5a22cbfc6a56f2464ba	private:results/y07/three_alignments/mafft.power	byte-identical	
+three-alignments/mafft.rscape.out	9d8edfb3b041ed200650302df73755740fda2d1d53e335faf14268784ad7132d	private:results/y07/three_alignments/mafft.rscape.out	byte-identical	
+three-alignments/mafft.test.sto	c70aad86a1a8383db5ef5b82881ce946e880dfd4422bc18fd5004f186e77cbda	private:results/y07/three_alignments/mafft.test.sto	byte-identical	
+three-alignments/report.txt	ed587edfbd0ad67bb90825fb82de5f92c23fb7d80abbcb9c50156fa58e31b4c8	private:results/y07/three_alignments/report.txt	byte-identical	
+three-alignments/seqonly.cacofold.R2R.sto.pdf	d378ffceddfe29a302a1822e8b72b352b077501ac465a815f8f78b270b7e146a	private:results/y07/three_alignments/seqonly.cacofold.R2R.sto.pdf	byte-identical	
+three-alignments/seqonly.cacofold.R2R.sto.svg	cc4f427c2acfe07f5e9e11911b4cd5109bd62b874b83add701190cffb82ab2ad	private:results/y07/three_alignments/seqonly.cacofold.R2R.sto.svg	byte-identical	
+three-alignments/seqonly.cacofold.power	e9978e00a3abf78fccf15421c3090c93adf2f0f1664c2426e776df38f1bb4e42	private:results/y07/three_alignments/seqonly.cacofold.power	byte-identical	
+three-alignments/seqonly.cacofold.sto	361ad278d49130caed68e5b622d1d9c3c3bedfcfb91165c7fe4291462a678629	private:results/y07/three_alignments/seqonly.cacofold.sto	byte-identical	
+three-alignments/seqonly.fold.out	8fff7d8b2a4ded651d7e987ad3386b0b36cf02031f2a5e0a12075ae67970404a	private:results/y07/three_alignments/seqonly.fold.out	byte-identical	
+three-alignments/seqonly.power	0c809a8fc17911d33b5ddef7b0f05c9d3627fd51dfbacd8c1933c5779b642639	private:results/y07/three_alignments/seqonly.power	byte-identical	
+three-alignments/seqonly.rscape.out	88d357f44d3e8f8665672d9bb52f2654f6f4705904583aa5f76f7fcf9c4d314d	private:results/y07/three_alignments/seqonly.rscape.out	byte-identical	
+three-alignments/seqonly.test.sto	9dd3816f341e45b8d563ad148e40eb24c03b4922eb49201e9f2ce5ed70953139	private:results/y07/three_alignments/seqonly.test.sto	byte-identical	
+three-alignments/struct.power	61c00004881ae8e04de5e1f6b9c465748918a0a76177a576d7fde84efd10c8f9	private:results/y07/three_alignments/struct.power	byte-identical	
+three-alignments/struct.rscape.out	037fbebf2566909ee661e338ccae8cbbd3420fa91481fc15453d75689bfd6ce8	private:results/y07/three_alignments/struct.rscape.out	byte-identical	
+three-alignments/struct.test.sto	0e78eec50e790648eed65020bdf8606718d5d37b34bfef2586ea00da5af21b20	private:results/y07/three_alignments/struct.test.sto	byte-identical	

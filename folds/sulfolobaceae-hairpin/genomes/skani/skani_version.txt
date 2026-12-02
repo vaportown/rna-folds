@@ -1,0 +1,3 @@
+skani 0.4.0
+skani dist -t 6 --ql q.list --rl r.list -o skani_reps.tsv.part
+skani dist -t 6 --ql q.list --rl r.list -o skani_rest.tsv.part

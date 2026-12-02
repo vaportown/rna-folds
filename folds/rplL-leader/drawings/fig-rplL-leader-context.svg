@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="227" viewBox="0 0 440 182" role="img" aria-labelledby="t d">
+<title id="t">Genome context of the rplL leader</title>
+<desc id="d">In Coraliomargarita akajimensis the fold lies in the 147-nucleotide spacer between rplJ and rplL, at 3,273,272 to 3,273,317, ending 5 nucleotides before rplL's Shine-Dalgarno sequence. Drawn to scale; genes truncated.</desc>
+<style>text{font-family:'Latin Modern Roman', 'Computer Modern Serif', 'CMU Serif', Georgia, 'Times New Roman', serif}
+.f-none{fill:none}.s-none{stroke:none}.lab{font-size:11px;font-style:italic}.leg,.legm{font-size:10.5px}
+
+.g{stroke-width:0.8}.gl{font-size:11px;font-style:italic}.dna{stroke-width:1.2}
+.hp{fill:none;stroke-width:2.2;stroke-linejoin:round}.brk{stroke-width:1;fill:none}
+.t1{font-size:12px}.t2{font-size:10.5px}.ta{font-size:11px;font-weight:bold}
+.dim{stroke-width:0.8;fill:none}.dimt{font-size:10px}
+.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#1b1b1b}.f-red{fill:#c40000}.f-grey{fill:#77727f}.f-paper{fill:#ffffff}.f-sig{fill:#86d593}.f-hel{fill:#d6f6d0}.s-ink,.brk,.ar{stroke:#1b1b1b}.s-grey{stroke:#77727f}.legm,.t2,.s,.dimt{fill:#5f5b66}.dim{stroke:#5f5b66}.g{fill:#ddd8ce;stroke:#1b1b1b}.dna{stroke:#9a968f}.hp{stroke:#1d6b3a}.ta,.acc{fill:#1d6b3a}.box{fill:#f3f1ec;stroke:#9a968f}.frz{fill:#f3f1ec;stroke:#1d6b3a}
+@media (prefers-color-scheme: dark){.f-ink,.lab,.leg,.gl,.t1,.h,.b,.ah{fill:#e9e6e1}.f-red{fill:#ff7b6c}.f-grey{fill:#a29eab}.f-paper{fill:none}.f-sig{fill:#2f7d46}.f-hel{fill:#22472a}.s-ink,.brk,.ar{stroke:#e9e6e1}.s-grey{stroke:#a29eab}.legm,.t2,.s,.dimt{fill:#aaa5b0}.dim{stroke:#aaa5b0}.g{fill:#3b3a40;stroke:#e9e6e1}.dna{stroke:#77736d}.hp{stroke:#6fd08f}.ta,.acc{fill:#6fd08f}.box{fill:#26252a;stroke:#77736d}.frz{fill:#26252a;stroke:#6fd08f}}</style>
+<text class="t1" x="20" y="18"><tspan font-style="italic">Coraliomargarita akajimensis</tspan>, NC_014008.1, + strand</text>
+<path class="dna" d="M 20.0 92 L 420.0 92"/>
+<polygon class="g" points="20.0,84.0 108.6,84.0 118.6,92.0 108.6,100.0 20.0,100.0"/>
+<path class="brk" d="M 22.0 82.0 l -4 20.0"/>
+<text class="gl" x="69.3" y="96.0" text-anchor="middle">rplJ</text>
+<polygon class="g" points="330.0,84.0 410.0,84.0 420.0,92.0 410.0,100.0 330.0,100.0"/>
+<path class="brk" d="M 422.0 82.0 l -4 20.0"/>
+<text class="gl" x="375.0" y="96.0" text-anchor="middle">rplL</text>
+<path class="hp" d="M 237.1 90.0 L 258.6 64.0 A 10.7 10.7 0 1 1 280.0 64.0 L 301.4 90.0"/>
+<text class="ta" x="269.3" y="44" text-anchor="middle">rplL leader</text>
+<path class="dim" d="M 120.0 116.0 L 328.6 116.0 M 120.0 113.0 L 120.0 119.0 M 328.6 113.0 L 328.6 119.0"/><text class="dimt" x="224.3" y="112.0" text-anchor="middle">147-nt spacer</text>
+<text class="t2" x="269.3" y="136" text-anchor="middle">fold 3,273,272–3,273,317</text>
+<text class="t2" x="20" y="158">rplJ ends at 3,273,189; rplL starts at 3,273,337.</text>
+<text class="t2" x="20" y="174">The fold ends 5 nt before rplL’s Shine–Dalgarno sequence.</text>
+</svg>
