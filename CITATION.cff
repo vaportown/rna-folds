@@ -5,8 +5,8 @@ authors:
   - name: "hraness"
 version: "0.1.0"
 date-released: "2026-12-02"
-repository-code: "https://github.com/hraness/rna-folds"
-url: "https://hraness.github.io/rna-folds/"
+repository-code: "https://github.com/vaportown/rna-folds"
+url: "https://vaportown.github.io/rna-folds/"
 license:
   - MIT
   - CC-BY-4.0
