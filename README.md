@@ -2,7 +2,7 @@
 
 Do the gaps between genes in little-studied bacteria and archaea hold folded RNAs that nobody has described? This repository holds four answers to that question, with the evidence for each, in a form anyone can check.
 
-The article, with figures and references, is at https://hraness.github.io/rna-folds/ (the file `docs/index.html` in this repository). `TECHNICAL-SUMMARY.md` gives the same results in a denser form.
+The article, with figures and references, is at https://vaportown.github.io/rna-folds/ (the file `docs/index.html` in this repository). `TECHNICAL-SUMMARY.md` gives the same results in a denser form.
 
 ## What we found
 
@@ -33,7 +33,7 @@ In plain words: two leaders of bacterial housekeeping genes fold in a way that e
 With Infernal 1.1.5 and R-scape 2.0.4.a installed:
 
 ```sh
-git clone https://github.com/hraness/rna-folds && cd rna-folds
+git clone https://github.com/vaportown/rna-folds && cd rna-folds
 
 # 1. The frozen files are the ones committed before the test
 shasum -a 256 folds/*/frozen/*          # compare with each folder's MANIFEST.tsv
@@ -98,7 +98,7 @@ Material from others keeps its own terms:
 
 ## How to cite
 
-See `CITATION.cff`: hraness, *rna-folds: four structured RNAs in bacteria and archaea, each predicted, frozen and tested on held-out genomes* (2026), https://github.com/hraness/rna-folds.
+See `CITATION.cff`: hraness, *rna-folds: four structured RNAs in bacteria and archaea, each predicted, frozen and tested on held-out genomes* (2026), https://github.com/vaportown/rna-folds.
 
 ## How this work was done
 

@@ -6,6 +6,8 @@
 <meta name="color-scheme" content="light dark">
 <title>Four RNA Folds</title>
 <meta name="description" content="Four structured RNAs in bacteria and archaea, each predicted, frozen, and then tested on genomes the prediction never saw.">
+<link rel="canonical" href="https://vaportown.github.io/rna-folds/">
+<meta property="og:url" content="https://vaportown.github.io/rna-folds/">
 <style>
 @font-face { font-family: "LM Roman"; src: url("assets/fonts/lmroman10-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "LM Roman"; src: url("assets/fonts/lmroman10-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -397,7 +399,7 @@ ol.refs li { text-align: left; margin: 0.35em 0; }
 <h2>How to check each claim</h2>
 <p class="noindent">Everything below uses public tools: Infernal 1.1.5, R-scape 2.0.4.a and standard shell tools. None of these commands needs more than a few seconds.</p>
 <h4>That the frozen files are the ones described</h4>
-<pre>git clone https://github.com/hraness/rna-folds
+<pre>git clone https://github.com/vaportown/rna-folds
 cd rna-folds
 # compare the sums with each MANIFEST.tsv
 shasum -a 256 folds/*/frozen/*</pre>
@@ -425,13 +427,13 @@ cmsearch -E 1e-5 \
 
 <section id="availability">
 <h2>Data and code availability</h2>
-<p class="noindent">All files are in the repository <a href="https://github.com/hraness/rna-folds">github.com/hraness/rna-folds</a>. Each fold has a folder with its frozen prediction, held-out alignment, R-scape outputs, controls, genome lists, drawings and models:</p>
+<p class="noindent">All files are in the repository <a href="https://github.com/vaportown/rna-folds">github.com/vaportown/rna-folds</a>. Each fold has a folder with its frozen prediction, held-out alignment, R-scape outputs, controls, genome lists, drawings and models:</p>
 <ul>
-  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/rplL-leader">folds/rplL-leader</a></li>
-  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/atpE-leader">folds/atpE-leader</a></li>
-  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/sulfolobaceae-hairpin">folds/sulfolobaceae-hairpin</a></li>
-  <li><a href="https://github.com/hraness/rna-folds/tree/main/folds/rpsF-leader-chloroflexota">folds/rpsF-leader-chloroflexota</a></li>
-  <li><a href="https://github.com/hraness/rna-folds/tree/main/controls">controls</a>, <a href="https://github.com/hraness/rna-folds/tree/main/design">design</a> (the frozen test designs), <a href="https://github.com/hraness/rna-folds/tree/main/pipeline">pipeline</a> and <a href="https://github.com/hraness/rna-folds/tree/main/analysis">analysis</a> (the code), and <a href="https://github.com/hraness/rna-folds/blob/main/TECHNICAL-SUMMARY.md">TECHNICAL-SUMMARY.md</a>.</li>
+  <li><a href="https://github.com/vaportown/rna-folds/tree/main/folds/rplL-leader">folds/rplL-leader</a></li>
+  <li><a href="https://github.com/vaportown/rna-folds/tree/main/folds/atpE-leader">folds/atpE-leader</a></li>
+  <li><a href="https://github.com/vaportown/rna-folds/tree/main/folds/sulfolobaceae-hairpin">folds/sulfolobaceae-hairpin</a></li>
+  <li><a href="https://github.com/vaportown/rna-folds/tree/main/folds/rpsF-leader-chloroflexota">folds/rpsF-leader-chloroflexota</a></li>
+  <li><a href="https://github.com/vaportown/rna-folds/tree/main/controls">controls</a>, <a href="https://github.com/vaportown/rna-folds/tree/main/design">design</a> (the frozen test designs), <a href="https://github.com/vaportown/rna-folds/tree/main/pipeline">pipeline</a> and <a href="https://github.com/vaportown/rna-folds/tree/main/analysis">analysis</a> (the code), and <a href="https://github.com/vaportown/rna-folds/blob/main/TECHNICAL-SUMMARY.md">TECHNICAL-SUMMARY.md</a>.</li>
 </ul>
 <p>Every genome is public in NCBI and is named by its assembly accession; lineages follow GTDB release 232 <a class="cite" href="#ref-gtdb">[15]</a>. RNA-sequencing data are public: PRJEB14292, PRJNA890383, PRJNA635786 and PRJNA559284. Code is under the MIT licence; this project’s text, figures, alignments and tables are under CC BY 4.0. Material from others keeps its own terms: lineage names come from GTDB (CC BY-SA 4.0), RNA family names from Rfam (CC0), sequences from public genome records at NCBI, the two positive-control alignments from the 50-genome paper <a class="cite" href="#ref-50g">[4]</a> (CC BY 4.0), and the Latin Modern fonts are under the GUST Font License.</p>
 </section>
